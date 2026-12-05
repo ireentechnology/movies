@@ -20,7 +20,7 @@
         "Drama",
         "Thriller"
       ],
-      "views": 770,
+      "views": 772,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/korean/The Shadows Edge (2025)/The Shadows Edge (2025).mp4",
@@ -224,7 +224,7 @@
       "genre": [
         "Horror"
       ],
-      "views": 69,
+      "views": 71,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/korean/The Childe (2023)/The.Childe.2023.720p.WEBRip.x264.AAC-[YTS.MX].mp4",
@@ -833,7 +833,7 @@
       "genre": [
         "Drama"
       ],
-      "views": 34,
+      "views": 35,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/korean/In Our Prime (2022)/In.Our.Prime.2022.720p.WEBRip.x264.AAC-[YTS.MX].mp4",
@@ -1661,7 +1661,7 @@
         "Romance",
         "Drama"
       ],
-      "views": 104,
+      "views": 106,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/korean/Man In Love (2021)/Man.In.Love.2021.720p.WEBRip.x264.AAC-[YTS.MX].mp4",
@@ -1890,7 +1890,7 @@
         "Thriller",
         "Adventure"
       ],
-      "views": 310,
+      "views": 311,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/korean/Train to Busan 2 (2020)/Train to Busan 2 (2020).mkv",
@@ -1910,33 +1910,34 @@
       "stream_url": "https://fmftp.net/data/disk-1/movies/korean/Train to Busan 2 (2020)/Train to Busan 2 (2020).mkv"
     },
     "No Mercy": {
-      "id": "768",
-      "year": "2010",
-      "tvg_logo": "https://fmftp.net/content-images/movies/posters/iG9fuXtkvaZSnEFMi75U1yv9mjw.jpg",
-      "backdrop": "https://fmftp.net/content-images/movies/backdrops/ljJiJI1ADXaLQXjdBlGTEM8xz3p.jpg",
-      "rating": 7.4,
+      "id": "769",
+      "year": "2019",
+      "tvg_logo": "https://fmftp.net/content-images/movies/posters/7DfarQ2v2UhYoobZC4uloa7geyg.jpg",
+      "backdrop": "",
+      "rating": 0.0,
       "genre": [
         "Action",
-        "Drama"
+        "Crime",
+        "Thriller"
       ],
-      "views": 70,
+      "views": 79,
       "links": [
         {
-          "url": "https://fmftp.net/data/disk-1/movies/korean/No Mercy (2010)/No Mercy 2010 KOREAN 1080p WEBRip.mkv",
+          "url": "https://fmftp.net/data/disk-1/movies/korean/No Mercy (2019)/No Mercy (2019) 1080p FHDRip x264 AAC2.0 - [MSP].mkv",
           "language": "Korean",
           "quality": "1080p",
-          "watch_page": "https://fmftp.net/watch?type=MOVIE&id=768",
+          "watch_page": "https://fmftp.net/watch?type=MOVIE&id=769",
           "type": "stream"
         }
       ],
-      "overview": "No Mercy (2008) was a PPV which took place on October 5, 2008 at the Rose Garden in Portland, Oregon. It was the 11th and final annual No Mercy event and starred wrestlers from the Raw, SmackDown and ECW brands.  The first main event featured World Heavyweight Champion Chris Jericho defending his championship from Shawn Michaels in a ladder match. The other main event featured defending WWE Champion Triple H versus challenger Jeff Hardy in a singles match. Three featured bouts were scheduled on the undercard. In a singles match between Batista fought John \"Bradshaw\" Layfield for the chance become the number one contender for the World Heavyweight Championship. Another singles match had the The Undertaker versus Big Show. The third was a singles match for the ECW Championship, in which the champion Mark Henry challenged champion Matt Hardy.",
-      "casts": "Chris Irvine, Michael Hickenbottom, Paul Lévesque, Jeff Hardy, Mark Calaway, Paul Wight, John Layfield, Dave Bautista, Óscar Gutiérrez, Glenn Jacobs, Elizabeth Copeland, Candice Michelle, Matthew Hardy, Mark Henry, Anthony Carelli, Anthony White, Lance McNaught",
-      "imdb_id": "tt1305558",
-      "tmdb_id": "218935",
+      "overview": "Where greed hides in the shadow of poverty, the monster lies in wait for people. If there is a wrong step while walking in the dark, all dreams will end immediately. In that darkness you are either a victim ... or you are ... a hunter!",
+      "casts": "",
+      "imdb_id": "",
+      "tmdb_id": "1068758",
       "trailers": "",
       "runtime": 0,
-      "watch_page": "https://fmftp.net/watch?type=MOVIE&id=768",
-      "stream_url": "https://fmftp.net/data/disk-1/movies/korean/No Mercy (2010)/No Mercy 2010 KOREAN 1080p WEBRip.mkv"
+      "watch_page": "https://fmftp.net/watch?type=MOVIE&id=769",
+      "stream_url": "https://fmftp.net/data/disk-1/movies/korean/No Mercy (2019)/No Mercy (2019) 1080p FHDRip x264 AAC2.0 - [MSP].mkv"
     },
     "Ashfall": {
       "id": "511",
@@ -3797,7 +3798,7 @@
         "Drama",
         "Thriller"
       ],
-      "views": 61,
+      "views": 65,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/korean/Sunflower (2006)/Sunflower.2006.Korean.HDTV.720p.x264.AAC-DDL.mp4",
@@ -4627,7 +4628,7 @@
         "Drama",
         "Thriller"
       ],
-      "views": 153,
+      "views": 155,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/korean/Memories of Murder (2003)/Memories.of.Murder.2003__HDrip__BDPLEX.mp4",
@@ -4802,7 +4803,7 @@
         "Thriller",
         "Romance"
       ],
-      "views": 2663,
+      "views": 2665,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/korean/Bad Guy (2001)/Bad.Guy.2001.720p.BRRip.x264.Korean.AAC-ETRG.mp4",
@@ -5465,7 +5466,7 @@
         "History",
         "Thriller"
       ],
-      "views": 31,
+      "views": 35,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/korean/1987 When The Day Comes (2017)/1987.When.The.Day.Comes.2017.1080p.BluRay.x264-[YTS.AM].mp4",
@@ -7190,7 +7191,7 @@
         "Romance",
         "Horror"
       ],
-      "views": 275,
+      "views": 277,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/korean/The Housemaid (2016)/The.Housemaid.2016__720p.WEBrip__BDPLEX.mkv",
@@ -8011,7 +8012,7 @@
       "genre": [
         "Drama"
       ],
-      "views": 176,
+      "views": 177,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/korean/New Folder (2014)/New Folder.2014.720p.HDRip.x264-DOR.mkv",
@@ -9011,7 +9012,7 @@
         "Drama",
         "Comedy"
       ],
-      "views": 9900,
+      "views": 9902,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/korean/Love Lesson (2013)/Love Lesson.mp4",
@@ -9539,7 +9540,7 @@
         "Drama",
         "Comedy"
       ],
-      "views": 180,
+      "views": 181,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/korean/My P.S. Partner (2012)/My P.S. Partner.mp4",
@@ -9655,7 +9656,7 @@
         "Thriller",
         "Mystery"
       ],
-      "views": 29,
+      "views": 31,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/korean/Perfect Number (2012)/Perfect.Number.2012.KOREA.720p.HDRip.x264.AC3-JYK.mkv",
@@ -10470,7 +10471,7 @@
         "Thriller",
         "Crime"
       ],
-      "views": 54,
+      "views": 56,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/korean/The Man from Nowhere (2010)/The.Man.From.Nowhere.2010__BRrip__BDPLEX.mp4",
@@ -10669,7 +10670,7 @@
         "Action",
         "Drama"
       ],
-      "views": 63,
+      "views": 70,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/korean/No Mercy (2010)/No Mercy 2010 KOREAN 1080p WEBRip.mkv",
@@ -11023,7 +11024,7 @@
         "Crime",
         "Thriller"
       ],
-      "views": 62,
+      "views": 63,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/korean/No Other Choice (2025)/Eojjeolsuga.Eobsda.2025.720p.BluRay.x264.AAC-[YTS.BZ].mp4",
@@ -11162,5 +11163,5 @@
       "stream_url": "https://fmftp.net/data/disk-1/movies/korean/No Mercy (2019)/No Mercy (2019) 1080p FHDRip x264 AAC2.0 - [MSP].mkv"
     }
   },
-  "last_updated": "2026-12-04T00:46:51.761352Z"
+  "last_updated": "2026-12-05T07:09:29.878998Z"
 }
