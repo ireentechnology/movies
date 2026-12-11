@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-09T10:31:26.475317Z",
+  "generated_at": "2026-12-11T14:20:34.294271Z",
   "total_movies": 23038,
   "total_series": 1365,
-  "total_episodes": 23371,
+  "total_episodes": 23379,
   "grand_total": 24403,
   "movies": {
     "total": 23038,
@@ -12,8 +12,8 @@
         "category_id": "1",
         "file": "movies/Bollywood.json",
         "count": 2971,
-        "new": 1,
-        "updated": 2970,
+        "new": 0,
+        "updated": 2971,
         "total_episodes": null,
         "expected_total": 2971
       },
@@ -22,8 +22,8 @@
         "category_id": "2",
         "file": "movies/Hollywood.json",
         "count": 15846,
-        "new": 2,
-        "updated": 15844,
+        "new": 1,
+        "updated": 15845,
         "total_episodes": null,
         "expected_total": 15846
       },
@@ -109,7 +109,7 @@
         "count": 926,
         "new": 0,
         "updated": 926,
-        "total_episodes": 19025,
+        "total_episodes": 19033,
         "expected_total": 926
       },
       {
