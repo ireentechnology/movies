@@ -3,8 +3,8 @@
   "source_url": "https://fmftp.net/movies?category=3",
   "category_id": "3",
   "category_name": "Animation",
-  "total_items": 442,
-  "expected_total": 441,
+  "total_items": 443,
+  "expected_total": 442,
   "failed_pages": null,
   "collected_at": "2026-07-27T19:42:26.182650Z",
   "items": {
@@ -20,7 +20,7 @@
         "Family",
         "Fantasy"
       ],
-      "views": 2847,
+      "views": 2851,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/animation/new/Swapped (2026)/Swapped.2026.720p.WEBRip.x264.AAC-[YTS.BZ].mp4",
@@ -52,7 +52,7 @@
         "Fantasy",
         "Animation"
       ],
-      "views": 532,
+      "views": 534,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/animation/new/The Super Mario Galaxy Movie (2026)/The Super Mario Galaxy Movie (2026).mp4",
@@ -83,7 +83,7 @@
         "Family",
         "Adventure"
       ],
-      "views": 282,
+      "views": 283,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/animation/new/The Land Of Sometimes (2026)/The.Land.Of.Sometimes.2026.720p.BluRay.x264.AAC-[YTS.BZ].mp4",
@@ -115,7 +115,7 @@
         "Family",
         "Science Fiction"
       ],
-      "views": 834,
+      "views": 841,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/animation/new/Hoppers (2026)/Hoppers.2026.720p.WEBRip.x264.AAC-[YTS.BZ].mp4",
@@ -207,7 +207,7 @@
         "Family",
         "Drama"
       ],
-      "views": 706,
+      "views": 710,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/animation/new/David (2025)/David.2025.720p.WEBRip.x264.AAC-[YTS.BZ].mp4",
@@ -239,7 +239,7 @@
         "Mystery",
         "Family"
       ],
-      "views": 118,
+      "views": 120,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/animation/new/Zootopia 2 (2025)/Zootopia.2.2025.1080p.WEBRip.x264.AAC5.1-[YTS.BZ].mp4",
@@ -302,7 +302,7 @@
         "Crime",
         "Adventure"
       ],
-      "views": 449,
+      "views": 453,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/animation/new/The Bad Guys 2 (2025)/The.Bad.Guys.2.2025.720p.WEBRip.x264.AAC-[YTS.MX].mp4",
@@ -396,7 +396,7 @@
         "Adventure",
         "Science Fiction"
       ],
-      "views": 304,
+      "views": 306,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/animation/new/Elio (2025)/Elio.2025.720p.WEBRip.x264.AAC-[YTS.MX].mp4",
@@ -455,7 +455,7 @@
       "genre": [
         "Comedy"
       ],
-      "views": 43,
+      "views": 45,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/animation/new/Marijuambies (2025)/Marijuambies.2025.720p.WEBRip.x264.AAC-[YTS.MX].mp4",
@@ -547,7 +547,7 @@
         "Animation",
         "Action"
       ],
-      "views": 164,
+      "views": 166,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/animation/new/Batman Ninja Vs. Yakuza League (2025)/Batman.Ninja.Vs..Yakuza.League.2025.720p.WEBRip.x264.AAC-[YTS.MX].mp4",
@@ -639,7 +639,7 @@
         "Fantasy",
         "Action"
       ],
-      "views": 153,
+      "views": 157,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/animation/new/The Witcher Sirens Of The Deep (2025)/The.Witcher.Sirens.Of.The.Deep.2025.1080p.WEBRip.x264.AAC5.1-[YTS.MX].mp4",
@@ -826,7 +826,7 @@
         "Family",
         "Comedy"
       ],
-      "views": 990,
+      "views": 992,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/animation/new/Moana 2 (2024)/Moana 2.mp4",
@@ -888,7 +888,7 @@
         "Fantasy",
         "Adventure"
       ],
-      "views": 144,
+      "views": 151,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/animation/new/Rebellious (2024)/Rebellious.2024.720p.BluRay.x264.AAC-[YTS.MX].mp4",
@@ -949,7 +949,7 @@
         "Science Fiction",
         "Family"
       ],
-      "views": 242,
+      "views": 243,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/animation/new/The Wild Robot (2024)/The.Wild.Robot.2024.720p.WEBRip.x264.AAC-[YTS.MX].mp4",
@@ -1072,7 +1072,7 @@
         "Animation",
         "Science Fiction"
       ],
-      "views": 269,
+      "views": 270,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/animation/new/Despicable Me 4 (2024)/Despicable.Me.4.2024.1080p.WEBRip.x264.AAC5.1-[YTS.MX].mp4",
@@ -1163,7 +1163,7 @@
         "Science Fiction",
         "Action"
       ],
-      "views": 74,
+      "views": 76,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/animation/new/Justice League Crisis On Infinite Earths - Part Two (2024)/Justice.League.Crisis.On.Infinite.Earths.-.Part.Two.2024.720p.BluRay.x264.AAC-[YTS.MX].mp4",
@@ -1254,7 +1254,7 @@
         "Animation",
         "Family"
       ],
-      "views": 34,
+      "views": 35,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/animation/new/Barbie And Stacie To The Rescue (2024)/Barbie.And.Stacie.To.The.Rescue.2024.720p.WEBRip.x264.AAC-[YTS.MX].mp4",
@@ -1287,7 +1287,7 @@
         "Adventure",
         "Fantasy"
       ],
-      "views": 847,
+      "views": 850,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/animation/new/Kung Fu Panda 4 (2024)/Kung Fu Panda 4.mp4",
@@ -1409,7 +1409,7 @@
         "Science Fiction",
         "Action"
       ],
-      "views": 91,
+      "views": 93,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/animation/new/Justice League Crisis On Infinite Earths - Part One (2024)/Justice.League.Crisis.On.Infinite.Earths.-.Part.One.2024.720p.BluRay.x264.AAC-[YTS.MX].mp4",
@@ -2115,7 +2115,7 @@
         "Comedy",
         "Family"
       ],
-      "views": 178,
+      "views": 179,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/animation/new/Puss In Boots The Last Wish (2022)/Puss.In.Boots.The.Last.Wish.2022.720p.WEBRip.x264.AAC-[YTS.MX].mp4",
@@ -2687,7 +2687,7 @@
         "Animation",
         "TV Movie"
       ],
-      "views": 25,
+      "views": 26,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/animation/new/5 More Sleeps til Christmas (2021)/5.More.Sleeps.til.Christmas.2021.720p.WEBRip.x264.AAC-[YTS.MX].mp4",
@@ -3816,7 +3816,7 @@
         "Science Fiction",
         "Animation"
       ],
-      "views": 63,
+      "views": 65,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/animation/2011_2018/Dragon Ball Super Broly (2018)/Dragon.Ball.Super.Broly.2018.720p.HDRip..mkv",
@@ -4216,7 +4216,7 @@
         "Thriller",
         "Horror"
       ],
-      "views": 38,
+      "views": 39,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/animation/2011_2018/Strip Club Massacre (2017)/Strip.Club.Massacre.2017.720p.WEBRip.mp4",
@@ -4275,7 +4275,7 @@
         "War",
         "TV Movie"
       ],
-      "views": 657,
+      "views": 659,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/animation/2011_2018/Game of Thrones Conquest and Rebellion (2017)/Game.of.Thrones.Conquest.and.Rebellion.2017.1080p.BluRay.x264-[YTS.PE].mp4",
@@ -4433,7 +4433,7 @@
         "Family",
         "Science Fiction"
       ],
-      "views": 10,
+      "views": 11,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/animation/2011_2018/Batman Vs  TwoFace (2017)/Batman.Vs..Two-Face.2017.1080p.BluRay.x264-[YTS.AG].mp4",
@@ -4525,7 +4525,7 @@
         "Music",
         "Adventure"
       ],
-      "views": 78,
+      "views": 80,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/animation/2011_2018/Coco (2017)/Coco.2017.1080p.BluRay.x264-[YTS.AG].mp4",
@@ -5474,7 +5474,7 @@
         "Family",
         "Animation"
       ],
-      "views": 16,
+      "views": 17,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/animation/2011_2018/Monster High_ Electrified (2017)/Monster.High.Electrified.2017__DVDrip__BDPLEX.mkv",
@@ -5877,7 +5877,7 @@
         "Comedy",
         "Family"
       ],
-      "views": 44,
+      "views": 45,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/animation/2011_2018/Sahara (2017)/Sahara 2017 720p WEBRip 600 MB - iExTV.mp4",
@@ -6366,7 +6366,7 @@
         "Comedy",
         "Family"
       ],
-      "views": 56,
+      "views": 58,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/animation/2011_2018/Motu Patlu_ King of Kings (2016)/Motu.Patlu.King.of.Kings.2016__DVDrip__BDPLEX.mp4",
@@ -6675,7 +6675,7 @@
         "Action",
         "Thriller"
       ],
-      "views": 13,
+      "views": 14,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/animation/2011_2018/My Entire High School Sinking Into the Sea (2016)/My.Entire.High.School.Sinking.Into.the.Sea.2016.1080p.BluRay.H264.AAC-RARBG.mp4",
@@ -6734,7 +6734,7 @@
         "Romance",
         "Drama"
       ],
-      "views": 79,
+      "views": 81,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/animation/2011_2018/Your Name (2016)/Your.Name.2016.1080p.BluRay.x264-[YTS.AM].mp4",
@@ -7567,7 +7567,7 @@
         "Family",
         "Comedy"
       ],
-      "views": 91,
+      "views": 92,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/animation/2011_2018/Zootopia (2016)/Zootopia.2016.1080p.BluRay.x264-[YTS.AG].mp4",
@@ -8012,7 +8012,7 @@
         "Family",
         "Adventure"
       ],
-      "views": 14,
+      "views": 16,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/animation/2011_2018/Open Season Scared Silly (2015)/Open Season Scared Silly 2015 1080p BRRip x264 .mp4",
@@ -8159,7 +8159,7 @@
         "Animation",
         "Science Fiction"
       ],
-      "views": 2,
+      "views": 3,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/animation/2011_2018/Hamoni (2015)/Hamoni.2015.1080p.BluRay.x264-[YTS.AG].mp4",
@@ -8249,7 +8249,7 @@
         "Animation",
         "Adventure"
       ],
-      "views": 19,
+      "views": 20,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/animation/2011_2018/Krepost (2015) BDRIP/Krepost.2015.BDRIP.1080p.mp4",
@@ -9789,7 +9789,7 @@
         "Comedy",
         "Fantasy"
       ],
-      "views": 26,
+      "views": 27,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/animation/2011_2018/The Smurfs (2011)/The.Smurfs.2011.1080p.BluRay.x264-[YTS.AG].mp4",
@@ -10250,7 +10250,7 @@
         "Family",
         "Comedy"
       ],
-      "views": 334,
+      "views": 340,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/animation/new/Kung Fu Panda (2008)/Kung Fu Panda (2008) 720p BluRay x264 ESub [Dual Audio][Hindi 5.1+English 5.1] -mkvC.mkv",
@@ -10332,7 +10332,7 @@
       "backdrop": "",
       "rating": 0.0,
       "genre": [],
-      "views": 11,
+      "views": 13,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/animation/2011_2018/Ao Oni_ The Animation [2017]/Ao.Oni.The.Animation.2017__720p.WEBrip__BDPLEX.mkv",
@@ -10539,7 +10539,7 @@
         "Animation",
         "Family"
       ],
-      "views": 24,
+      "views": 25,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/animation/2011_2018/Tinker Bell and The Legend of The Never Beast (2014)/Tinker.Bell.and.the.Legend.of.the.NeverBeast.2014.1080p.BluRay.x264.YIFY.mp4",
@@ -10991,7 +10991,7 @@
         "Fantasy",
         "Adventure"
       ],
-      "views": 24,
+      "views": 26,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/animation/2011_2018/Stand By Me Doraemon (2014)/Stand By Me Doraemon.2014.720p.BluRay.mp4",
@@ -11147,7 +11147,7 @@
         "Family",
         "Mystery"
       ],
-      "views": 5,
+      "views": 7,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/animation/2011_2018/When Marnie Was There (2014)/When Marnie Was There 2014 1080p BluRay x264.mkv",
@@ -11803,7 +11803,7 @@
         "Thriller",
         "Horror"
       ],
-      "views": 1,
+      "views": 2,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/animation/2011_2018/Pup (2013)/Pup.2013.1080p.BluRay.x264.YIFY.mp4",
@@ -11955,7 +11955,7 @@
         "Adventure",
         "Fantasy"
       ],
-      "views": 188,
+      "views": 189,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/animation/2011_2018/Frozen (2013)/Frozen 2013 1080p BluRay x264 YIFY.mp4",
@@ -12439,7 +12439,7 @@
         "Drama",
         "Romance"
       ],
-      "views": 27,
+      "views": 28,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/animation/2011_2018/The Garden Of Words (2013)/The.Garden.Of.Words.2013.720p.BRRip.h264.AAC-RARBG.mp4",
@@ -12623,7 +12623,7 @@
         "Animation",
         "Mystery"
       ],
-      "views": 20,
+      "views": 21,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/animation/2011_2018/Extraordinary Tales (2013)/Extraordinary.Tales.2013.1080p.BluRay.H264.AAC-RARBG.mp4",
@@ -12654,7 +12654,7 @@
         "Adventure",
         "Drama"
       ],
-      "views": 154,
+      "views": 158,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/animation/2011_2018/Jack The Giant Slayer (2013)/Jack The Giant Slayer 2013 1080p BluRay x264 YIFY.mp4",
@@ -12836,7 +12836,7 @@
         "Animation",
         "Mystery"
       ],
-      "views": 55,
+      "views": 56,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/animation/2011_2018/Batman The Dark Knight Part 2 (2013)/Batman.The.Dark.Knight.Part.2.2013.1080p.BRrip.x264.GAZ.YIFY.mp4",
@@ -13051,7 +13051,7 @@
         "Animation",
         "Family"
       ],
-      "views": 7,
+      "views": 8,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/animation/2011_2018/Monster High Ghouls Rule (2012)/Monster.High.Ghouls.Rule.2012.1080p.BRrip.x264.YIFY.mp4",
@@ -13501,7 +13501,37 @@
       "runtime": 0,
       "watch_page": "https://fmftp.net/watch?type=MOVIE&id=17788",
       "stream_url": "https://fmftp.net/data/disk-1/movies/animation/2011_2018/Justice League The Flashpoint Paradox (2013)/Justice League The Flashpoint Paradox 2013 1080p BluRay AAC x264.mp4"
+    },
+    "Wildwood": {
+      "id": "23125",
+      "year": "2026",
+      "tvg_logo": "https://fmftp.net/content-images/movies/posters/snFM00mpNAfUzUtkdEW0uDEvXA0.jpg",
+      "backdrop": "https://fmftp.net/content-images/movies/backdrops/sl5NJ1vtyhP9Vr88bB4blULsJYp.jpg",
+      "rating": 8.291,
+      "genre": [
+        "Animation",
+        "Adventure",
+        "Fantasy"
+      ],
+      "views": 33,
+      "links": [
+        {
+          "url": "https://fmftp.net/data/disk-1/movies/animation/new/Wildwood (2026)/Wildwood.2026.720p.WEBRip.x264.AAC-[YTS.GG - YTS.BZ].mp4",
+          "language": "Animation",
+          "quality": "720p",
+          "watch_page": "https://fmftp.net/watch?type=MOVIE&id=23125",
+          "type": "stream"
+        }
+      ],
+      "overview": "Prue and her classmate Curtis are drawn into a magical forest filled with enchanted creatures, loyal allies, and formidable adversaries as they embark on a desperate quest to rescue Prue's abducted baby brother from a murder of crows led by a mysterious woman named Alexandra.",
+      "casts": "Peyton Elizabeth Lee, Jacob Tremblay, Carey Mulligan, Mahershala Ali, Richard E. Grant, Angela Bassett, Awkwafina, Amandla Stenberg, Tom Waits, Charlie Day, Blythe Danner, Jake Johnson, Maya Erskine, Rob Delaney, Jemaine Clement, Tantoo Cardinal, Marc Evan Jackson, Ólafur Darri Ólafsson, Len Cariou, Arthur Knight, Jamie Sara Lewis, Ridley Knight, Jeannie Elias, Colleen O'Shaughnessey, Andrew Morgado, Paul Guyet, Imari Williams, Clé Bennett, Patrick Labyorteaux, William Knight, Matt Adler, Stephen Apostolina, Ryan Bartley, John Eric Bentley, Ranjani Brow, William Calvert, Matt Corboy, David Cowgill, Michael De Toffoli, Christa De Falco, Lynn Evans, Chase Fein, Jackie Gonneau, Jason Griffith, Bridget Hoffman, Sara Holms, Allison Jean Huffman, Rif Hutton, Ashley Lambert, Jessica Lynn, Alex Mandelberg, Terence Mathews, Scott Menville, David Michie, Richard Miro, Finley Mulligan, Julian Narino, Devika Parikh, Juan Pope, Ben Pronsky, Jill Smith, Warren Sroka, Kelly Stables, Pepper Sweeney, Shane Sweet, Jaquita Ta'le, Scott Whyte, Matt Wolf, Shelby Young, Sander Argabrite, Esme Ellis, Liam Karlsson, Lily Oliver, Kellan Tetlow, Sienna Wolf",
+      "imdb_id": "tt2056785",
+      "tmdb_id": "791523",
+      "trailers": "bJQGtSeLPII, dtr5JL1zkiM, POneS8h1jyU",
+      "runtime": 0,
+      "watch_page": "https://fmftp.net/watch?type=MOVIE&id=23125",
+      "stream_url": "https://fmftp.net/data/disk-1/movies/animation/new/Wildwood (2026)/Wildwood.2026.720p.WEBRip.x264.AAC-[YTS.GG - YTS.BZ].mp4"
     }
   },
-  "last_updated": "2026-12-11T14:37:32.414939Z"
+  "last_updated": "2026-12-13T12:50:35.861492Z"
 }

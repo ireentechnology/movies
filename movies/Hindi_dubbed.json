@@ -3,8 +3,8 @@
   "source_url": "https://fmftp.net/movies?category=5",
   "category_id": "5",
   "category_name": "Hindi dubbed",
-  "total_items": 1523,
-  "expected_total": 1520,
+  "total_items": 1539,
+  "expected_total": 1536,
   "failed_pages": null,
   "collected_at": "2026-07-27T19:43:48.456930Z",
   "items": {
@@ -48,7 +48,7 @@
         "Thriller",
         "Crime"
       ],
-      "views": 931,
+      "views": 935,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/The Debt Collector (2026)/The Debt Collector (2026).mkv",
@@ -78,7 +78,7 @@
         "Drama",
         "Romance"
       ],
-      "views": 496,
+      "views": 497,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Simulacra (2026)/Simulacra.mkv",
@@ -108,7 +108,7 @@
         "Action",
         "Fantasy"
       ],
-      "views": 6477,
+      "views": 6521,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/The Odyssey (2026)/The Odyssey.mp4",
@@ -136,7 +136,7 @@
       "genre": [
         "Drama"
       ],
-      "views": 176,
+      "views": 179,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Me Before Me (2026)/Me Before Me.mkv",
@@ -254,7 +254,7 @@
         "Horror",
         "Thriller"
       ],
-      "views": 2107,
+      "views": 2108,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Tavvai (2026)/Tavvai.mp4",
@@ -311,7 +311,7 @@
         "Comedy",
         "Action"
       ],
-      "views": 884,
+      "views": 885,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Husbands in Action (2026)/Husbands in Action.mp4",
@@ -340,7 +340,7 @@
         "Romance",
         "Drama"
       ],
-      "views": 1989,
+      "views": 1992,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Your Fault London (2026)/Your Fault London.mkv",
@@ -399,7 +399,7 @@
         "Science Fiction",
         "Thriller"
       ],
-      "views": 194,
+      "views": 195,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Disclosure Day (2026)/Disclosure Day.mkv",
@@ -547,7 +547,7 @@
         "Action",
         "Drama"
       ],
-      "views": 13258,
+      "views": 13281,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Peddi (2026)/Peddi.mp4",
@@ -577,7 +577,7 @@
         "Fantasy",
         "Science Fiction"
       ],
-      "views": 1434,
+      "views": 1440,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Masters of the Universe (2026)/Masters of the Universe.mkv",
@@ -664,7 +664,7 @@
         "Horror",
         "Comedy"
       ],
-      "views": 406,
+      "views": 412,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Karakkam (2026)/Karakkam.mp4",
@@ -695,7 +695,7 @@
         "Family",
         "Thriller"
       ],
-      "views": 7304,
+      "views": 7306,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Blast (2026)/Blast.mkv",
@@ -725,7 +725,7 @@
         "Drama",
         "Thriller"
       ],
-      "views": 1994,
+      "views": 1996,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Ugly Story (2026)/SouthFreak.COM - Ugly Story 2026 Dual Audio Hindi (ORG 5.1) 720p WEB-DL x264 ESubs.mp4",
@@ -784,7 +784,7 @@
         "Drama",
         "Thriller"
       ],
-      "views": 6252,
+      "views": 6272,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Drishyam 3 (2026)/Drishyam 3.mp4",
@@ -813,7 +813,7 @@
         "Action",
         "Thriller"
       ],
-      "views": 2208,
+      "views": 2210,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Tom Clancy's Jack Ryan Ghost War (2026)/Tom Clancy's Jack Ryan Ghost War (2026).mp4",
@@ -842,7 +842,7 @@
         "Horror",
         "Thriller"
       ],
-      "views": 231,
+      "views": 232,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Passenger (2026)/Passenger.mkv",
@@ -902,7 +902,7 @@
         "Drama",
         "Thriller"
       ],
-      "views": 33,
+      "views": 35,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Is God Is (2026)/Is God Is.mkv",
@@ -931,7 +931,7 @@
         "Action",
         "Fantasy"
       ],
-      "views": 7499,
+      "views": 7507,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Karuppu (2026)/Karuppu.mp4",
@@ -989,7 +989,7 @@
         "Horror",
         "Thriller"
       ],
-      "views": 2830,
+      "views": 2859,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Obsession (2025)/Obsession.mp4",
@@ -1079,7 +1079,7 @@
         "Drama",
         "Action"
       ],
-      "views": 898,
+      "views": 901,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Razor (2026)/Razor.mkv",
@@ -1108,7 +1108,7 @@
         "Crime",
         "Thriller"
       ],
-      "views": 3016,
+      "views": 3017,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Dridam (2026)/Dridam.mp4",
@@ -1137,7 +1137,7 @@
         "Mystery",
         "Drama"
       ],
-      "views": 482,
+      "views": 484,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Desire (2026)/Desire.mkv",
@@ -1167,7 +1167,7 @@
         "Mystery",
         "Thriller"
       ],
-      "views": 834,
+      "views": 837,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/M4M Motive for Murder (2026)/M4M Motive for Murder.mkv",
@@ -1227,7 +1227,7 @@
         "Drama",
         "Romance"
       ],
-      "views": 574,
+      "views": 583,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/My Dearest Assassin (2026)/My Dearest Assassin.mp4",
@@ -1286,7 +1286,7 @@
         "Romance",
         "Drama"
       ],
-      "views": 1852,
+      "views": 1853,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Ek Din (2026)/Ek Din.mp4",
@@ -1316,7 +1316,7 @@
         "Drama",
         "Thriller"
       ],
-      "views": 2424,
+      "views": 2427,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Patriot (2026)/Patriot.mp4",
@@ -1346,7 +1346,7 @@
         "Drama",
         "Thriller"
       ],
-      "views": 3674,
+      "views": 3680,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Kara (2026)/Kara.mkv",
@@ -1377,7 +1377,7 @@
         "Action",
         "Fantasy"
       ],
-      "views": 1267,
+      "views": 1269,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/KD The Devil (2026)/KD The Devil.mp4",
@@ -1408,7 +1408,7 @@
         "Mystery",
         "Family"
       ],
-      "views": 558,
+      "views": 561,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/The Sheep Detectives (2026)/The Sheep Detectives.mkv",
@@ -1467,7 +1467,7 @@
         "Music",
         "Drama"
       ],
-      "views": 1050,
+      "views": 1056,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Michael (2026)/Michael.mp4",
@@ -1555,7 +1555,7 @@
         "Science Fiction",
         "Comedy"
       ],
-      "views": 2829,
+      "views": 2830,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Love Insurance Kompany (2026)/Love Insurance Kompany (2026).mkv",
@@ -1643,7 +1643,7 @@
         "Romance",
         "Thriller"
       ],
-      "views": 9070,
+      "views": 9072,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Dacoit (2026)/Dacoit.mp4",
@@ -1702,7 +1702,7 @@
         "Adventure",
         "Drama"
       ],
-      "views": 717,
+      "views": 719,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Biker (2026)/Biker.mkv",
@@ -1761,7 +1761,7 @@
         "Comedy",
         "Drama"
       ],
-      "views": 833,
+      "views": 835,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Happy Raj (2026)/Happy Raj.mp4",
@@ -1935,7 +1935,7 @@
         "Romance",
         "Drama"
       ],
-      "views": 1368,
+      "views": 1369,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Youth (2026)/Youth.mp4",
@@ -1965,7 +1965,7 @@
         "Comedy",
         "Drama"
       ],
-      "views": 4602,
+      "views": 4613,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Ustaad Bhagat Singh (2026)/Ustaad Bhagat Singh.mp4",
@@ -1994,7 +1994,7 @@
         "Science Fiction",
         "Adventure"
       ],
-      "views": 3814,
+      "views": 3818,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Project Hail Mary (2026)/Project Hail Mary.mp4",
@@ -2022,7 +2022,7 @@
       "genre": [
         "Thriller"
       ],
-      "views": 541,
+      "views": 543,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Repu Udayam 10 Gantalaku (2026)/Repu Udayam 10 Gantalaku.mp4",
@@ -2081,7 +2081,7 @@
         "Drama",
         "Family"
       ],
-      "views": 114,
+      "views": 115,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Kenatha Kanom (2026)/Kenatha Kanom.mkv",
@@ -2168,7 +2168,7 @@
         "Thriller",
         "Drama"
       ],
-      "views": 1929,
+      "views": 1930,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Sambhavam Adhyayam Onnu (2026)/Sambhavam Adhyayam Onnu.mkv",
@@ -2255,7 +2255,7 @@
         "Thriller",
         "Crime"
       ],
-      "views": 1376,
+      "views": 1386,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Second Case of Seetharam (2026)/Second Case of Seetharam.mp4",
@@ -2546,7 +2546,7 @@
       "genre": [
         "Drama"
       ],
-      "views": 726,
+      "views": 727,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Euphoria (2026)/Euphoria.mkv",
@@ -2635,7 +2635,7 @@
         "Crime",
         "Mystery"
       ],
-      "views": 1950,
+      "views": 1952,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/The Wrecking Crew (2026)/The Wrecking Crew.mp4",
@@ -2666,7 +2666,7 @@
         "Science Fiction",
         "Thriller"
       ],
-      "views": 52,
+      "views": 55,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Honey Bunch (2026)/Honey Bunch.mkv",
@@ -2723,7 +2723,7 @@
         "Drama",
         "Thriller"
       ],
-      "views": 1309,
+      "views": 1311,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Baby Girl (2026)/Baby Girl.mp4",
@@ -2842,7 +2842,7 @@
         "Drama",
         "Comedy"
       ],
-      "views": 1062,
+      "views": 1070,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Nari Nari Naduma Murari (2026)/Nari Nari Naduma Murari.mp4",
@@ -2874,7 +2874,7 @@
         "Drama",
         "Mystery"
       ],
-      "views": 1872,
+      "views": 1873,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/The Rip (2026)/The Rip.mp4",
@@ -2904,7 +2904,7 @@
         "Drama",
         "Comedy"
       ],
-      "views": 1657,
+      "views": 1658,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Bhartha Mahasayulaku Wignyapthi (2026)/Bhartha Mahasayulaku Wignyapthi.mp4",
@@ -2934,7 +2934,7 @@
         "Comedy",
         "Mystery"
       ],
-      "views": 3137,
+      "views": 3139,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Mana ShankaraVaraprasad Garu (2026)/Mana ShankaraVaraprasad Garu.mp4",
@@ -3112,7 +3112,7 @@
         "Thriller",
         "Drama"
       ],
-      "views": 165,
+      "views": 167,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Manjummel Boys (2024)/Manjummel Boys (2024) Malayalam 1080p PRE-HDRip x264 ESub -1TB.mp4",
@@ -3258,7 +3258,7 @@
       "genre": [
         "Romance"
       ],
-      "views": 24,
+      "views": 25,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Jee Ve Sohneya Jee (2024)/Jee Ve Sohneya Jee.mp4",
@@ -3376,7 +3376,7 @@
         "Romance",
         "Comedy"
       ],
-      "views": 307,
+      "views": 319,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Premalu (2024)/Premalu.mp4",
@@ -3406,7 +3406,7 @@
         "War",
         "Thriller"
       ],
-      "views": 154,
+      "views": 156,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Land of Bad (2024)/Land of Bad.mkv",
@@ -3903,7 +3903,7 @@
         "Comedy",
         "Crime"
       ],
-      "views": 119,
+      "views": 120,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Lift (2024)/Lift.mp4",
@@ -3933,7 +3933,7 @@
         "Drama",
         "Family"
       ],
-      "views": 54,
+      "views": 56,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Qalb (2024)/Qalb.mp4",
@@ -3990,7 +3990,7 @@
       "genre": [
         "Drama"
       ],
-      "views": 16,
+      "views": 18,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Sevappi (2024)/Sevappi.mp4",
@@ -4050,7 +4050,7 @@
         "Drama",
         "Crime"
       ],
-      "views": 90,
+      "views": 91,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Abraham Ozler (2024)/Abraham Ozler.mp4",
@@ -4079,7 +4079,7 @@
         "Action",
         "War"
       ],
-      "views": 108,
+      "views": 109,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Captain Miller (2024)/Captain Miller.mp4",
@@ -4110,7 +4110,7 @@
         "Comedy",
         "Science Fiction"
       ],
-      "views": 83,
+      "views": 84,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Hanu Man (2024)/Hanu Man.mp4",
@@ -4404,7 +4404,7 @@
         "Music",
         "Horror"
       ],
-      "views": 73,
+      "views": 76,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Siren (2024)/Siren.mkv",
@@ -4547,7 +4547,7 @@
       "genre": [
         "Horror"
       ],
-      "views": 63,
+      "views": 64,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Blink (2024)/Blink.mp4",
@@ -4576,7 +4576,7 @@
         "Action",
         "Thriller"
       ],
-      "views": 29,
+      "views": 30,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/The Contractor (2024)/The Contractor.mp4",
@@ -4606,7 +4606,7 @@
         "Comedy",
         "Family"
       ],
-      "views": 61,
+      "views": 62,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/The Donkey King (2024)/The Donkey King.mp4",
@@ -5082,7 +5082,7 @@
       "genre": [
         "Drama"
       ],
-      "views": 86,
+      "views": 88,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Paradise (2023)/Paradise.mp4",
@@ -5337,7 +5337,7 @@
         "Romance",
         "Drama"
       ],
-      "views": 142,
+      "views": 143,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Bubblegum (2023)/Bubblegum.mkv",
@@ -5397,7 +5397,7 @@
         "Romance",
         "Comedy"
       ],
-      "views": 60,
+      "views": 61,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Saba Nayagan (2023)/Saba Nayagan.mp4",
@@ -5427,7 +5427,7 @@
         "Crime",
         "Drama"
       ],
-      "views": 1317,
+      "views": 1321,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Salaar (2023)/Salaar.mp4",
@@ -5575,7 +5575,7 @@
         "Action",
         "Adventure"
       ],
-      "views": 111,
+      "views": 117,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Rebel Moon Part One - A Child of Fire (2023)/Rebel Moon Part One - A Child of Fire.mp4",
@@ -5900,7 +5900,7 @@
         "Action",
         "Comedy"
       ],
-      "views": 85,
+      "views": 87,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Back in Action (2025)/Back in Action.mp4",
@@ -5987,7 +5987,7 @@
         "Horror",
         "Thriller"
       ],
-      "views": 27,
+      "views": 29,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Choo Mantar (2025)/Choo Mantar (2025).mp4",
@@ -6134,7 +6134,7 @@
       "genre": [
         "Documentary"
       ],
-      "views": 61,
+      "views": 63,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Don't Die The Man Who Wants to Live Forever (2025)/Don't Die The Man Who Wants to Live Forever.mkv",
@@ -6163,7 +6163,7 @@
         "Drama",
         "History"
       ],
-      "views": 54,
+      "views": 55,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Unstoppable (2025)/Unstoppable.mp4",
@@ -6192,7 +6192,7 @@
         "Romance",
         "Drama"
       ],
-      "views": 869,
+      "views": 870,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Tell Me What You Want (2025)/Tell Me What You Want.mp4",
@@ -6221,7 +6221,7 @@
         "Comedy",
         "Drama"
       ],
-      "views": 1287,
+      "views": 1288,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Others (2025)/Others.mp4",
@@ -6279,7 +6279,7 @@
         "Documentary",
         "Music"
       ],
-      "views": 33,
+      "views": 34,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Moonwalk (2025)/Moonwalk.mp4",
@@ -6451,7 +6451,7 @@
       "backdrop": "https://fmftp.net/content-images/movies/backdrops/fwFOMXevu8pszcKhJ1iE4JrngND.jpg",
       "rating": 0.0,
       "genre": [],
-      "views": 58,
+      "views": 59,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Identity (2025)/Identity.mp4",
@@ -6479,7 +6479,7 @@
       "genre": [
         "Documentary"
       ],
-      "views": 74,
+      "views": 75,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/DNA (2025)/DNA.mp4",
@@ -6592,7 +6592,7 @@
       "genre": [
         "Drama"
       ],
-      "views": 376,
+      "views": 378,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Saali Mohabbat (2024)/Saali Mohabbat.mp4",
@@ -6847,7 +6847,7 @@
       "genre": [
         "Drama"
       ],
-      "views": 127,
+      "views": 132,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Bougainvillea (2024)/Bougainvillea.mp4",
@@ -7111,7 +7111,7 @@
         "Crime",
         "Thriller"
       ],
-      "views": 1022,
+      "views": 1067,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Marco (2024)/Marco.mp4",
@@ -7140,7 +7140,7 @@
         "Action",
         "Thriller"
       ],
-      "views": 57,
+      "views": 58,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Rifle Club (2024)/Rifle Club (2024) UNCUT 1080p WEBRip x264 ESub [Dual Audio][Hindi 5.1+Malayalam 5.1] -mkvC.mkv",
@@ -7171,7 +7171,7 @@
         "Comedy",
         "Family"
       ],
-      "views": 150,
+      "views": 151,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Sonic the Hedgehog 3 (2024)/Sonic the Hedgehog 3 (2024) 720p AMZN-WEB x264 ESub [Dual Audio][Hindi 5.1+English 5.1] -mkvC.mkv",
@@ -7201,7 +7201,7 @@
         "Family",
         "Thriller"
       ],
-      "views": 67,
+      "views": 69,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Fear (2024)/Fear.mp4",
@@ -7259,7 +7259,7 @@
         "Adventure",
         "Horror"
       ],
-      "views": 55,
+      "views": 58,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Operation Blood Hunt (2024)/Operation Blood Hunt.mp4",
@@ -7350,7 +7350,7 @@
         "Thriller",
         "Crime"
       ],
-      "views": 1604,
+      "views": 1610,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Pushpa The Rule - Part 2 (2024)/Pushpa The Rule - Part 2.mp4",
@@ -7381,7 +7381,7 @@
         "Thriller",
         "Crime"
       ],
-      "views": 373,
+      "views": 375,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Pushpa: The Rule - Part 2 (2024)/Pushpa The Rule - Part 2 2024.mkv",
@@ -7498,7 +7498,7 @@
         "Thriller",
         "Comedy"
       ],
-      "views": 154,
+      "views": 155,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Sookshma Darshini (2024)/Sookshma Darshini.mp4",
@@ -7528,7 +7528,7 @@
         "Action",
         "Thriller"
       ],
-      "views": 105,
+      "views": 107,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Zebra (2024)/Zebra.mp4",
@@ -7556,7 +7556,7 @@
       "genre": [
         "Thriller"
       ],
-      "views": 36,
+      "views": 37,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Nirangal Moondru (2024)/Nirangal Moondru.mp4",
@@ -7644,7 +7644,7 @@
         "Romance",
         "Fantasy"
       ],
-      "views": 157,
+      "views": 159,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Wicked (2024)/Wicked.mp4",
@@ -7880,7 +7880,7 @@
         "Action",
         "Thriller"
       ],
-      "views": 74,
+      "views": 76,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/KA (2024)/KA (2024) UNCUT 1080p WEBRip x265 HEVC ESub [Dual Audio][Hindi 2.0+Telugu 2.0] -HDHub.mp4",
@@ -7910,7 +7910,7 @@
         "Thriller",
         "Crime"
       ],
-      "views": 600,
+      "views": 607,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Lucky Baskhar (2024)/Lucky Baskhar (2024) 1080p WEBRip x264 AAC ESub.mp4",
@@ -8139,7 +8139,7 @@
         "Drama",
         "Thriller"
       ],
-      "views": 235,
+      "views": 236,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Martin (2024)/Martin.mp4",
@@ -8462,7 +8462,7 @@
         "History",
         "Thriller"
       ],
-      "views": 50,
+      "views": 51,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Sucha Soorma (2024)/Sucha Soorma.mp4",
@@ -8934,7 +8934,7 @@
       "genre": [
         "Romance"
       ],
-      "views": 204,
+      "views": 208,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Oho Enthan Baby (2025)/Oho Enthan Baby.mp4",
@@ -8993,7 +8993,7 @@
         "Adventure",
         "Action"
       ],
-      "views": 784,
+      "views": 788,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Superman (2025)/Superman.mp4",
@@ -9022,7 +9022,7 @@
         "Family",
         "Drama"
       ],
-      "views": 287,
+      "views": 296,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/3BHK (2025)/3BHK.mp4",
@@ -9051,7 +9051,7 @@
         "Comedy",
         "Drama"
       ],
-      "views": 114,
+      "views": 117,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Uppu Kappurambu (2025)/Uppu Kappurambu.mp4",
@@ -9109,7 +9109,7 @@
         "Action",
         "Drama"
       ],
-      "views": 276,
+      "views": 279,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Thammudu (2025)/Thammudu.mp4",
@@ -9139,7 +9139,7 @@
         "Comedy",
         "Drama"
       ],
-      "views": 74,
+      "views": 75,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Paranthu Po (2025)/Paranthu Po.mp4",
@@ -9257,7 +9257,7 @@
         "Action",
         "Drama"
       ],
-      "views": 789,
+      "views": 792,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/F1 The Movie (2025)/F1 The Movie.mkv",
@@ -9287,7 +9287,7 @@
         "Thriller",
         "Drama"
       ],
-      "views": 273,
+      "views": 276,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Kuberaa (2025)/Kuberaa.mp4",
@@ -9376,7 +9376,7 @@
         "Crime",
         "Drama"
       ],
-      "views": 255,
+      "views": 256,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Ronth (2025)/Ronth.mp4",
@@ -9406,7 +9406,7 @@
         "Drama",
         "Horror"
       ],
-      "views": 252,
+      "views": 259,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Bou Buttu Bhuta (2025)/Bou Buttu Bhuta.mp4",
@@ -9465,7 +9465,7 @@
         "Family",
         "Action"
       ],
-      "views": 443,
+      "views": 444,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/How to Train Your Dragon (2025)/How to Train Your Dragon.mp4",
@@ -9672,7 +9672,7 @@
         "Comedy",
         "Action"
       ],
-      "views": 403,
+      "views": 406,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Ace (2025)/Ace.mp4",
@@ -10024,7 +10024,7 @@
         "Drama",
         "Crime"
       ],
-      "views": 747,
+      "views": 755,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Retro (2025)/Retro.mp4",
@@ -10115,7 +10115,7 @@
         "Science Fiction",
         "Adventure"
       ],
-      "views": 400,
+      "views": 411,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Thunderbolts (2025)/Thunderbolts (2025).mp4",
@@ -10145,7 +10145,7 @@
         "Thriller",
         "Action"
       ],
-      "views": 1298,
+      "views": 1300,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/HIT The 3rd Case (2025)/HIT The 3rd Case.mp4",
@@ -10203,7 +10203,7 @@
         "Comedy",
         "Drama"
       ],
-      "views": 62,
+      "views": 63,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Chaurya Paatham (2025)/Chaurya Paatham.mp4",
@@ -10292,7 +10292,7 @@
         "Crime",
         "Thriller"
       ],
-      "views": 299,
+      "views": 302,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Havoc (2025)/Havoc.mkv",
@@ -10435,7 +10435,7 @@
       "backdrop": "https://fmftp.net/content-images/movies/backdrops/4D7vkNkdDnAxYkmvpRaSO9diqhq.jpg",
       "rating": 5.6,
       "genre": [],
-      "views": 413,
+      "views": 415,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Odela 2 (2025)/Odela 2.mp4",
@@ -10675,7 +10675,7 @@
         "Mystery",
         "Drama"
       ],
-      "views": 90,
+      "views": 92,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/28 Degree Celsius (2025)/28 Degree Celsius.mp4",
@@ -10762,7 +10762,7 @@
       "genre": [
         "Action"
       ],
-      "views": 316,
+      "views": 318,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Robinhood (2025)/Robinhood.mp4",
@@ -10791,7 +10791,7 @@
         "Horror",
         "Thriller"
       ],
-      "views": 210,
+      "views": 212,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/The Door (2025)/The Door.mp4",
@@ -11022,7 +11022,7 @@
       "backdrop": "https://fmftp.net/content-images/movies/backdrops/cDVfEyfAaLN5sxcMyxkykKmyuWw.jpg",
       "rating": 0.0,
       "genre": [],
-      "views": 30,
+      "views": 32,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Shanmukha (2025)/Shanmukha.mkv",
@@ -11052,7 +11052,7 @@
         "Romance",
         "Crime"
       ],
-      "views": 368,
+      "views": 369,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Court - State Vs. A Nobody (2025)/Court - State Vs. A Nobody.mp4",
@@ -11111,7 +11111,7 @@
         "Drama",
         "Thriller"
       ],
-      "views": 48,
+      "views": 50,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Gentlewoman (2025)/Gentlewoman.mp4",
@@ -11195,7 +11195,7 @@
         "Thriller",
         "Horror"
       ],
-      "views": 219,
+      "views": 221,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Sabdham (2025)/Sabdham.mp4",
@@ -11314,7 +11314,7 @@
         "Crime",
         "Thriller"
       ],
-      "views": 366,
+      "views": 370,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Officer on Duty (2025)/Officer on Duty.mp4",
@@ -11404,7 +11404,7 @@
         "Drama",
         "Thriller"
       ],
-      "views": 171,
+      "views": 172,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Thandel (2025)/Thandel.mp4",
@@ -11436,7 +11436,7 @@
         "Thriller",
         "Crime"
       ],
-      "views": 343,
+      "views": 347,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/VidaaMuyarchi (2025)/VidaaMuyarchi.mkv",
@@ -11553,7 +11553,7 @@
         "Adventure",
         "Action"
       ],
-      "views": 1064,
+      "views": 1068,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Ne Zha II (2025)/Ne Zha II.mp4",
@@ -11696,7 +11696,7 @@
         "Crime",
         "Thriller"
       ],
-      "views": 41,
+      "views": 43,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Jilabi (2025)/Jilabi.mp4",
@@ -11757,7 +11757,7 @@
         "Crime",
         "Thriller"
       ],
-      "views": 125,
+      "views": 126,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/The Shadow Strays (2024)/The Shadow Strays.mp4",
@@ -11875,7 +11875,7 @@
         "Crime",
         "Action"
       ],
-      "views": 23,
+      "views": 24,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Nice Girls (2024)/Nice Girls.mp4",
@@ -12167,7 +12167,7 @@
       "genre": [
         "Horror"
       ],
-      "views": 225,
+      "views": 227,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Pechi (2024)/Pechi.mp4",
@@ -12316,7 +12316,7 @@
         "Comedy",
         "Science Fiction"
       ],
-      "views": 252,
+      "views": 257,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Deadpool And Wolverine (2024)/Deadpool And Wolverine (2024) 720p BluRay x264 MSubs [Dual Audio][Hindi 5.1+English 5.1] -mkvC.mkv",
@@ -12494,7 +12494,7 @@
         "Fantasy",
         "Science Fiction"
       ],
-      "views": 314,
+      "views": 318,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Kalki 2898 AD (2024)/Kalki 2898 AD (2024) Hindi Dubbed 1080p PreDVDRip x264 AAC - CineVood.mkv",
@@ -12731,7 +12731,7 @@
         "Family",
         "Action"
       ],
-      "views": 103,
+      "views": 104,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Ultraman Rising (2024)/Ultraman Rising.mp4",
@@ -12760,7 +12760,7 @@
         "Action",
         "Thriller"
       ],
-      "views": 388,
+      "views": 392,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Maharaja (2024)/Maharaja.mp4",
@@ -12905,7 +12905,7 @@
         "Romance",
         "Comedy"
       ],
-      "views": 152,
+      "views": 158,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Little Hearts (2024)/Little Hearts.mp4",
@@ -12966,7 +12966,7 @@
         "Action",
         "Horror"
       ],
-      "views": 45,
+      "views": 47,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Under Paris (2024)/Under Paris (2024) 720p WEBRip x264 AAC [ Hin,Eng ] ESub.mkv",
@@ -13109,7 +13109,7 @@
       "genre": [
         "Comedy"
       ],
-      "views": 73,
+      "views": 74,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Jhamkudi (2024)/Jhamkudi (2024) 1080p WEBDL.mp4",
@@ -13463,7 +13463,7 @@
         "Drama",
         "Comedy"
       ],
-      "views": 157,
+      "views": 161,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/The Idea of You (2024)/The Idea of You.mp4",
@@ -13696,7 +13696,7 @@
         "Romance",
         "Drama"
       ],
-      "views": 6208,
+      "views": 6215,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Sugar Baby (2024)/Sugar Baby.mp4",
@@ -13728,7 +13728,7 @@
         "Thriller",
         "Comedy"
       ],
-      "views": 118,
+      "views": 121,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/The Roundup Punishment (2024)/The Roundup Punishment.mp4",
@@ -13815,7 +13815,7 @@
         "Comedy",
         "Action"
       ],
-      "views": 585,
+      "views": 589,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Aavesham (2024)/Aavesham.mp4",
@@ -13960,7 +13960,7 @@
         "Crime",
         "Thriller"
       ],
-      "views": 54,
+      "views": 56,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/White Rose (2024)/White Rose.mp4",
@@ -14022,7 +14022,7 @@
         "Action",
         "Fantasy"
       ],
-      "views": 82,
+      "views": 83,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Snake Skin Beauty (2024)/Snake Skin Beauty.mp4",
@@ -14054,7 +14054,7 @@
         "Drama",
         "Action"
       ],
-      "views": 422,
+      "views": 423,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/The Family Star (2024)/The Family Star.mp4",
@@ -14082,7 +14082,7 @@
       "genre": [
         "Drama"
       ],
-      "views": 54,
+      "views": 55,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Kalvan (2024)/Kalvan.mp4",
@@ -14139,7 +14139,7 @@
         "Horror",
         "Comedy"
       ],
-      "views": 39,
+      "views": 41,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Boomer Uncle (2024)/Boomer Uncle.mp4",
@@ -14308,7 +14308,7 @@
         "Drama",
         "Romance"
       ],
-      "views": 111,
+      "views": 113,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Yuva (2024)/Yuva.mp4",
@@ -14450,7 +14450,7 @@
       "backdrop": "https://fmftp.net/content-images/movies/backdrops/8M8dtUVe1E5iP3yMYiXTGchoayC.jpg",
       "rating": 0.0,
       "genre": [],
-      "views": 38,
+      "views": 40,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Tantra (2024)/Tantra.mp4",
@@ -14657,7 +14657,7 @@
         "Comedy",
         "Drama"
       ],
-      "views": 723,
+      "views": 724,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/People We Meet on Vacation (2026)/People We Meet on Vacation.mp4",
@@ -14773,7 +14773,7 @@
         "Drama",
         "Thriller"
       ],
-      "views": 218,
+      "views": 221,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Lockdown (2026)/Lockdown.mp4",
@@ -14859,7 +14859,7 @@
         "Drama",
         "Science Fiction"
       ],
-      "views": 11681,
+      "views": 11703,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Jana Nayagan (2026)/Jana Nayagan.mp4",
@@ -14890,7 +14890,7 @@
         "Action",
         "Drama"
       ],
-      "views": 80,
+      "views": 84,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Desert Warrior (2025)/Desert Warrior.mkv",
@@ -14922,7 +14922,7 @@
         "Fantasy",
         "Animation"
       ],
-      "views": 90,
+      "views": 91,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Mario (2025)/Mario.mkv",
@@ -14952,7 +14952,7 @@
         "Science Fiction",
         "Thriller"
       ],
-      "views": 1712,
+      "views": 1714,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/War Machine  (2025)/War Machine.mp4",
@@ -14982,7 +14982,7 @@
         "Action",
         "Thriller"
       ],
-      "views": 212,
+      "views": 214,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Kraken (2025)/Kraken.mkv",
@@ -15011,7 +15011,7 @@
         "Crime",
         "Drama"
       ],
-      "views": 184,
+      "views": 185,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Project Y (2025)/Project Y.mkv",
@@ -15069,7 +15069,7 @@
         "Action",
         "Thriller"
       ],
-      "views": 1222,
+      "views": 1223,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Retta Thala (2025)/Retta Thala.mp4",
@@ -15128,7 +15128,7 @@
         "Comedy",
         "Horror"
       ],
-      "views": 1508,
+      "views": 1510,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Anaconda (2025)/Anaconda.mp4",
@@ -15157,7 +15157,7 @@
         "Romance",
         "Drama"
       ],
-      "views": 213,
+      "views": 216,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Even if This Love Disappears from the World Tonight (2025)/Even if This Love Disappears from the World Tonight.mp4",
@@ -15185,7 +15185,7 @@
       "genre": [
         "Action"
       ],
-      "views": 2595,
+      "views": 2597,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Akhanda 2 (2025)/Akhanda 2.mp4",
@@ -15243,7 +15243,7 @@
         "Crime",
         "Drama"
       ],
-      "views": 1041,
+      "views": 1047,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/KalamKaval (2025)/KalamKaval.mp4",
@@ -15302,7 +15302,7 @@
         "Fantasy",
         "Thriller"
       ],
-      "views": 2201,
+      "views": 2204,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Troll 2 (2025)/Troll 2.mp4",
@@ -15332,7 +15332,7 @@
         "Action",
         "Crime"
       ],
-      "views": 279,
+      "views": 283,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Revolver Rita (2025)/Revolver Rita.mp4",
@@ -15363,7 +15363,7 @@
         "Romance",
         "Family"
       ],
-      "views": 1895,
+      "views": 1896,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Andhra King Taluka (2025)/Andhra King Taluka.mp4",
@@ -15394,7 +15394,7 @@
         "Crime",
         "Thriller"
       ],
-      "views": 628,
+      "views": 630,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Bank of Bhagyalakshmi (2025)/Bank of Bhagyalakshmi.mp4",
@@ -15424,7 +15424,7 @@
         "Crime",
         "Comedy"
       ],
-      "views": 346,
+      "views": 347,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Jingle Bell Heist (2025)/Jingle Bell Heist.mp4",
@@ -15453,7 +15453,7 @@
         "Drama",
         "Mystery"
       ],
-      "views": 1569,
+      "views": 1570,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Eko (2025)/Eko.mp4",
@@ -15512,7 +15512,7 @@
         "Crime",
         "Thriller"
       ],
-      "views": 432,
+      "views": 434,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Theeyavar Kulaigal Nadunga (2025)/Theeyavar Kulaigal Nadunga.mp4",
@@ -15778,7 +15778,7 @@
         "Thriller",
         "Crime"
       ],
-      "views": 2836,
+      "views": 2838,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Aaryan (2025)/Aaryan.mkv",
@@ -15838,7 +15838,7 @@
         "Crime",
         "Thriller"
       ],
-      "views": 3137,
+      "views": 3140,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Mass Jathara (2025)/Mass Jathara.mp4",
@@ -15896,7 +15896,7 @@
         "Action",
         "Thriller"
       ],
-      "views": 91,
+      "views": 93,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Safe House (2025)/Safe House.mkv",
@@ -15925,7 +15925,7 @@
         "Action",
         "War"
       ],
-      "views": 1215,
+      "views": 1216,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Sisu Road to Revenge (2025)/Sisu Road to Revenge.mp4",
@@ -15956,7 +15956,7 @@
         "Drama",
         "Romance"
       ],
-      "views": 1349,
+      "views": 1355,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Dude (2025)/Dude.mp4",
@@ -15985,7 +15985,7 @@
         "Romance",
         "Drama"
       ],
-      "views": 868,
+      "views": 869,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Telusu Kada (2025)/Telusu Kada.mp4",
@@ -16014,7 +16014,7 @@
         "Action",
         "Drama"
       ],
-      "views": 995,
+      "views": 999,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Bison Kaalamaadan (2025)/Bison Kaalamaadan.mp4",
@@ -16044,7 +16044,7 @@
         "Romance",
         "Drama"
       ],
-      "views": 1245,
+      "views": 1246,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Diesel (2025)/Diesel.mp4",
@@ -16190,7 +16190,7 @@
         "Adventure",
         "Action"
       ],
-      "views": 1045,
+      "views": 1047,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Tron Ares (2025)/Tron Ares (2025).mp4",
@@ -16249,7 +16249,7 @@
         "Action",
         "Thriller"
       ],
-      "views": 2091,
+      "views": 2121,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Kantara A Legend Chapter 1 (2025)/Kantara A Legend Chapter 1.mp4",
@@ -16365,7 +16365,7 @@
         "Crime",
         "Thriller"
       ],
-      "views": 366,
+      "views": 368,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Mantis (2025)/Mantis.mp4",
@@ -16393,7 +16393,7 @@
       "genre": [
         "Drama"
       ],
-      "views": 569,
+      "views": 571,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Homebound (2025)/Homebound.mp4",
@@ -16422,7 +16422,7 @@
         "Action",
         "Thriller"
       ],
-      "views": 1027,
+      "views": 1029,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/They Call Him OG (2025)/They Call Him OG.mp4",
@@ -16631,7 +16631,7 @@
         "Action",
         "Adventure"
       ],
-      "views": 867,
+      "views": 868,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Mirai (2025)/Mirai.mp4",
@@ -16690,7 +16690,7 @@
         "Romance",
         "Thriller"
       ],
-      "views": 844,
+      "views": 846,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Madharasi (2025)/Madharasi.mp4",
@@ -16804,7 +16804,7 @@
       "genre": [
         "Drama"
       ],
-      "views": 510,
+      "views": 533,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Arjun Chakravarthy (2025)/Arjun Chakravarthy.mp4",
@@ -16894,7 +16894,7 @@
         "Drama",
         "Family"
       ],
-      "views": 397,
+      "views": 406,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Hridayapoorvam (2025)/Hridayapoorvam.mp4",
@@ -16983,7 +16983,7 @@
         "Thriller",
         "Horror"
       ],
-      "views": 370,
+      "views": 372,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Vash Level 2 (2025)/Vash Level 2.mp4",
@@ -17044,7 +17044,7 @@
         "Thriller",
         "Drama"
       ],
-      "views": 82,
+      "views": 84,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/The Thursday Murder Club (2025)/The Thursday Murder Club.mp4",
@@ -17101,7 +17101,7 @@
         "Romance",
         "Thriller"
       ],
-      "views": 921,
+      "views": 927,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Fall for Me (2025)/Fall for Me.mp4",
@@ -17131,7 +17131,7 @@
         "Thriller",
         "Crime"
       ],
-      "views": 1760,
+      "views": 1762,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Coolie (2025)/Coolie.mp4",
@@ -17190,7 +17190,7 @@
         "Comedy",
         "Horror"
       ],
-      "views": 382,
+      "views": 384,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Bakasura Restaurant (2025)/Bakasura Restaurant.mp4",
@@ -17219,7 +17219,7 @@
         "Mystery",
         "Thriller"
       ],
-      "views": 163,
+      "views": 165,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Vritta (2025)/Vritta.mp4",
@@ -17247,7 +17247,7 @@
       "genre": [
         "Drama"
       ],
-      "views": 91,
+      "views": 93,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Kothalavadi (2025)/Kothalavadi (2025) 1080p WEBDL.mp4",
@@ -17367,7 +17367,7 @@
         "Comedy",
         "Crime"
       ],
-      "views": 205,
+      "views": 206,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/The Naked Gun (2025)/The Naked Gun.mp4",
@@ -17428,7 +17428,7 @@
         "Fantasy",
         "Drama"
       ],
-      "views": 857,
+      "views": 858,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Mahavatar Narsimha (2025)/Mahavatar Narsimha.mp4",
@@ -17458,7 +17458,7 @@
         "Drama",
         "Action"
       ],
-      "views": 335,
+      "views": 339,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Maareesan (2025)/Maareesan.mp4",
@@ -17488,7 +17488,7 @@
         "Comedy",
         "Drama"
       ],
-      "views": 379,
+      "views": 382,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Thalaivan Thalaivii (2025)/Thalaivan Thalaivii.mp4",
@@ -17782,7 +17782,7 @@
         "Science Fiction",
         "Thriller"
       ],
-      "views": 8,
+      "views": 9,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Spiderhead (2022)/SpiderHead (2022).mp4",
@@ -17990,7 +17990,7 @@
         "Crime",
         "Thriller"
       ],
-      "views": 619,
+      "views": 632,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Vikram (2022)/Vikram (2022).mp4",
@@ -18020,7 +18020,7 @@
         "Thriller",
         "Drama"
       ],
-      "views": 9,
+      "views": 11,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Lies My Sister Told Me (2022)/Lies My Sister Told Me.mp4",
@@ -18167,7 +18167,7 @@
         "Drama",
         "Thriller"
       ],
-      "views": 27,
+      "views": 29,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Puzhu (2022)/Puzhu (2022) 720p WEBRip x264 AAC [ Hin,Malayalam ] ESub.mp4",
@@ -18197,7 +18197,7 @@
         "Action",
         "Adventure"
       ],
-      "views": 553,
+      "views": 558,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Doctor Strange in the Multiverse of Madness (2022)/Doctor Strange in the Multiverse of Madness.mp4",
@@ -18227,7 +18227,7 @@
         "Drama",
         "Romance"
       ],
-      "views": 35,
+      "views": 37,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Kaathuvaakula Rendu Kaadhal (2022)/Kaathuvaakula Rendu Kaadhal (2022) UNCUT 1080p JIO WEBRip x264 ESub [Dual Audio][Hindi 2.0+Tamil 5.1] -DMV.mkv",
@@ -18256,7 +18256,7 @@
         "Romance",
         "Drama"
       ],
-      "views": 967,
+      "views": 973,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/365 Days This Day (2022)/365 Days This Day (2022).mp4",
@@ -18317,7 +18317,7 @@
         "Adventure",
         "Crime"
       ],
-      "views": 1809,
+      "views": 1816,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/K.G.F Chapter 2 (2022)/K.G.F Chapter 2 2022 1080p Hindi WEBRip AAC5.1 x264-DesiThor~1.mp4",
@@ -18347,7 +18347,7 @@
         "Drama",
         "Music"
       ],
-      "views": 17,
+      "views": 18,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Metal Lords (2022) Hindi Dubbed/Metal Lords (2022) 720p Dual Audio.mp4",
@@ -18497,7 +18497,7 @@
         "Adventure",
         "Drama"
       ],
-      "views": 706,
+      "views": 710,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/RRR (2022)/RRR 2022 Hindi 1080p WEBRip AAC5.1 x264-DesiThor.mkv",
@@ -18974,7 +18974,7 @@
         "Mystery",
         "Thriller"
       ],
-      "views": 120,
+      "views": 121,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/The Batman (2022) Hindi Dubbed/The Batman (2022) 720p HMAX-WEB x264 MSubs Dual Audio.mp4",
@@ -19153,7 +19153,7 @@
         "Thriller",
         "Adventure"
       ],
-      "views": 33,
+      "views": 34,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/The Ledge (2022)/The.Ledge.(2022).1080p.AMZN.WebRip.Multi.DDP5.1.H.264-themoviesboss.mp4",
@@ -19360,7 +19360,7 @@
         "Action",
         "Adventure"
       ],
-      "views": 180,
+      "views": 182,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Uncharted (2022)/Uncharted (2022) 720p BluRay Dual Audio Hindi-Eng x264 - ProLover.mp4",
@@ -19589,7 +19589,7 @@
         "Romance",
         "Drama"
       ],
-      "views": 413,
+      "views": 416,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Hridayam (2022)/Hridayam (2022) [Hindi Dubbed].mkv",
@@ -19849,7 +19849,7 @@
       "genre": [
         "Horror"
       ],
-      "views": 34,
+      "views": 36,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/The Accursed (2022)/The Accursed.mkv",
@@ -19877,7 +19877,7 @@
       "genre": [
         "Drama"
       ],
-      "views": 16,
+      "views": 17,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Drive My Car (2022)/Drive.My.Car.2022.BRRip.XviD.AC3-EVO.mp4",
@@ -19934,7 +19934,7 @@
       "genre": [
         "Drama"
       ],
-      "views": 140,
+      "views": 156,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Hero (2022)/Hero 2022 Hindi 1080p  DSNP WEB-DL DDP5.1 H265 HEVC ESUB-[Hasan]~1.mp4",
@@ -20042,7 +20042,7 @@
       "genre": [
         "Drama"
       ],
-      "views": 113,
+      "views": 116,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Heaven (2022)/Heaven.(2022).mp4",
@@ -20297,7 +20297,7 @@
       "backdrop": "",
       "rating": 0.0,
       "genre": [],
-      "views": 3,
+      "views": 5,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Dug Dug (2021)/Dug Dug.mkv",
@@ -20327,7 +20327,7 @@
         "Mystery",
         "Horror"
       ],
-      "views": 60,
+      "views": 62,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Anne+ (2021)/Anne+ (2021) 1080p 10bit NF WEBRip x265 HEVC [Hindi + English] DD 5.1 ESubs ~ TsS.mp4",
@@ -20471,7 +20471,7 @@
         "Crime",
         "Thriller"
       ],
-      "views": 52,
+      "views": 58,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Senapathi (2021)/Senapathi.mp4",
@@ -20736,7 +20736,7 @@
         "Comedy",
         "Family"
       ],
-      "views": 224,
+      "views": 226,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Leo (2023)/Leo.mp4",
@@ -20765,7 +20765,7 @@
         "Thriller",
         "Mystery"
       ],
-      "views": 125,
+      "views": 129,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Mangalavaaram (2023)/Mangalavaaram.mp4",
@@ -21030,7 +21030,7 @@
         "Romance",
         "Thriller"
       ],
-      "views": 553,
+      "views": 557,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Girls on Film (2023)/Girls on Film.mp4",
@@ -21090,7 +21090,7 @@
         "Horror",
         "Action"
       ],
-      "views": 175,
+      "views": 177,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Godzilla Minus One (2023)/Godzilla Minus One (2023) 720p 10bit BluRay Org [Hindi +English] AAC.5.1 Dual Audio x265 HEVC ~SHADOW [ProtonMovies].mkv",
@@ -21178,7 +21178,7 @@
         "Action",
         "War"
       ],
-      "views": 36,
+      "views": 37,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Boudica Queen of War (2023)/Boudica Queen of War.mp4",
@@ -21324,7 +21324,7 @@
         "History",
         "Action"
       ],
-      "views": 123,
+      "views": 126,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Tiger Nageswara Rao (2023)/Tiger Nageswara Rao.mp4",
@@ -21384,7 +21384,7 @@
         "Drama",
         "Crime"
       ],
-      "views": 25,
+      "views": 27,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/The Devil on Trial (2023)/The Devil on Trial.mp4",
@@ -21619,7 +21619,7 @@
         "Drama",
         "History"
       ],
-      "views": 23,
+      "views": 25,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/The Promised Land (2023)/The Promised Land.mp4",
@@ -22210,7 +22210,7 @@
         "Drama",
         "Thriller"
       ],
-      "views": 29,
+      "views": 30,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/MR-9 Do or Die (2023)/MR-9 Do or Die.mp4",
@@ -22450,7 +22450,7 @@
         "Comedy",
         "Adventure"
       ],
-      "views": 625,
+      "views": 641,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Jailer (2023)/Jailer.mp4",
@@ -22658,7 +22658,7 @@
         "Drama",
         "Fantasy"
       ],
-      "views": 56,
+      "views": 59,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Bro (2023)/Bro.mp4",
@@ -22718,7 +22718,7 @@
         "Thriller",
         "Mystery"
       ],
-      "views": 47,
+      "views": 49,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Kolai (2023)/Kolai.mp4",
@@ -22926,7 +22926,7 @@
         "Science Fiction",
         "Thriller"
       ],
-      "views": 47,
+      "views": 48,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/711 PM (2023)/711 PM.mp4",
@@ -22956,7 +22956,7 @@
         "Comedy",
         "Action"
       ],
-      "views": 62,
+      "views": 63,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Rangabali (2023)/Rangabali.mp4",
@@ -23078,7 +23078,7 @@
         "Fantasy",
         "Drama"
       ],
-      "views": 42,
+      "views": 44,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Nimona (2023)/Nimona.mp4",
@@ -23198,7 +23198,7 @@
         "Action",
         "Science Fiction"
       ],
-      "views": 125,
+      "views": 127,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Resident Evil Death Island (2023)/Resident Evil Death Island.mp4",
@@ -23229,7 +23229,7 @@
         "Adventure",
         "Fantasy"
       ],
-      "views": 154,
+      "views": 156,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Adipurush (2023)/Adipurush.mp4",
@@ -23378,7 +23378,7 @@
         "Romance",
         "Drama"
       ],
-      "views": 964,
+      "views": 976,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/My Fault (2023)/My Fault (2023).mkv",
@@ -23407,7 +23407,7 @@
         "Adventure",
         "Thriller"
       ],
-      "views": 123,
+      "views": 134,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/The Beast (2026)/The Beast.mkv",
@@ -23582,7 +23582,7 @@
       "genre": [
         "Drama"
       ],
-      "views": 11,
+      "views": 13,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Zwigato (2022)/Zwigato.mp4",
@@ -23875,7 +23875,7 @@
         "Drama",
         "Crime"
       ],
-      "views": 20,
+      "views": 21,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Mukhachitram (2022)/Mukhachitram (2022).mp4",
@@ -24048,7 +24048,7 @@
         "Thriller",
         "Action"
       ],
-      "views": 267,
+      "views": 268,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/HIT The 2nd Case (2022)/HIT The 2nd Case.mp4",
@@ -24165,7 +24165,7 @@
         "Drama",
         "Thriller"
       ],
-      "views": 68,
+      "views": 74,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Anel Meley Panithuli (2022)/Anel Meley Panithuli.mp4",
@@ -24759,7 +24759,7 @@
       "genre": [
         "Drama"
       ],
-      "views": 26,
+      "views": 29,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/The Storyteller (2022)/The Storyteller.mp4",
@@ -24789,7 +24789,7 @@
         "Horror",
         "Mystery"
       ],
-      "views": 14,
+      "views": 16,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/The Inhabitant (2022)/The Inhabitant.mp4",
@@ -24878,7 +24878,7 @@
         "Thriller",
         "Drama"
       ],
-      "views": 35,
+      "views": 36,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Eesho (2022)/Eesho (2022).mp4",
@@ -24908,7 +24908,7 @@
         "Adventure",
         "Thriller"
       ],
-      "views": 455,
+      "views": 458,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Kantara (2022)/Kantara.mp4",
@@ -25145,7 +25145,7 @@
         "Thriller",
         "Mystery"
       ],
-      "views": 27,
+      "views": 29,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Goodnight Mommy (2022)/Goodnight Mommy (2022).mp4",
@@ -25350,7 +25350,7 @@
         "Romance",
         "Comedy"
       ],
-      "views": 15,
+      "views": 17,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Love in the Villa (2022)/Love in the Villa (2022).mp4",
@@ -25497,7 +25497,7 @@
         "Fantasy",
         "Mystery"
       ],
-      "views": 20,
+      "views": 21,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/The Legend of Aqua Witch (2022)/The Legend of Aqua Witch.mp4",
@@ -25703,7 +25703,7 @@
         "Romance",
         "Drama"
       ],
-      "views": 154,
+      "views": 162,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/The Next 365 Days (2022)/The.Next.365.Days.2022..mp4",
@@ -25888,7 +25888,7 @@
         "Horror",
         "Adventure"
       ],
-      "views": 101,
+      "views": 109,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Beast (2022)/Beast aka Raw 2022 Hindi 1080p WEBRip AAC x264-DesiThor.mkv",
@@ -26008,7 +26008,7 @@
         "Comedy",
         "Thriller"
       ],
-      "views": 119,
+      "views": 121,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Bullet Train (2022)/Bullet Train (2022).mp4",
@@ -26068,7 +26068,7 @@
         "Horror",
         "Science Fiction"
       ],
-      "views": 14,
+      "views": 15,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Dead Zone (2022)/Dead Zone.mp4",
@@ -26247,7 +26247,7 @@
         "Science Fiction",
         "Thriller"
       ],
-      "views": 15,
+      "views": 20,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Nope (2022)/Nope (2022) (1080p DS4K AMZN WEBRIP SDR X265 HEVC 10bit HE-AAC Hindi + English) [ZiroMB].mp4",
@@ -26483,7 +26483,7 @@
         "Adventure",
         "Science Fiction"
       ],
-      "views": 307,
+      "views": 314,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Spider-Man Across the Spider-Verse (2023)/Spider-Man Across the Spider-Verse (2023) 720p WEBRip x264 AAC [ Hin,Eng ] ESub.mp4",
@@ -26541,7 +26541,7 @@
         "Action",
         "Thriller"
       ],
-      "views": 42,
+      "views": 44,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Kandahar (2023)/Kandahar.mp4",
@@ -26656,7 +26656,7 @@
         "Drama",
         "Action"
       ],
-      "views": 33,
+      "views": 35,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Yaadhum Oore Yaavarum Kelir (2023)/Yaadhum Oore Yaavarum Kelir.mp4",
@@ -26891,7 +26891,7 @@
         "Action",
         "Adventure"
       ],
-      "views": 110,
+      "views": 112,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/2018 (2023)/2018.mp4",
@@ -27067,7 +27067,7 @@
         "Adventure",
         "Science Fiction"
       ],
-      "views": 102,
+      "views": 103,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Knights of the Zodiac (2023)/Knights of the Zodiac (2023).mp4",
@@ -27156,7 +27156,7 @@
         "Horror",
         "Romance"
       ],
-      "views": 22,
+      "views": 23,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Neelavelicham (2023)/Neelavelicham.mp4",
@@ -27186,7 +27186,7 @@
         "Mystery",
         "Thriller"
       ],
-      "views": 310,
+      "views": 318,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Virupaksha (2023)/Virupaksha (2023).mp4",
@@ -27451,7 +27451,7 @@
         "Horror",
         "Drama"
       ],
-      "views": 52,
+      "views": 53,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Wintertide (2023)/Wintertide.mp4",
@@ -27685,7 +27685,7 @@
         "Thriller",
         "Action"
       ],
-      "views": 46,
+      "views": 48,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Awareness (2023)/Awareness.mp4",
@@ -27714,7 +27714,7 @@
         "Thriller",
         "TV Movie"
       ],
-      "views": 26,
+      "views": 28,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Spring Break Nightmare (2023)/Spring Break Nightmare.mp4",
@@ -27890,7 +27890,7 @@
         "Thriller",
         "Romance"
       ],
-      "views": 360,
+      "views": 365,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Darker Shades of Summer (2023)/Darker Shades of Summer.mp4",
@@ -28213,7 +28213,7 @@
         "Horror",
         "Comedy"
       ],
-      "views": 48,
+      "views": 52,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Romancham (2023)/Romancham.mp4",
@@ -28242,7 +28242,7 @@
         "Thriller",
         "Action"
       ],
-      "views": 32,
+      "views": 33,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Run Baby Run (2023)/Run Baby Run.mp4",
@@ -28445,7 +28445,7 @@
       "genre": [
         "Documentary"
       ],
-      "views": 27,
+      "views": 29,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/The Deepest Breath (2023)/The Deepest Breath.mp4",
@@ -28620,7 +28620,7 @@
         "Action",
         "Adventure"
       ],
-      "views": 405,
+      "views": 407,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Varisu (2023)/Varisu.mp4",
@@ -28769,7 +28769,7 @@
         "Drama",
         "Comedy"
       ],
-      "views": 32,
+      "views": 34,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Japan (2023)/Japan.mp4",
@@ -28801,7 +28801,7 @@
         "Adventure",
         "Family"
       ],
-      "views": 158,
+      "views": 169,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/The Beehive (2023)/The Beehive.mp4",
@@ -29138,7 +29138,7 @@
         "Mystery",
         "Thriller"
       ],
-      "views": 163,
+      "views": 187,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Rorschach (2022)/Rorschach (2022) 720p WEBRip x264 AAC Dual Aud [ Hin,Malayalam ] ESub.mp4",
@@ -29253,7 +29253,7 @@
       "genre": [
         "Documentary"
       ],
-      "views": 130,
+      "views": 131,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Cadaver (2022)/Cadaver.(2022).mp4",
@@ -29312,7 +29312,7 @@
         "Horror",
         "Thriller"
       ],
-      "views": 29,
+      "views": 30,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/The Mistress (2022)/The Mistress.mp4",
@@ -29431,7 +29431,7 @@
         "Drama",
         "Thriller"
       ],
-      "views": 602,
+      "views": 612,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Pushpa The Rise - Part 1 (2021)/Pushpa the Rise 2021 Hindi 720p AMZN WEBRip AAC 5.1 ESubs x264 - LOKiHD.mp4",
@@ -29991,7 +29991,7 @@
         "Adventure",
         "Fantasy"
       ],
-      "views": 329,
+      "views": 347,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Shang-Chi and the Legend of the Ten Rings (2021)/Shang Chi (2021) 720p BluRay x264 ESub [Dual Audio][Hindi 5.1+English 5.1] -mkvC.mkv",
@@ -30581,7 +30581,7 @@
         "Mystery",
         "Thriller"
       ],
-      "views": 50,
+      "views": 54,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/The Conjuring The Devil Made Me Do It (2021) Hindi Dubbed/The Conjuring The Devil Made Me Do It (2021) 720p BluRay x264 ESub [Dual Audio][Hindi 2.0+English 5.1] -mkvC.mp4",
@@ -30729,7 +30729,7 @@
         "Fantasy",
         "Adventure"
       ],
-      "views": 256,
+      "views": 257,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Mortal Kombat (2021) Hindi Dubbed/Mortal Kombat (2021) 720p BluRay x264 ESub [Dual Audio][Hindi 5.1+English 5.1] -mkvC.mp4",
@@ -30818,7 +30818,7 @@
         "Science Fiction",
         "Adventure"
       ],
-      "views": 134,
+      "views": 136,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Godzilla vs. Kong (2021) Hindi Dubbed/Godzilla vs. Kong (2021) 720p BluRay x264 ESub [Dual Audio][Hindi 5.1+English 5.1] -mkvC.mp4",
@@ -30905,7 +30905,7 @@
         "Drama",
         "Music"
       ],
-      "views": 9,
+      "views": 10,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Moxie (2021) Hindi Dubbed/Moxie (2021) 720p NF-WEB x264 MSubs [Dual Audio][Hindi 5.1+English 5.1] -mkvC.mp4",
@@ -30993,7 +30993,7 @@
         "Science Fiction",
         "Fantasy"
       ],
-      "views": 137,
+      "views": 139,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Churuli (2021)/Churuli (2021).mp4",
@@ -31140,7 +31140,7 @@
         "Horror",
         "Thriller"
       ],
-      "views": 120,
+      "views": 121,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Wrong Turn (2021)/Wrong Turn (2021) Bluray 720p Dual Audio [Hindi 2.0 English 5.1] x264 ESub 1.1GB [HDWebMovies].mp4",
@@ -31198,7 +31198,7 @@
       "genre": [
         "Drama"
       ],
-      "views": 79,
+      "views": 81,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Romantic (2021)/Romantic.mp4",
@@ -31227,7 +31227,7 @@
         "Drama",
         "Romance"
       ],
-      "views": 40,
+      "views": 44,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Love Story (2021)/Love Story (2021).mp4",
@@ -31426,7 +31426,7 @@
         "Thriller",
         "Horror"
       ],
-      "views": 17,
+      "views": 18,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Nishabdham (2020)/Nishabdham.mp4",
@@ -31601,7 +31601,7 @@
       "genre": [
         "Thriller"
       ],
-      "views": 4452,
+      "views": 4456,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Red Latex (2020)/Red Latex.mp4",
@@ -31662,7 +31662,7 @@
         "Comedy",
         "Family"
       ],
-      "views": 73,
+      "views": 74,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Sonic the Hedgehog (2020)/Sonic the Hedgehog (2020) 720p BluRay x264 ESub [Dual Audio][Hindi 5.1+English 5.1] -mkvC.mkv",
@@ -32299,7 +32299,7 @@
         "Fantasy",
         "Adventure"
       ],
-      "views": 416,
+      "views": 420,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Ne Zha (2019)/Ne Zha 2019.mp4",
@@ -32386,7 +32386,7 @@
         "Romance",
         "Family"
       ],
-      "views": 529,
+      "views": 535,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Aladdin (2019)/Aladdin (2019) 720p BluRay x264 ESub [Dual Audio][Hindi 2.0+English 5.1] -mkvC.mkv",
@@ -32474,7 +32474,7 @@
         "Science Fiction",
         "Action"
       ],
-      "views": 1122,
+      "views": 1138,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Avengers Endgame (2019)/Avengers Endgame (2019).mp4",
@@ -32621,7 +32621,7 @@
         "Drama",
         "Romance"
       ],
-      "views": 119,
+      "views": 120,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Kumbalangi Nights (2019)/Kumbalangi Nights (2019) Malayalam Proper 1080p WEBRip x265 HEVC 10bit ESub -2MRulz.mkv",
@@ -32650,7 +32650,7 @@
         "Action",
         "Drama"
       ],
-      "views": 194,
+      "views": 195,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Vinaya Vidheya Rama (2019) /Vinaya Vidheya Rama.mp4",
@@ -32912,7 +32912,7 @@
       "genre": [
         "Comedy"
       ],
-      "views": 39,
+      "views": 40,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Njan Prakashan (2018)/Njan Prakashan (2018) Malayalam 720p DVDRip x264 DD5.1 - MovCr.mkv",
@@ -33407,7 +33407,7 @@
         "Action",
         "Science Fiction"
       ],
-      "views": 949,
+      "views": 972,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Avengers Infinity War (2018)/Avengers Infinity War (2018).mp4",
@@ -33466,7 +33466,7 @@
         "Action",
         "Drama"
       ],
-      "views": 15,
+      "views": 16,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Night of 7 Years (2018)/Night of 7 Years.mp4",
@@ -33677,7 +33677,7 @@
         "Music",
         "Romance"
       ],
-      "views": 135,
+      "views": 136,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Hello! (2017)/Hello!.mp4",
@@ -33738,7 +33738,7 @@
         "Action",
         "Crime"
       ],
-      "views": 217,
+      "views": 218,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Mersal (2017)/Mersal (2017) UNCUT 720p 10bit NF WEBRip x265 HEVC [Org TV-DL Hindi AAC 2.0 ~192Kbps + Tamil AAC 2.0] ESub ~ Immortal.mkv",
@@ -33769,7 +33769,7 @@
         "Comedy",
         "Crime"
       ],
-      "views": 146,
+      "views": 148,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Kingsman The Golden Circle (2017)/Kingsman The Golden Circle (2017) 720p BluRay x264 ESub [Dual Audio][Hindi 5.1+English 5.1] -mkvC.mkv",
@@ -33916,7 +33916,7 @@
         "Action",
         "Crime"
       ],
-      "views": 14,
+      "views": 15,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Night Bus (2017)/Night Bus.mp4",
@@ -33945,7 +33945,7 @@
         "Horror",
         "Thriller"
       ],
-      "views": 22,
+      "views": 23,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Ezra (2017)/Ezra.mp4",
@@ -34175,7 +34175,7 @@
         "Romance",
         "Drama"
       ],
-      "views": 116,
+      "views": 122,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Your Name (2016)/Your Name (2016).mp4",
@@ -34205,7 +34205,7 @@
         "Crime",
         "Drama"
       ],
-      "views": 24,
+      "views": 26,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Hell or High Water (2016)/Hell or High Water.mp4",
@@ -34234,7 +34234,7 @@
         "Horror",
         "Mystery"
       ],
-      "views": 142,
+      "views": 143,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/The Wailing (2016)/The Wailing (2016) 1080p BluRay x264 ESub [Dual Audio][Hindi 5.1+Korean 5.1] -mkvC.mkv",
@@ -34291,7 +34291,7 @@
         "Horror",
         "Science Fiction"
       ],
-      "views": 7,
+      "views": 9,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/They Found Hell (2015)/They Found Hell.mp4",
@@ -34730,7 +34730,7 @@
         "Action",
         "Comedy"
       ],
-      "views": 146,
+      "views": 150,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Big Hero 6 (2014)/Big Hero 6 2014 720p BluRay x264 Dual Audio [Hindi 2.0 - English 2.0] ESub [MW].mkv",
@@ -34875,7 +34875,7 @@
       "genre": [
         "Drama"
       ],
-      "views": 4,
+      "views": 5,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Heaven Is for Real (2014)/Heaven Is for Real (2014).mkv",
@@ -34963,7 +34963,7 @@
         "Adventure",
         "Fantasy"
       ],
-      "views": 142,
+      "views": 144,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Thor The Dark World (2013)/Thor The Dark World.mp4",
@@ -35315,7 +35315,7 @@
         "Thriller",
         "Horror"
       ],
-      "views": 54,
+      "views": 56,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Tulpa Demon of Desire (2012)/Tulpa Demon of Desire.mp4",
@@ -35704,7 +35704,7 @@
         "Thriller",
         "Science Fiction"
       ],
-      "views": 58,
+      "views": 60,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Green Lantern (2011)/Green Lantern (2011) EXTENDED 720p BluRay x264 ESub [Dual Audio][Hindi 2.0+English 5.1] -mkvC.mkv",
@@ -36007,7 +36007,7 @@
         "Thriller",
         "Mystery"
       ],
-      "views": 272,
+      "views": 275,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Shutter Island (2010)/Shutter Island.mkv",
@@ -36608,7 +36608,7 @@
         "Action",
         "Adventure"
       ],
-      "views": 130,
+      "views": 131,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/The Incredible Hulk (2008)/The Incredible Hulk (2008) 720p BluRay x264 ESub [Dual Audio][Hindi 5.1+English 5.1] -mkvC.mkv",
@@ -37024,7 +37024,7 @@
       "genre": [
         "Horror"
       ],
-      "views": 48,
+      "views": 50,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Axegrinder (2006)/Axegrinder.mp4",
@@ -37505,7 +37505,7 @@
         "Crime",
         "Fantasy"
       ],
-      "views": 185,
+      "views": 187,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Kung Fu Hustle (2004)/Kung Fu Hustle.mkv",
@@ -37624,7 +37624,7 @@
         "Romance",
         "TV Movie"
       ],
-      "views": 2515,
+      "views": 2521,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Sex & the Single Mom (2003)/Sex & the Single Mom.mkv",
@@ -38278,7 +38278,7 @@
         "Drama",
         "Crime"
       ],
-      "views": 102,
+      "views": 103,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/The Green Mile (1999)/The Green Mile.mkv",
@@ -38338,7 +38338,7 @@
         "Comedy",
         "Crime"
       ],
-      "views": 131,
+      "views": 132,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Rush Hour (1998)/Rush Hour.mp4",
@@ -38426,7 +38426,7 @@
       "genre": [
         "Drama"
       ],
-      "views": 100,
+      "views": 102,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Good Will Hunting (1997)/Good Will Hunting.mkv",
@@ -38456,7 +38456,7 @@
         "Mystery",
         "Thriller"
       ],
-      "views": 189,
+      "views": 199,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Se7en (1995)/Se7en.mp4",
@@ -38485,7 +38485,7 @@
         "Action",
         "Fantasy"
       ],
-      "views": 391,
+      "views": 412,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Street Fighter (2026)/Street Fighter.mkv",
@@ -38663,7 +38663,7 @@
         "Drama",
         "Music"
       ],
-      "views": 39,
+      "views": 40,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/DJ/Duvvada Jagannadham (2017) UNCUT 720p HDRip x264 ESub [Dual Audio][Hindi DD2.0+Telugu 2.0] -Dr.S.mkv",
@@ -38691,7 +38691,7 @@
       "genre": [
         "Documentary"
       ],
-      "views": 4,
+      "views": 6,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Malayankunju (2022)/Samples/Sample_01-Malayankunju (2022) (1080p AMZN WEB-DL x265 HEVC 10bit EAC3 5.1 Malayalam mAck).mkv",
@@ -38721,7 +38721,7 @@
         "Action",
         "Adventure"
       ],
-      "views": 19923,
+      "views": 20131,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Spider-Man Brand New Day (2026)/Spider-Man Brand New Day.mp4",
@@ -38750,7 +38750,7 @@
         "Horror",
         "Thriller"
       ],
-      "views": 1435,
+      "views": 1439,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/The Devil's Mouth (2026)/The Devil's Mouth.mkv",
@@ -38809,7 +38809,7 @@
         "Comedy",
         "Drama"
       ],
-      "views": 5705,
+      "views": 5710,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Gatta Kusthi 2 (2026)/Gatta Kusthi 2.mkv",
@@ -38899,7 +38899,7 @@
         "Adventure",
         "Science Fiction"
       ],
-      "views": 818,
+      "views": 820,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Supergirl (2026)/Supergirl.mkv",
@@ -38957,7 +38957,7 @@
         "Thriller",
         "Drama"
       ],
-      "views": 1673,
+      "views": 1678,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Maa Inti Bangaram (2026)/Maa Inti Bangaram.mkv",
@@ -38986,7 +38986,7 @@
         "Action",
         "Drama"
       ],
-      "views": 103,
+      "views": 105,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/The Rise of Ashoka (2026)/The Rise of Ashoka.mkv",
@@ -39045,7 +39045,7 @@
         "Adventure",
         "Drama"
       ],
-      "views": 86,
+      "views": 87,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/A.R.M (2024)/A.R.M.mp4",
@@ -39074,7 +39074,7 @@
         "Horror",
         "Mystery"
       ],
-      "views": 26,
+      "views": 30,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Ghost Train (2024)/Ghost Train.mkv",
@@ -39102,7 +39102,7 @@
       "genre": [
         "Horror"
       ],
-      "views": 15,
+      "views": 16,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Shake, Rattle & Roll Evil Origins (2025)/Shake, Rattle & Roll Evil Origins.mkv",
@@ -39191,7 +39191,7 @@
         "Drama",
         "Thriller"
       ],
-      "views": 351,
+      "views": 353,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Rao Bahadur (2026)/Rao Bahadur.mkv",
@@ -39220,7 +39220,7 @@
         "Crime",
         "Thriller"
       ],
-      "views": 750,
+      "views": 751,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Uyir (2026)/Uyir.mp4",
@@ -39249,7 +39249,7 @@
         "Drama",
         "Thriller"
       ],
-      "views": 353,
+      "views": 363,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Balan The Boy (2026)/Balan The Boy.mkv",
@@ -39306,7 +39306,7 @@
       "genre": [
         "Action"
       ],
-      "views": 112,
+      "views": 113,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/45 (2025)/45.mkv",
@@ -39369,7 +39369,7 @@
         "Mystery",
         "Family"
       ],
-      "views": 75,
+      "views": 82,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Zootopia 2 (2025)/Zootopia 2.mp4",
@@ -39397,7 +39397,7 @@
       "genre": [
         "Thriller"
       ],
-      "views": 816,
+      "views": 820,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Johnny Jumper (2026)/Johnny Jumper.mp4",
@@ -39427,7 +39427,7 @@
         "Action",
         "Drama"
       ],
-      "views": 4843,
+      "views": 4850,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/DC (2026)/DC The Bloody Valentine.mp4",
@@ -39457,7 +39457,7 @@
         "Science Fiction",
         "Thriller"
       ],
-      "views": 462,
+      "views": 466,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/The Last House (2026)/The Last House.mp4",
@@ -39515,7 +39515,7 @@
         "Horror",
         "Thriller"
       ],
-      "views": 679,
+      "views": 696,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Aroopi (2026)/Aroopi.mp4",
@@ -39547,7 +39547,7 @@
         "Family",
         "Fantasy"
       ],
-      "views": 274,
+      "views": 283,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Minions & Monsters (2026)/Minions & Monsters.mp4",
@@ -39576,7 +39576,7 @@
         "Action",
         "Thriller"
       ],
-      "views": 1054,
+      "views": 1059,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Kattalan (2026)/Kattalan.mp4",
@@ -39634,7 +39634,7 @@
         "Romance",
         "Family"
       ],
-      "views": 73,
+      "views": 75,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Godari Gattupaina (2026)/Godari Gattupaina.mp4",
@@ -39721,7 +39721,7 @@
         "Crime",
         "Mystery"
       ],
-      "views": 34,
+      "views": 35,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Unidentified (2025)/Unidentified.mp4",
@@ -39810,7 +39810,7 @@
         "Drama",
         "Romance"
       ],
-      "views": 2079,
+      "views": 2087,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Lenin (2026)/Lenin.mkv",
@@ -39900,7 +39900,7 @@
         "Drama",
         "Action"
       ],
-      "views": 958,
+      "views": 1031,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Srinivasa Mangapuram (2026)/Srinivasa Mangapuram.mkv",
@@ -39989,7 +39989,7 @@
         "Science Fiction",
         "Romance"
       ],
-      "views": 322,
+      "views": 326,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Moda Kavida Vaatavarana (2026)/Moda Kavida Vaatavarana.mkv",
@@ -40047,7 +40047,7 @@
         "Drama",
         "Adventure"
       ],
-      "views": 13,
+      "views": 14,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/To the Max (2026)/To the Max.mkv",
@@ -40076,7 +40076,7 @@
         "Drama",
         "History"
       ],
-      "views": 12,
+      "views": 13,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Ranapati Shivray Swari Agra (2026)/Ranapati Shivray Swari Agra.mkv",
@@ -40164,7 +40164,7 @@
         "Romance",
         "Drama"
       ],
-      "views": 376,
+      "views": 385,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Nooru Kodi Vaanavil (2026)/Nooru Kodi Vaanavil.mkv",
@@ -40193,7 +40193,7 @@
         "Drama",
         "Thriller"
       ],
-      "views": 173,
+      "views": 183,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Frequency of Fear (2026)/Frequency of Fear.mp4",
@@ -40222,7 +40222,7 @@
         "Documentary",
         "Music"
       ],
-      "views": 40,
+      "views": 42,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Ninho Fame Ain't Worth It (2026)/Ninho Fame Ain't Worth It.mkv",
@@ -40252,7 +40252,7 @@
         "Drama",
         "Crime"
       ],
-      "views": 75,
+      "views": 78,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Collision Course (2026)/Collision Course.mkv",
@@ -40282,7 +40282,7 @@
         "Comedy",
         "Drama"
       ],
-      "views": 119,
+      "views": 126,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Meethe Mein Kya Hai (2026)/Meethe Mein Kya Hai.mkv",
@@ -40311,7 +40311,7 @@
         "Romance",
         "Thriller"
       ],
-      "views": 165,
+      "views": 178,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Drive - The Pretenders (2026)/Drive - The Pretenders.mp4",
@@ -40339,7 +40339,7 @@
       "genre": [
         "Drama"
       ],
-      "views": 109,
+      "views": 111,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Surviving Hurricane Otis (2026)/Surviving Hurricane Otis.mp4",
@@ -40398,7 +40398,7 @@
         "Action",
         "Drama"
       ],
-      "views": 988,
+      "views": 1032,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Ranabaali (2026)/Ranabaali.mp4",
@@ -40427,7 +40427,7 @@
         "Action",
         "Comedy"
       ],
-      "views": 5240,
+      "views": 5456,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Jailer 2 (2026)/Jailer 2.mp4",
@@ -40457,7 +40457,7 @@
         "Action",
         "Drama"
       ],
-      "views": 185,
+      "views": 200,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Comrade Kalyan (2026)/Comrade Kalyan.mp4",
@@ -40487,7 +40487,7 @@
         "Thriller",
         "Horror"
       ],
-      "views": 195,
+      "views": 208,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Apocalypse Z New World (2026)/Apocalypse Z New World.mp4",
@@ -40515,7 +40515,7 @@
       "genre": [
         "Horror"
       ],
-      "views": 125,
+      "views": 137,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Other Mommy (2026)/Other Mommy.mkv",
@@ -40545,7 +40545,7 @@
         "Drama",
         "Romance"
       ],
-      "views": 141,
+      "views": 143,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Anakapalli (2026)/Anakapalli.mkv",
@@ -40574,7 +40574,7 @@
         "Romance",
         "Drama"
       ],
-      "views": 48,
+      "views": 49,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Doing Life (2026)/Doing Life.mkv",
@@ -40604,7 +40604,7 @@
         "Crime",
         "Drama"
       ],
-      "views": 323,
+      "views": 340,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Sigma (2026)/Sigma.mp4",
@@ -40634,7 +40634,7 @@
         "Drama",
         "Action"
       ],
-      "views": 158,
+      "views": 164,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Don't Trouble the Trouble (2026)/Don't Trouble the Trouble.mp4",
@@ -40664,7 +40664,7 @@
         "Comedy",
         "Action"
       ],
-      "views": 448,
+      "views": 464,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Baththa (2026)/Baththa.mp4",
@@ -40694,7 +40694,7 @@
         "Romance",
         "Drama"
       ],
-      "views": 59,
+      "views": 60,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Meesaya Murukku 2 (2026)/Meesaya Murukku 2.mkv",
@@ -40752,7 +40752,7 @@
         "Crime",
         "Drama"
       ],
-      "views": 104,
+      "views": 110,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Dorothy (2026)/Dorothy.mp4",
@@ -40811,7 +40811,7 @@
         "Thriller",
         "Drama"
       ],
-      "views": 1222,
+      "views": 1229,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/The Paradise (2026)/The Paradise.mp4",
@@ -40840,7 +40840,7 @@
         "Adventure",
         "Thriller"
       ],
-      "views": 154,
+      "views": 163,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Heart of the Beast (2026)/Heart of the Beast.mkv",
@@ -40869,7 +40869,7 @@
         "Crime",
         "Thriller"
       ],
-      "views": 364,
+      "views": 376,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/The Dark Heaven (2026)/The Dark Heaven.mkv",
@@ -40898,7 +40898,7 @@
         "Crime",
         "Drama"
       ],
-      "views": 232,
+      "views": 241,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Daayra (2026)/Daayra.mp4",
@@ -40927,7 +40927,7 @@
         "Drama",
         "Thriller"
       ],
-      "views": 80,
+      "views": 82,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Enna Vilai (2026)/Enna Vilai (2026).mkv",
@@ -40957,7 +40957,7 @@
         "Science Fiction",
         "Adventure"
       ],
-      "views": 335,
+      "views": 372,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Resident Evil (2026)/Resident Evil.mkv",
@@ -40987,7 +40987,7 @@
         "Thriller",
         "Mystery"
       ],
-      "views": 98,
+      "views": 108,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Mahendragiri Varahi (2026)/Mahendragiri Varahi.mkv",
@@ -41073,7 +41073,7 @@
         "Action",
         "Thriller"
       ],
-      "views": 584,
+      "views": 598,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Sardar 2 (2026)/Sardar 2.mkv",
@@ -41105,7 +41105,7 @@
         "Comedy",
         "Family"
       ],
-      "views": 46,
+      "views": 48,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Forgotten Island (2026)/Forgotten Island.mp4",
@@ -41134,7 +41134,7 @@
         "Romance",
         "Drama"
       ],
-      "views": 107,
+      "views": 109,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Epic - First Semester (2026)/Epic - First Semester.mkv",
@@ -41163,7 +41163,7 @@
         "Comedy",
         "Thriller"
       ],
-      "views": 29,
+      "views": 31,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Bad Apples (2026)/Bad Apples (2026).mkv",
@@ -41192,7 +41192,7 @@
         "Action",
         "Drama"
       ],
-      "views": 334,
+      "views": 350,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Mandaadi (2026)/Mandaadi.mkv",
@@ -41279,7 +41279,7 @@
         "Action",
         "Comedy"
       ],
-      "views": 89,
+      "views": 103,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Runner (2026)/Runner.mp4",
@@ -41310,7 +41310,7 @@
         "Horror",
         "Fantasy"
       ],
-      "views": 178,
+      "views": 186,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Immortal (2026)/Immortal.mp4",
@@ -41340,7 +41340,7 @@
         "Action",
         "Science Fiction"
       ],
-      "views": 99,
+      "views": 101,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Dark Hollow (2026)/Dark Hollow.mkv",
@@ -41370,7 +41370,7 @@
         "Thriller",
         "Drama"
       ],
-      "views": 866,
+      "views": 890,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/I'm Game (2026)/I'm Game.mp4",
@@ -41398,7 +41398,7 @@
       "genre": [
         "Thriller"
       ],
-      "views": 117,
+      "views": 128,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/The Runner (2026)/The Runner.mkv",
@@ -41457,7 +41457,7 @@
         "Comedy",
         "Drama"
       ],
-      "views": 48,
+      "views": 53,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Call My Agent! The Movie (2026)/Call My Agent! The Movie.mkv",
@@ -41486,7 +41486,7 @@
         "Action",
         "Fantasy"
       ],
-      "views": 77,
+      "views": 81,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Legend of the White Dragon (2026)/Legend of the White Dragon.mp4",
@@ -41515,7 +41515,7 @@
         "Romance",
         "Drama"
       ],
-      "views": 315,
+      "views": 319,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/The Last Sunrise (2026)/The Last Sunrise.mkv",
@@ -41545,7 +41545,7 @@
         "Comedy",
         "Drama"
       ],
-      "views": 194,
+      "views": 208,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Bethlehem Kudumba Unit (2026)/Bethlehem Kudumba Unit.mkv",
@@ -41574,7 +41574,7 @@
         "Romance",
         "Comedy"
       ],
-      "views": 73,
+      "views": 80,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Modha Rathiri (2026)/Modha Rathiri.mkv",
@@ -41603,7 +41603,7 @@
         "Crime",
         "Action"
       ],
-      "views": 288,
+      "views": 292,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Khalifa (2026)/Khalifa.mp4",
@@ -41633,7 +41633,7 @@
         "Family",
         "Action"
       ],
-      "views": 263,
+      "views": 272,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Irumudi (2026)/Irumudi.mkv",
@@ -41662,7 +41662,7 @@
         "Horror",
         "Thriller"
       ],
-      "views": 39,
+      "views": 41,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Insidious Out of the Further (2026)/Insidious Out of the Further.mkv",
@@ -41691,7 +41691,7 @@
         "Drama",
         "Romance"
       ],
-      "views": 869,
+      "views": 886,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Vishwanath and Sons (2026)/Vishwanath and Sons.mp4",
@@ -41721,7 +41721,7 @@
         "Mystery",
         "Thriller"
       ],
-      "views": 60,
+      "views": 63,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/The End of Oak Street (2026)/The End of Oak Street.mkv",
@@ -41779,7 +41779,7 @@
         "Action",
         "Drama"
       ],
-      "views": 259,
+      "views": 261,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Thudakkam (2026)/Thudakkam.mkv",
@@ -41838,7 +41838,7 @@
         "Action",
         "Comedy"
       ],
-      "views": 137,
+      "views": 141,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Korean Kanakaraju (2026)/Korean Kanakaraju.mkv",
@@ -41896,7 +41896,7 @@
         "Mystery",
         "Horror"
       ],
-      "views": 71,
+      "views": 72,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Karmakhya (2026)/Karmakhya.mkv",
@@ -41925,7 +41925,7 @@
         "Mystery",
         "Thriller"
       ],
-      "views": 104,
+      "views": 105,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Newton's 3rd Law (2026)/Newton's 3rd Law.mkv",
@@ -41954,7 +41954,7 @@
         "Thriller",
         "Crime"
       ],
-      "views": 109,
+      "views": 113,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Above and Below (2026)/Above and Below.mkv",
@@ -41983,7 +41983,7 @@
         "Horror",
         "Comedy"
       ],
-      "views": 124,
+      "views": 128,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Maharaja Hostel (2026)/Maharaja Hostel.mp4",
@@ -42071,7 +42071,7 @@
         "Drama",
         "Thriller"
       ],
-      "views": 62,
+      "views": 64,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Vadhala (2026)/Vadhala.mkv",
@@ -42101,7 +42101,7 @@
         "Mystery",
         "Action"
       ],
-      "views": 143,
+      "views": 148,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Hope (2026)/SouthFreak.COM - Hope 2026 Dual Audio Hindi (Cleaned) 720p WEB-DL x264 ESubs.mkv",
@@ -42131,7 +42131,7 @@
         "Thriller",
         "Drama"
       ],
-      "views": 261,
+      "views": 262,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/I, Nobody (2026)/I, Nobody (2026).mkv",
@@ -42160,7 +42160,7 @@
         "Horror",
         "Thriller"
       ],
-      "views": 31,
+      "views": 32,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Dark (2026)/Dark.mkv",
@@ -42217,7 +42217,7 @@
       "genre": [
         "Action"
       ],
-      "views": 3,
+      "views": 5,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Rony - The Ruler (2024)/Rony - The Ruler (2024).mkv",
@@ -42247,7 +42247,7 @@
         "Crime",
         "Action"
       ],
-      "views": 13,
+      "views": 18,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Fury in the Shadows (2026)/Fury in the Shadows.mkv",
@@ -42305,7 +42305,7 @@
         "Family",
         "Romance"
       ],
-      "views": 10,
+      "views": 12,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Tula Pahata (2026)/Tula Pahata.mp4",
@@ -42452,7 +42452,7 @@
         "Action",
         "Thriller"
       ],
-      "views": 18,
+      "views": 20,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Madraskaaran (2025)/Madraskaaran.mkv",
@@ -42595,7 +42595,7 @@
         "Action",
         "Thriller"
       ],
-      "views": 61,
+      "views": 65,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Ananthan Kaadu (2026)/Ananthan Kaadu.mkv",
@@ -42623,7 +42623,7 @@
       "genre": [
         "Drama"
       ],
-      "views": 60,
+      "views": 62,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Blue (2026)/Blue.mkv",
@@ -42654,7 +42654,7 @@
         "Comedy",
         "Adventure"
       ],
-      "views": 52,
+      "views": 60,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Toy Story 5 (2026)/Toy Story 5.mkv",
@@ -42684,7 +42684,7 @@
         "Comedy",
         "Drama"
       ],
-      "views": 13,
+      "views": 14,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Heer Sara (2026)/Heer Sara.mkv",
@@ -42772,7 +42772,7 @@
         "Action",
         "Science Fiction"
       ],
-      "views": 119,
+      "views": 120,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Colony (2026)/Colony.mkv",
@@ -42860,7 +42860,7 @@
         "Comedy",
         "Drama"
       ],
-      "views": 11,
+      "views": 12,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Pitt Siyapa (2026)/Pitt Siyapa.mkv",
@@ -42948,7 +42948,7 @@
         "Action",
         "War"
       ],
-      "views": 41,
+      "views": 43,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/The Awakening (2026)/The Awakening 2026.mkv",
@@ -43007,7 +43007,7 @@
         "Comedy",
         "Thriller"
       ],
-      "views": 26,
+      "views": 32,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Ghost in the Cell (2026)/Ghost in the Cell.mkv",
@@ -43065,7 +43065,7 @@
         "History",
         "Drama"
       ],
-      "views": 16,
+      "views": 18,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/A Great Awakening (2026)/A Great Awakening.mp4",
@@ -43299,7 +43299,7 @@
         "Comedy",
         "Romance"
       ],
-      "views": 3,
+      "views": 5,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Thellavarithe Guruvaram (2021)/Thellavarithe Guruvaram.mkv",
@@ -43325,7 +43325,7 @@
       "backdrop": "https://fmftp.net/content-images/movies/backdrops/d4QwYf758Fjq1mDo2GGo2054eP9.jpg",
       "rating": 0.0,
       "genre": [],
-      "views": 9,
+      "views": 11,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Srirastu Subhamastu (2016)/Srirastu Subhamastu.mkv",
@@ -43383,7 +43383,7 @@
         "Thriller",
         "Mystery"
       ],
-      "views": 117,
+      "views": 118,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Heartland (2026)/Heartland.mkv",
@@ -43413,7 +43413,7 @@
         "Crime",
         "Thriller"
       ],
-      "views": 378,
+      "views": 387,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Never Surrender (2026)/Never Surrender.mkv",
@@ -43443,7 +43443,7 @@
         "Action",
         "Thriller"
       ],
-      "views": 682,
+      "views": 714,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Cult (2026)/Cult (2026).mkv",
@@ -43473,7 +43473,7 @@
         "Comedy",
         "Drama"
       ],
-      "views": 285,
+      "views": 298,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Haiku (2026)/Haiku (2026).mkv",
@@ -43502,7 +43502,7 @@
         "Horror",
         "Thriller"
       ],
-      "views": 279,
+      "views": 293,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/418 (2026)/418.mkv",
@@ -43532,7 +43532,7 @@
         "Thriller",
         "Mystery"
       ],
-      "views": 146,
+      "views": 154,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/The Third Murder (2026)/The Third Murder.mkv",
@@ -43561,7 +43561,7 @@
         "Romance",
         "Thriller"
       ],
-      "views": 160,
+      "views": 167,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Anbil Avan (2026)/Anbil Avan.mkv",
@@ -43591,7 +43591,7 @@
         "Crime",
         "Romance"
       ],
-      "views": 61,
+      "views": 64,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Lenin Pandiyan (2026)/Lenin Pandiyan.mkv",
@@ -43621,7 +43621,7 @@
         "Thriller",
         "Mystery"
       ],
-      "views": 195,
+      "views": 211,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Pradhama Drishtiya Kuttakkar (2026)/Pradhama Drishtiya Kuttakkar (2026).mkv",
@@ -43651,7 +43651,7 @@
         "Comedy",
         "Horror"
       ],
-      "views": 15,
+      "views": 16,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Sardaar Ji 3 (2025)/Sardaar Ji 3.mkv",
@@ -43681,7 +43681,7 @@
         "Adventure",
         "Comedy"
       ],
-      "views": 15,
+      "views": 16,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Brawlers (2026)/Brawlers.mkv",
@@ -43712,7 +43712,7 @@
         "Comedy",
         "Family"
       ],
-      "views": 30,
+      "views": 34,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Boonie Bears The Hidden Protector (2026)/Boonie Bears The Hidden Protector.mkv",
@@ -43773,7 +43773,7 @@
         "Science Fiction",
         "Comedy"
       ],
-      "views": 11,
+      "views": 12,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Cold Storage (2026)/Cold Storage.mkv",
@@ -43859,7 +43859,7 @@
       "backdrop": "",
       "rating": 0.0,
       "genre": [],
-      "views": 15,
+      "views": 16,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Demons (2024)/Demons.mkv",
@@ -43887,7 +43887,7 @@
       "genre": [
         "Drama"
       ],
-      "views": 297,
+      "views": 321,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Delhi 2021 (2026)/Delhi 2021.mkv",
@@ -43916,7 +43916,7 @@
         "Romance",
         "Comedy"
       ],
-      "views": 130,
+      "views": 139,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Clashing Through the Snow (2026)/Clashing Through the Snow.mkv",
@@ -43948,7 +43948,7 @@
         "Adventure",
         "Fantasy"
       ],
-      "views": 312,
+      "views": 346,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Steps (2026)/Steps (2026).mkv",
@@ -43978,7 +43978,7 @@
         "Romance",
         "Thriller"
       ],
-      "views": 386,
+      "views": 458,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Perfect Liars (2026)/Perfectos Mentirosos.mkv",
@@ -44008,7 +44008,7 @@
         "Action",
         "Thriller"
       ],
-      "views": 3395,
+      "views": 3729,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/O.M Operation Mole (2026)/O.M Operation Mole (2026).mkv",
@@ -44037,7 +44037,7 @@
         "Romance",
         "Drama"
       ],
-      "views": 218,
+      "views": 236,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Last Meal (2026)/Last Meal (2026).mkv",
@@ -44066,7 +44066,7 @@
         "Romance",
         "Comedy"
       ],
-      "views": 91,
+      "views": 100,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Guarding Stars (2026)/Guarding Stars.mkv",
@@ -44096,7 +44096,7 @@
         "Comedy",
         "Action"
       ],
-      "views": 945,
+      "views": 1045,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Aadarsha Kutumbam House No 47 - AK 47 (2026)/Aadarsha Kutumbam House No 47 - AK 47.mkv",
@@ -44125,7 +44125,7 @@
         "War",
         "Drama"
       ],
-      "views": 109,
+      "views": 117,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/The Mosquito Bowl (2026)/The Mosquito Bowl (2026).mkv",
@@ -44154,7 +44154,7 @@
         "Drama",
         "Family"
       ],
-      "views": 73,
+      "views": 87,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Garividi Lakshmi (2026)/Garividi Lakshmi.mkv",
@@ -44186,7 +44186,7 @@
         "Horror",
         "Fantasy"
       ],
-      "views": 181,
+      "views": 190,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Drones (2026)/Drones.mkv",
@@ -44214,7 +44214,7 @@
       "genre": [
         "Thriller"
       ],
-      "views": 111,
+      "views": 129,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Mayookha (2026)/Mayookha.mkv",
@@ -44243,7 +44243,7 @@
         "Thriller",
         "Drama"
       ],
-      "views": 22,
+      "views": 23,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Kiku Chiranjeevi (2026)/Kiku Chiranjeevi (2026).mkv",
@@ -44272,7 +44272,7 @@
         "Family",
         "Drama"
       ],
-      "views": 97,
+      "views": 112,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Hanuman Ansh (2026)/Hanuman Ansh.mkv",
@@ -44302,7 +44302,7 @@
         "Family",
         "Thriller"
       ],
-      "views": 34,
+      "views": 38,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Son Of (2026)/Son Of (2026).mkv",
@@ -44358,7 +44358,7 @@
       "genre": [
         "Action"
       ],
-      "views": 16,
+      "views": 17,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/The Raid (2026)/The Raid (2026).mkv",
@@ -44417,7 +44417,7 @@
         "Animation",
         "Action"
       ],
-      "views": 107,
+      "views": 113,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Street Fighter (1994)/Street Fighter.mp4",
@@ -44445,7 +44445,7 @@
       "genre": [
         "Drama"
       ],
-      "views": 101,
+      "views": 122,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/The Hunchback, Soul of Paris (2026)/The Hunchback, Soul of Paris.mkv",
@@ -44473,7 +44473,7 @@
       "genre": [
         "Drama"
       ],
-      "views": 19,
+      "views": 22,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/The Child (2026)/The Child.mkv",
@@ -44503,7 +44503,7 @@
         "Drama",
         "Family"
       ],
-      "views": 80,
+      "views": 95,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Summer Holidays (2026)/Summer Holidays.mkv",
@@ -44534,7 +44534,7 @@
         "Crime",
         "Action"
       ],
-      "views": 2499,
+      "views": 2862,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Scene (2026)/Scene.mp4",
@@ -44563,7 +44563,7 @@
         "Drama",
         "Thriller"
       ],
-      "views": 6,
+      "views": 8,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/The Social Reckoning (2026)/The Social Reckoning.mkv",
@@ -44592,7 +44592,7 @@
         "Drama",
         "Romance"
       ],
-      "views": 35,
+      "views": 36,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Sense and Sensibility (2026)/Sense and Sensibility.mkv",
@@ -44623,7 +44623,7 @@
         "Science Fiction",
         "Drama"
       ],
-      "views": 2,
+      "views": 3,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/April X (2025)/April X.mkv",
@@ -44681,7 +44681,7 @@
         "Drama",
         "Thriller"
       ],
-      "views": 18,
+      "views": 27,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/The Narmada Story (2026)/The Narmada Story.mkv",
@@ -44710,7 +44710,7 @@
         "Comedy",
         "Music"
       ],
-      "views": 4,
+      "views": 5,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/hindidub/Banger (2025)/Banger.mkv",
@@ -44757,7 +44757,477 @@
       "runtime": 0,
       "watch_page": "https://fmftp.net/watch?type=MOVIE&id=21489",
       "stream_url": "https://fmftp.net/data/disk-1/movies/hindidub/Nina (2024)/Nina.mkv"
+    },
+    "My Crazy Feminist Girlfriend": {
+      "id": "23120",
+      "year": "2026",
+      "tvg_logo": "https://fmftp.net/content-images/movies/posters/wifnHZrBBmCdV3qlnFNQVoOV2su.jpg",
+      "backdrop": "https://fmftp.net/content-images/movies/backdrops/pdMyjet825NClkQFC5b6GSp3og5.jpg",
+      "rating": 6.5,
+      "genre": [
+        "Romance",
+        "Comedy"
+      ],
+      "views": 16,
+      "links": [
+        {
+          "url": "https://fmftp.net/data/disk-1/movies/hindidub/My Crazy Feminist Girlfriend (2026)/My Crazy Feminist Girlfriend.mkv",
+          "language": "Hindi dubbed",
+          "quality": "",
+          "watch_page": "https://fmftp.net/watch?type=MOVIE&id=23120",
+          "type": "stream"
+        }
+      ],
+      "overview": "A man's beloved ex becomes an unapologetic feminist, clashing head-on with him over love and rights.",
+      "casts": "Mei Nagano, Taisei Kido, Junki Tozuka, Maho Nonami, Sotaro Tanaka, Hiroki Konno, Manami Higa, Yumi Aso, Asuka Saito",
+      "imdb_id": "tt39107065",
+      "tmdb_id": "1591961",
+      "trailers": "kDRfF7H4B7Q",
+      "runtime": 0,
+      "watch_page": "https://fmftp.net/watch?type=MOVIE&id=23120",
+      "stream_url": "https://fmftp.net/data/disk-1/movies/hindidub/My Crazy Feminist Girlfriend (2026)/My Crazy Feminist Girlfriend.mkv"
+    },
+    "Bhogi": {
+      "id": "23111",
+      "year": "2026",
+      "tvg_logo": "https://fmftp.net/content-images/movies/posters/uxHWjikvXrrIKwovfOBE3W3dPFY.jpg",
+      "backdrop": "https://fmftp.net/content-images/movies/backdrops/4osberDmqjznGiwm6jjaw9AXejw.jpg",
+      "rating": 0.0,
+      "genre": [
+        "Action",
+        "Drama"
+      ],
+      "views": 166,
+      "links": [
+        {
+          "url": "https://fmftp.net/data/disk-1/movies/hindidub/Bhogi (2026)/Bhogi.mkv",
+          "language": "Hindi dubbed",
+          "quality": "",
+          "watch_page": "https://fmftp.net/watch?type=MOVIE&id=23111",
+          "type": "stream"
+        }
+      ],
+      "overview": "In the fictional village of Boggula Gutta, labourer Kammari Ganga is taken away by landlords, prompting fierce warnings about the consequences and his own rebellious response to those who wronged him.",
+      "casts": "Sharwanand, Anupama Parameswaran, Dimple Hayathi, Dayanand Reddy, Rohit Pathak, Aadukalam Naren",
+      "imdb_id": "tt33056753",
+      "tmdb_id": "1450342",
+      "trailers": "dWOYaZ2gb9I",
+      "runtime": 0,
+      "watch_page": "https://fmftp.net/watch?type=MOVIE&id=23111",
+      "stream_url": "https://fmftp.net/data/disk-1/movies/hindidub/Bhogi (2026)/Bhogi.mkv"
+    },
+    "John Doe": {
+      "id": "23117",
+      "year": "2026",
+      "tvg_logo": "https://fmftp.net/content-images/movies/posters/rplUk1YBmMOYFQD1caNyTmY1F0u.jpg",
+      "backdrop": "https://fmftp.net/content-images/movies/backdrops/phqVN0jRiLT8PqYc7TUqQ6HrGBx.jpg",
+      "rating": 8.5,
+      "genre": [
+        "Action",
+        "Mystery",
+        "Thriller"
+      ],
+      "views": 141,
+      "links": [
+        {
+          "url": "https://fmftp.net/data/disk-1/movies/hindidub/John Doe (2026)/John Doe.mkv",
+          "language": "Hindi dubbed",
+          "quality": "",
+          "watch_page": "https://fmftp.net/watch?type=MOVIE&id=23117",
+          "type": "stream"
+        }
+      ],
+      "overview": "A police officer investigates a young boy's disappearance and uncovers a serial murder case involving 17 other missing children in a Tamil Nadu town.",
+      "casts": "Arjun Das, Sanchana Natarajan, Zaara Vineet, Anupama Kumar, Archana Chandhoke, Badava Gopi, Niirav Sudharson, Jayaprakash, Karthik Kumar, Bhavana Vijayan, Shrishti Singh",
+      "imdb_id": "tt49855692",
+      "tmdb_id": "1655020",
+      "trailers": "",
+      "runtime": 0,
+      "watch_page": "https://fmftp.net/watch?type=MOVIE&id=23117",
+      "stream_url": "https://fmftp.net/data/disk-1/movies/hindidub/John Doe (2026)/John Doe.mkv"
+    },
+    "Itllu Arjuna": {
+      "id": "23116",
+      "year": "2026",
+      "tvg_logo": "https://fmftp.net/content-images/movies/posters/305TOBJYCjuZriRu9FrbRHOprPX.jpg",
+      "backdrop": "https://fmftp.net/content-images/movies/backdrops/w2wlWZwPeQFGpSlkOv7RPFjNFPg.jpg",
+      "rating": 6.5,
+      "genre": [
+        "Action",
+        "Romance",
+        "Thriller"
+      ],
+      "views": 42,
+      "links": [
+        {
+          "url": "https://fmftp.net/data/disk-1/movies/hindidub/Itllu Arjuna (2026)/Itllu Arjuna (2026).mkv",
+          "language": "Hindi dubbed",
+          "quality": "",
+          "watch_page": "https://fmftp.net/watch?type=MOVIE&id=23116",
+          "type": "stream"
+        }
+      ],
+      "overview": "A speech-impaired Arjun finds love in Keerthi, while trying to escape his past — until an unexpected encounter draws him into a massive criminal plot.",
+      "casts": "Aniesh, Anaswara Rajan, Vennela Kishore, Mukesh Rishi, Kalaiyarasan, Elango Kumaravel, Brahmaji, Getup Srinu, Raghu Babu, Aruna Bhikshu, Mime Gopi, Praveena Lalithabai, G Rohan Roy",
+      "imdb_id": "tt39131708",
+      "tmdb_id": "1440539",
+      "trailers": "ODlW6PdzAYE",
+      "runtime": 0,
+      "watch_page": "https://fmftp.net/watch?type=MOVIE&id=23116",
+      "stream_url": "https://fmftp.net/data/disk-1/movies/hindidub/Itllu Arjuna (2026)/Itllu Arjuna (2026).mkv"
+    },
+    "DNK": {
+      "id": "23114",
+      "year": "2026",
+      "tvg_logo": "https://fmftp.net/content-images/movies/posters/3KrtkdQJa8QHnydwBOaaQ9oW3Lk.jpg",
+      "backdrop": "https://fmftp.net/content-images/movies/backdrops/sdqt5U97QRDLMgKyn5dXfpQjrGp.jpg",
+      "rating": 7.0,
+      "genre": [
+        "Comedy",
+        "Crime"
+      ],
+      "views": 16,
+      "links": [
+        {
+          "url": "https://fmftp.net/data/disk-1/movies/hindidub/DNK (2026)/DNK (2026).mkv",
+          "language": "Hindi dubbed",
+          "quality": "",
+          "watch_page": "https://fmftp.net/watch?type=MOVIE&id=23114",
+          "type": "stream"
+        }
+      ],
+      "overview": "A young man with a compulsive stealing habit brings trouble upon his family, who must deal with the consequences of his actions.",
+      "casts": "Mouli, Sushmita Shetty, Ali, Raghu Babu, Rajitha, Bhadram, Gundu Sudarshan, Ramana Bhargava",
+      "imdb_id": "tt43738410",
+      "tmdb_id": "1641520",
+      "trailers": "",
+      "runtime": 0,
+      "watch_page": "https://fmftp.net/watch?type=MOVIE&id=23114",
+      "stream_url": "https://fmftp.net/data/disk-1/movies/hindidub/DNK (2026)/DNK (2026).mkv"
+    },
+    "Bouma": {
+      "id": "23112",
+      "year": "2026",
+      "tvg_logo": "https://fmftp.net/content-images/movies/posters/l526Yk6NJeEhxSx9dmRMPOwt3tT.jpg",
+      "backdrop": "https://fmftp.net/content-images/movies/backdrops/4tD7acmUkvWklzOYEHjyYJ6VWMl.jpg",
+      "rating": 6.5,
+      "genre": [
+        "Mystery",
+        "Thriller"
+      ],
+      "views": 95,
+      "links": [
+        {
+          "url": "https://fmftp.net/data/disk-1/movies/hindidub/Bouma (2026)/Bouma.mkv",
+          "language": "Hindi dubbed",
+          "quality": "",
+          "watch_page": "https://fmftp.net/watch?type=MOVIE&id=23112",
+          "type": "stream"
+        }
+      ],
+      "overview": "A struggling singer returns to an isolated, secret-shrouded estate tied to her own forgotten past. Simultaneously, a police investigation into a series of missing women intersects with the estate, blurring past memories and active crime.",
+      "casts": "Dileesh Pothan, Vineeth Radhakrishnan, Sagar Surya, Revathy Sharma, Aditi Balan, Madhupal, Lenaa, Mokksha, Merin Philip, Raghunath Paleri, Jaffer Idukki, Vijay Babu, Manikuttan, Sajin Cherukayil, Nilja K. Baby, Jain Andrews, Binoj Villya, Nazlin Jameela Saleem, Senthil Krishna Rajamani, Bhagath Manuel, Aparna Jones, Bibin Perumbilli, Kavya S Bhanu, Bassam Kadhiyar, Praveena, Dileep Menon",
+      "imdb_id": "tt44878818",
+      "tmdb_id": "1733518",
+      "trailers": "0PT0kKtYqvg",
+      "runtime": 0,
+      "watch_page": "https://fmftp.net/watch?type=MOVIE&id=23112",
+      "stream_url": "https://fmftp.net/data/disk-1/movies/hindidub/Bouma (2026)/Bouma.mkv"
+    },
+    "Mookuthi Amman 2": {
+      "id": "23119",
+      "year": "2026",
+      "tvg_logo": "https://fmftp.net/content-images/movies/posters/48gNsyQg8CCTdcGEcqIdXiZWqIu.jpg",
+      "backdrop": "https://fmftp.net/content-images/movies/backdrops/mxrT9YpOPuLq2PpSehAuCGCqu8r.jpg",
+      "rating": 4.5,
+      "genre": [
+        "Fantasy",
+        "Drama",
+        "Comedy"
+      ],
+      "views": 99,
+      "links": [
+        {
+          "url": "https://fmftp.net/data/disk-1/movies/hindidub/Mookuthi Amman 2 (2026)/Mookuthi Amman 2.mkv",
+          "language": "Hindi dubbed",
+          "quality": "",
+          "watch_page": "https://fmftp.net/watch?type=MOVIE&id=23119",
+          "type": "stream"
+        }
+      ],
+      "overview": "A queen sacrifices herself to protect her son, the prince, from invading enemies.Mookuthi Amman returns to protect the child and confronts a mysterious woman who embodies a new and dangerous evil.",
+      "casts": "Nayanthara, Urvashi, Regena Cassandrra, Yogi Babu, Duniya Vijay, Myna Nandhini, Ramachandra Raju, Abhinaya, Singampuli, VR Suwaminathan Rajesh, Sivakumar, Sunil Varma, Varshini Venkat, Pazha Karuppaiah, Ananda Adhista Lakshmi, Nithin Sathya, Deblina Chaki, Khusbhu Sundar, Sneha, Iniya, Ajay Ghosh, Vichu Vishwanath, Arjai, V.J. Ashiq, Ilavarasu, Y. G. Mahendran, Avinash, Tanishka Mohan, Deepa Venkat, Jaayeshree Chaki, Anandhi Ajay",
+      "imdb_id": "tt32909364",
+      "tmdb_id": "1327835",
+      "trailers": "",
+      "runtime": 0,
+      "watch_page": "https://fmftp.net/watch?type=MOVIE&id=23119",
+      "stream_url": "https://fmftp.net/data/disk-1/movies/hindidub/Mookuthi Amman 2 (2026)/Mookuthi Amman 2.mkv"
+    },
+    "Orijinal": {
+      "id": "23121",
+      "year": "2026",
+      "tvg_logo": "https://fmftp.net/content-images/movies/posters/6awkjiQxV4y8R19cDuHvBg85iyK.jpg",
+      "backdrop": "https://fmftp.net/content-images/movies/backdrops/vTninyGucuZViOAQGbLs3fPaBcc.jpg",
+      "rating": 5.7,
+      "genre": [
+        "Science Fiction",
+        "Thriller"
+      ],
+      "views": 10,
+      "links": [
+        {
+          "url": "https://fmftp.net/data/disk-1/movies/hindidub/Orijinal (2026)/Orijinal.mkv",
+          "language": "Hindi dubbed",
+          "quality": "",
+          "watch_page": "https://fmftp.net/watch?type=MOVIE&id=23121",
+          "type": "stream"
+        }
+      ],
+      "overview": "Orijinal is a time-travel story that blends humour, fantasy, thriller, and emotion. At its heart is the unusual bond between two versions of the same person from different timelines.",
+      "casts": "Sreenath Bhasi, Abhiram Radhakrishnan, Rajesh Madhavan, Safwan, Binu Pappu, Femina George, Sreekanth Vettiyar, Stini Francis, Gokulan, Arun Pradeep, Subin Tarzan, Salim Hassan, Dinesh Prabhakar, Rajesh Paravoor, Shameer Khan, Lala Malappuram, Haris Saleem, Arshad Bin Altaf, Viru Vivek, Aneesh G Menon, Althaf Salim, Nihal Nizam, Usha KK Payyanur, Nibraz Noushad, Ameen",
+      "imdb_id": "tt43986787",
+      "tmdb_id": "1740967",
+      "trailers": "l7gkNLquGTw",
+      "runtime": 0,
+      "watch_page": "https://fmftp.net/watch?type=MOVIE&id=23121",
+      "stream_url": "https://fmftp.net/data/disk-1/movies/hindidub/Orijinal (2026)/Orijinal.mkv"
+    },
+    "Clayface": {
+      "id": "23113",
+      "year": "2026",
+      "tvg_logo": "https://fmftp.net/content-images/movies/posters/9l1NuFjel2j89hiuiJbsxfblqjy.jpg",
+      "backdrop": "https://fmftp.net/content-images/movies/backdrops/egKlexikp6Gty2xgd7TacPnS3oF.jpg",
+      "rating": 7.71,
+      "genre": [
+        "Horror",
+        "Thriller",
+        "Science Fiction"
+      ],
+      "views": 6,
+      "links": [
+        {
+          "url": "https://fmftp.net/data/disk-1/movies/hindidub/Clayface (2026)/Clayface.mkv",
+          "language": "Hindi dubbed",
+          "quality": "",
+          "watch_page": "https://fmftp.net/watch?type=MOVIE&id=23113",
+          "type": "stream"
+        }
+      ],
+      "overview": "Matt Hagen's meteoric rise from Gotham street kid to Hollywood leading man is tragically cut short when a local crime boss's actions leave him horribly disfigured. Abandoned by his team and with nothing left, Matt seeks out a cutting edge treatment that miraculously returns him to his former self… but also unexpectedly affects his grip on reality, spiraling him down a destructive path of all-consuming revenge.",
+      "casts": "Tom Rhys Harries, Naomi Ackie, Eddie Marsan, Max Minghella, David Dencik, Tim Faraday, Naomi Joy Todd, Melanie-Joyce Bermudez, Emma Monnickendam, Joshua James, Liam Lau Fernandez, Chris Rogers, Anna Francolini, Lincoln Conway, Florian Clare, Nancy Carroll, Fode Simbo, Reanna Bleu, Joseph May, Rob Brydon, Emily Florence, Joana Ribeiro, Mette Linturi, Jake Curran, Wil Coban, Alana Maria, Jed Aukin, Rachel Handshaw, Elliot Cowan, Brandon Bassir, Tomisin Ajani, Bruce Lester Johnson, Alex Michael Stoll, Ishtar Currie Wilson, Kandy Rohmann, Vera Chok, Pamela Nomvete, Peter Brooke, Will Keen, Becky Bush, Isio Ighofose, Pedro Leandro, Seth Isaac Thomas, Alexander Tol, Ayla Wheatley, Patrick England, Olivia-Mai Barrett, Lucia Bonbright, Chloe Zeitounian, Angie Hsu, Adam Silver, Natalie Vaughan, Amelia Cook, Candace Leung, Taye Matthew, Ruby Sear, Derek Siow, Gina Bramhill, Vaughn Johseph, Jasper Dweck, Tanya Moodie, David Menkin, Wallis Currie-Wood, Demetri Goritsas, Juan Hernandez, Samson Ajewole, Daniel Tuite, Francesca Corney, Daniel Betts, Yoav Besorai, Jack Colgrave Hirst, Baba Oyejide, DeAngelo Jones, Patrick Flannery, Daniela Norman, Mark Holden, James Pedley-Holden, Adam Shaw, Corey Johnson, Aaron Paul",
+      "imdb_id": "tt34890576",
+      "tmdb_id": "1400940",
+      "trailers": "f7jlCqdtwdM, KCR-rz0YfD4, OGO4Mqvo3jI",
+      "runtime": 0,
+      "watch_page": "https://fmftp.net/watch?type=MOVIE&id=23113",
+      "stream_url": "https://fmftp.net/data/disk-1/movies/hindidub/Clayface (2026)/Clayface.mkv"
+    },
+    "Aaram": {
+      "id": "23110",
+      "year": "2026",
+      "tvg_logo": "https://fmftp.net/content-images/movies/posters/iH2huh620QFUEfOr1UYE4IMkLCR.jpg",
+      "backdrop": "https://fmftp.net/content-images/movies/backdrops/7hyI0nRJWAEhNeE0a314q4LRzo3.jpg",
+      "rating": 6.5,
+      "genre": [
+        "Crime",
+        "Thriller",
+        "Drama"
+      ],
+      "views": 143,
+      "links": [
+        {
+          "url": "https://fmftp.net/data/disk-1/movies/hindidub/Aaram (2026)/Aaram.mkv",
+          "language": "Hindi dubbed",
+          "quality": "",
+          "watch_page": "https://fmftp.net/watch?type=MOVIE&id=23110",
+          "type": "stream"
+        }
+      ],
+      "overview": "An honest police officer finds himself ensnared in a web of guilt, fear, and moral conflict as institutional pressure and personal integrity collide.",
+      "casts": "Saiju Kurup, Siddique, Askar Ali, Sudhi Koppa, Anju Kurian, Sudheesh, Unni Lalu, Ajit Koshy, Manoj K U, Shaheen Siddique, Appunni Sasi, Meera Vasudevan, Surabhi Santosh, Gokulan, Riyas Narmakala, Jayaraj Warrier, Dinesh Prabhakar, Vinod Kedamangalam, Harith Vijayakrishnan, Jins Baskar, Nebish Benson, Ansha Mohan, Letha Das",
+      "imdb_id": "tt39460608",
+      "tmdb_id": "1624274",
+      "trailers": "H3dGr4NUFvw",
+      "runtime": 0,
+      "watch_page": "https://fmftp.net/watch?type=MOVIE&id=23110",
+      "stream_url": "https://fmftp.net/data/disk-1/movies/hindidub/Aaram (2026)/Aaram.mkv"
+    },
+    "7 Dogs": {
+      "id": "23109",
+      "year": "2026",
+      "tvg_logo": "https://fmftp.net/content-images/movies/posters/qK0l8mzBwiMV6N2lHTFccRVddLN.jpg",
+      "backdrop": "https://fmftp.net/content-images/movies/backdrops/4atbuigi6il1dEMSt3BkR8RvmV6.jpg",
+      "rating": 5.5,
+      "genre": [
+        "Action",
+        "Comedy"
+      ],
+      "views": 2,
+      "links": [
+        {
+          "url": "https://fmftp.net/data/disk-1/movies/hindidub/7 Dogs (2026)/7 Dogs.mkv",
+          "language": "Hindi dubbed",
+          "quality": "",
+          "watch_page": "https://fmftp.net/watch?type=MOVIE&id=23109",
+          "type": "stream"
+        }
+      ],
+      "overview": "Interpol agent Khalid Al-Azzazi joins forces with Ghali Abu Dawood from the 7 Dogs crime syndicate to fight drug trafficking.",
+      "casts": "Ahmad Ezz, Karim Abdel Aziz, Monica Bellucci, Tara Emad, Sandy Bella, Hana Al Zahed, Giancarlo Esposito, Martin Lawrence, Nasser Al Qasabi, Max Huang, Sanjay Dutt, Menna Shalabi, Francis Ngannou, Maya Aboul Hosn, Sayed Ragab, Hala Sedki, Salman Khan, Shadhiboo, Najath Bin Abdurahiman, Jacob Hansen, Lin He Rong",
+      "imdb_id": "tt35512499",
+      "tmdb_id": "1316427",
+      "trailers": "Kki2D_5l5bM",
+      "runtime": 0,
+      "watch_page": "https://fmftp.net/watch?type=MOVIE&id=23109",
+      "stream_url": "https://fmftp.net/data/disk-1/movies/hindidub/7 Dogs (2026)/7 Dogs.mkv"
+    },
+    "Sahan": {
+      "id": "23123",
+      "year": "2026",
+      "tvg_logo": "https://fmftp.net/content-images/movies/posters/absfbmzvZcvAFqSDKTT0QujvkR3.jpg",
+      "backdrop": "https://fmftp.net/content-images/movies/backdrops/rHlevT9p9jUJ5S7AsDh7EcDaeWw.jpg",
+      "rating": 0.0,
+      "genre": [
+        "Thriller"
+      ],
+      "views": 2,
+      "links": [
+        {
+          "url": "https://fmftp.net/data/disk-1/movies/hindidub/Sahan (2026)/Sahan.mkv",
+          "language": "Hindi dubbed",
+          "quality": "",
+          "watch_page": "https://fmftp.net/watch?type=MOVIE&id=23123",
+          "type": "stream"
+        }
+      ],
+      "overview": "Imran Sheikh is a man of dual identities, maintaining a polished, gentlemanly image in public while harboring a volatile nature behind closed doors. His wife, Nusrat, finds herself trapped in a cycle of constant adaptation, struggling to satisfy his increasingly unpredictable and suffocating demands. Despite the growing emotional toll, she remains dedicated to saving their crumbling marriage through sheer endurance. However, her efforts to maintain peace eventually reach a breaking point as the domestic friction escalates. What began as a desperate attempt at harmony soon spirals into a dark and dangerous reality, as things take a sudden, ugly turn.",
+      "casts": "Vishal Om Prakash, Pragya Maheshwari, Manoj Bakshi, Arvind Kumar, Rohit, Lavina Tandon",
+      "imdb_id": "tt42363501",
+      "tmdb_id": "1696678",
+      "trailers": "",
+      "runtime": 0,
+      "watch_page": "https://fmftp.net/watch?type=MOVIE&id=23123",
+      "stream_url": "https://fmftp.net/data/disk-1/movies/hindidub/Sahan (2026)/Sahan.mkv"
+    },
+    "I Really Love My Husband": {
+      "id": "23115",
+      "year": "2025",
+      "tvg_logo": "https://fmftp.net/content-images/movies/posters/9UMDSQzBTFJ4pXZ3MMDFmYPLvov.jpg",
+      "backdrop": "https://fmftp.net/content-images/movies/backdrops/4CGzSChYf7NfAInAp6mu4pRbzsw.jpg",
+      "rating": 6.6,
+      "genre": [
+        "Drama",
+        "Comedy",
+        "Romance"
+      ],
+      "views": 0,
+      "links": [
+        {
+          "url": "https://fmftp.net/data/disk-1/movies/hindidub/I Really Love My Husband (2025)/I Really Love My Husband.mkv",
+          "language": "Hindi dubbed",
+          "quality": "",
+          "watch_page": "https://fmftp.net/watch?type=MOVIE&id=23115",
+          "type": "stream"
+        }
+      ],
+      "overview": "When a woman grows disillusioned with her golden-boy husband during their tropical honeymoon, she recruits an enigmatic expat to spice things up—for better or worse.",
+      "casts": "Madison Lanesey, Travis Quentin Young, Arta Gee, Lisa Jacqueline Starrett, Elizabeth de Robbins, Armodio Sophia, Meggan Taylor, Mitch Bisschop, Amberlin Morse",
+      "imdb_id": "tt30575838",
+      "tmdb_id": "1422119",
+      "trailers": "CthSOTubnXM, knI2g3s5_q4",
+      "runtime": 0,
+      "watch_page": "https://fmftp.net/watch?type=MOVIE&id=23115",
+      "stream_url": "https://fmftp.net/data/disk-1/movies/hindidub/I Really Love My Husband (2025)/I Really Love My Husband.mkv"
+    },
+    "Month of Madhu": {
+      "id": "23118",
+      "year": "2023",
+      "tvg_logo": "https://fmftp.net/content-images/movies/posters/u4TzYGDWZecR69x139wfRUxjDUr.jpg",
+      "backdrop": "https://fmftp.net/content-images/movies/backdrops/g21yahLD27FgUHJMZH7uwAnBVYy.jpg",
+      "rating": 6.3,
+      "genre": [
+        "Drama",
+        "Romance"
+      ],
+      "views": 2,
+      "links": [
+        {
+          "url": "https://fmftp.net/data/disk-1/movies/hindidub/Month of Madhu (2023)/Month of Madhu.mkv",
+          "language": "Hindi dubbed",
+          "quality": "",
+          "watch_page": "https://fmftp.net/watch?type=MOVIE&id=23118",
+          "type": "stream"
+        }
+      ],
+      "overview": "Madhumati, a 19-year-old Indo-American girl, whose visit to Vizag for a family wedding takes an unforeseen turn after a clash with her mother. Meanwhile, Madhusudhan, a separated and unemployed man, grapples with his failing marriage to Lekha. Their paths cross one evening, setting the stage for profound explorations of relationships and self.",
+      "casts": "Naveen Chandra, Swathi Reddy, Shreya Navile, Gnaneswari Kandregula, Chaitu Babu, Raghav Rudra Mulpuru, Harsha Chemudu, Raja Chembolu, Manjula Ghattamaneni, Ruchitha Sadineni, Raja Ravindra, Kishore Kumar Polimera, Mourya Siddavaram, Bharath Bhooshan, Surabhi Prabhavathi, Uma Yg, Madhavi Latha, Vamsiraj Nekkanti, Mani, Jonas David, Mahin, Harsha Chokka, Yashu Chitrada, Mallika Madina, Vamsi Mahesh Kapoorya, Smitha Nair, Ravi Shankar Mantha, Rajeshwari Gadicherla, Sandhya Rani, Sowjanya, Lohith Kalyan, Sweety Lee, Sri Vaishnavi, Majli Madhu, Sanjana Reddy, Saiteja Reddy, Teja Nimmagadda, Shivani Mallik, Charmika Sunkara, Akshay Reddy, Prakhya Suryadevara, Sawan Paravathaneni, Rajesh Konchada, Satya Vache, Naveen Chand Tolapu, Sravan Giridhar, Yashwanth Ramarlapudi",
+      "imdb_id": "tt21361340",
+      "tmdb_id": "1188003",
+      "trailers": "",
+      "runtime": 0,
+      "watch_page": "https://fmftp.net/watch?type=MOVIE&id=23118",
+      "stream_url": "https://fmftp.net/data/disk-1/movies/hindidub/Month of Madhu (2023)/Month of Madhu.mkv"
+    },
+    "The Paper Man Returns": {
+      "id": "23124",
+      "year": "2023",
+      "tvg_logo": "https://fmftp.net/content-images/movies/posters/pss3ybPv9HQPOkGaZRWUK8j8ocL.jpg",
+      "backdrop": "https://fmftp.net/content-images/movies/backdrops/iYZvkraRXAuEWIPnTVKT0iwMzev.jpg",
+      "rating": 6.4,
+      "genre": [
+        "Thriller",
+        "Mystery",
+        "Horror"
+      ],
+      "views": 0,
+      "links": [
+        {
+          "url": "https://fmftp.net/data/disk-1/movies/hindidub/The Paper Man Returns (2023)/The Paper Man Returns (2023).mkv",
+          "language": "Hindi dubbed",
+          "quality": "",
+          "watch_page": "https://fmftp.net/watch?type=MOVIE&id=23124",
+          "type": "stream"
+        }
+      ],
+      "overview": "Folklore journalist Lu Xiaosheng visits the Liansheng Paper Effigy Shop to investigate a strange tale. Twenty years ago, Qiao Yuanyuan died unjustly, and a paper figure made for her burial was said to bring her spirit back to kill her father. Only the craftsman’s apprentice knows the truth.",
+      "casts": "Han Dong, Chen Zihan, Danny Chan Kwok-kwan, Zhong Lei, Zhang Haoran, Wei Lu, Zhao Gang, Li Ruixue, Mao Fan",
+      "imdb_id": "tt25830866",
+      "tmdb_id": "1070442",
+      "trailers": "Fmv6OYFUKCw",
+      "runtime": 0,
+      "watch_page": "https://fmftp.net/watch?type=MOVIE&id=23124",
+      "stream_url": "https://fmftp.net/data/disk-1/movies/hindidub/The Paper Man Returns (2023)/The Paper Man Returns (2023).mkv"
+    },
+    "Rusty Blade": {
+      "id": "23122",
+      "year": "2022",
+      "tvg_logo": "https://fmftp.net/content-images/movies/posters/fU7p6paKaMI0bXNlOmdw5yywp4d.jpg",
+      "backdrop": "https://fmftp.net/content-images/movies/backdrops/cDwo8IcnG9X0pbMgUBTAQ3vPkAN.jpg",
+      "rating": 5.7,
+      "genre": [
+        "Drama",
+        "Action"
+      ],
+      "views": 0,
+      "links": [
+        {
+          "url": "https://fmftp.net/data/disk-1/movies/hindidub/Rusty Blade (2022)/Rusty Blade.mkv",
+          "language": "Hindi dubbed",
+          "quality": "",
+          "watch_page": "https://fmftp.net/watch?type=MOVIE&id=23122",
+          "type": "stream"
+        }
+      ],
+      "overview": "Lin Dawei, an assistant to the county government, needs money to feed his family. Lin is persuaded by his colleague Lu Qian to steal Jin Mantang's gold. Ten years later, the emperor's eldest son was born, the emperor pardoned the criminals, and Lin Dawei returned home. However, things did not go well in his hometown. Jin Mantang joined forces with smugglers to kill thousands of people. The swordsmen that Lu Qian sent to kill Jin Mantang were destroyed, and Taiping was in danger.",
+      "casts": "Su Zhenhua, Xiao Cong, Liu Chuxuan, Wang Cheng, Yang Yunxi, Wang Zhao, Mohetaer, Liang Tingwei",
+      "imdb_id": "tt18346884",
+      "tmdb_id": "925668",
+      "trailers": "",
+      "runtime": 0,
+      "watch_page": "https://fmftp.net/watch?type=MOVIE&id=23122",
+      "stream_url": "https://fmftp.net/data/disk-1/movies/hindidub/Rusty Blade (2022)/Rusty Blade.mkv"
     }
   },
-  "last_updated": "2026-12-11T14:39:13.895736Z"
+  "last_updated": "2026-12-13T12:52:12.374948Z"
 }

@@ -1,19 +1,19 @@
 {
-  "generated_at": "2026-12-11T14:20:34.294271Z",
-  "total_movies": 23038,
-  "total_series": 1365,
-  "total_episodes": 23379,
-  "grand_total": 24403,
+  "generated_at": "2026-12-13T12:34:28.460013Z",
+  "total_movies": 23065,
+  "total_series": 1367,
+  "total_episodes": 23386,
+  "grand_total": 24432,
   "movies": {
-    "total": 23038,
+    "total": 23065,
     "categories": [
       {
         "label": "Bollywood",
         "category_id": "1",
         "file": "movies/Bollywood.json",
         "count": 2971,
-        "new": 0,
-        "updated": 2971,
+        "new": 1,
+        "updated": 2970,
         "total_episodes": null,
         "expected_total": 2971
       },
@@ -21,21 +21,21 @@
         "label": "Hollywood",
         "category_id": "2",
         "file": "movies/Hollywood.json",
-        "count": 15846,
-        "new": 1,
-        "updated": 15845,
+        "count": 15856,
+        "new": 10,
+        "updated": 15846,
         "total_episodes": null,
-        "expected_total": 15846
+        "expected_total": 15856
       },
       {
         "label": "Animation",
         "category_id": "3",
         "file": "movies/Animation.json",
-        "count": 441,
-        "new": 0,
+        "count": 442,
+        "new": 1,
         "updated": 441,
         "total_episodes": null,
-        "expected_total": 441
+        "expected_total": 442
       },
       {
         "label": "Korean Movies",
@@ -51,11 +51,11 @@
         "label": "Hindi Dubbed",
         "category_id": "5",
         "file": "movies/Hindi_dubbed.json",
-        "count": 1520,
-        "new": 0,
+        "count": 1536,
+        "new": 16,
         "updated": 1520,
         "total_episodes": null,
-        "expected_total": 1520
+        "expected_total": 1536
       },
       {
         "label": "Horror",
@@ -100,27 +100,27 @@
     ]
   },
   "series": {
-    "total": 1365,
+    "total": 1367,
     "categories": [
       {
         "label": "English TV Series",
         "category_id": "9",
         "file": "series/English_Tv_Series.json",
-        "count": 926,
-        "new": 0,
+        "count": 927,
+        "new": 1,
         "updated": 926,
-        "total_episodes": 19033,
-        "expected_total": 926
+        "total_episodes": 19034,
+        "expected_total": 927
       },
       {
         "label": "Indian TV Series",
         "category_id": "10",
         "file": "series/Indian_Tv_Series.json",
-        "count": 240,
-        "new": 0,
+        "count": 241,
+        "new": 1,
         "updated": 240,
-        "total_episodes": 2105,
-        "expected_total": 240
+        "total_episodes": 2111,
+        "expected_total": 241
       },
       {
         "label": "Korean TV Series",
