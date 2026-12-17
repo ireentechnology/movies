@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-15T19:00:44.583911Z",
+  "generated_at": "2026-12-17T05:14:13.527673Z",
   "total_movies": 23065,
   "total_series": 1367,
-  "total_episodes": 23394,
+  "total_episodes": 23386,
   "grand_total": 24432,
   "movies": {
     "total": 23065,
@@ -22,8 +22,8 @@
         "category_id": "2",
         "file": "movies/Hollywood.json",
         "count": 15856,
-        "new": 1,
-        "updated": 15855,
+        "new": 0,
+        "updated": 15856,
         "total_episodes": null,
         "expected_total": 15856
       },
@@ -109,7 +109,7 @@
         "count": 927,
         "new": 0,
         "updated": 927,
-        "total_episodes": 19042,
+        "total_episodes": 19034,
         "expected_total": 927
       },
       {
