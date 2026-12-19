@@ -1,41 +1,41 @@
 {
-  "generated_at": "2026-12-17T05:14:13.527673Z",
-  "total_movies": 23065,
-  "total_series": 1367,
-  "total_episodes": 23386,
-  "grand_total": 24432,
+  "generated_at": "2026-12-19T04:32:55.268655Z",
+  "total_movies": 23104,
+  "total_series": 1369,
+  "total_episodes": 23388,
+  "grand_total": 24473,
   "movies": {
-    "total": 23065,
+    "total": 23104,
     "categories": [
       {
         "label": "Bollywood",
         "category_id": "1",
         "file": "movies/Bollywood.json",
-        "count": 2971,
-        "new": 0,
+        "count": 2975,
+        "new": 4,
         "updated": 2971,
         "total_episodes": null,
-        "expected_total": 2971
+        "expected_total": 2975
       },
       {
         "label": "Hollywood",
         "category_id": "2",
         "file": "movies/Hollywood.json",
-        "count": 15856,
-        "new": 0,
+        "count": 15866,
+        "new": 10,
         "updated": 15856,
         "total_episodes": null,
-        "expected_total": 15856
+        "expected_total": 15866
       },
       {
         "label": "Animation",
         "category_id": "3",
         "file": "movies/Animation.json",
-        "count": 442,
-        "new": 0,
+        "count": 453,
+        "new": 11,
         "updated": 442,
         "total_episodes": null,
-        "expected_total": 442
+        "expected_total": 453
       },
       {
         "label": "Korean Movies",
@@ -51,11 +51,11 @@
         "label": "Hindi Dubbed",
         "category_id": "5",
         "file": "movies/Hindi_dubbed.json",
-        "count": 1536,
-        "new": 0,
+        "count": 1547,
+        "new": 11,
         "updated": 1536,
         "total_episodes": null,
-        "expected_total": 1536
+        "expected_total": 1547
       },
       {
         "label": "Horror",
@@ -71,11 +71,11 @@
         "label": "Indian Bangla",
         "category_id": "7",
         "file": "movies/Indian_Bangla.json",
-        "count": 689,
-        "new": 0,
-        "updated": 689,
+        "count": 692,
+        "new": 4,
+        "updated": 688,
         "total_episodes": null,
-        "expected_total": 689
+        "expected_total": 692
       },
       {
         "label": "Tamil",
@@ -100,7 +100,7 @@
     ]
   },
   "series": {
-    "total": 1367,
+    "total": 1369,
     "categories": [
       {
         "label": "English TV Series",
@@ -116,11 +116,11 @@
         "label": "Indian TV Series",
         "category_id": "10",
         "file": "series/Indian_Tv_Series.json",
-        "count": 241,
-        "new": 0,
+        "count": 242,
+        "new": 1,
         "updated": 241,
-        "total_episodes": 2111,
-        "expected_total": 241
+        "total_episodes": 2112,
+        "expected_total": 242
       },
       {
         "label": "Korean TV Series",
@@ -136,11 +136,11 @@
         "label": "Bangla TV Series",
         "category_id": "12",
         "file": "series/Bangla_Tv_Series.json",
-        "count": 91,
-        "new": 0,
+        "count": 92,
+        "new": 1,
         "updated": 91,
-        "total_episodes": 612,
-        "expected_total": 91
+        "total_episodes": 613,
+        "expected_total": 92
       },
       {
         "label": "Turkish TV Series",

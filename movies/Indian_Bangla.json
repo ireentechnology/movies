@@ -3,8 +3,8 @@
   "source_url": "https://fmftp.net/movies?category=7",
   "category_id": "7",
   "category_name": "Indian Bangla",
-  "total_items": 791,
-  "expected_total": 689,
+  "total_items": 795,
+  "expected_total": 692,
   "failed_pages": null,
   "collected_at": "2026-07-27T19:44:23.217782Z",
   "items": {
@@ -19,7 +19,7 @@
         "Thriller",
         "Drama"
       ],
-      "views": 1588,
+      "views": 1590,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/indianbangla/new/Virginpur (2026)/Virginpur s01e01 (2026).mp4",
@@ -47,7 +47,7 @@
       "genre": [
         "Drama"
       ],
-      "views": 3125,
+      "views": 3126,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/indianbangla/new/Lifeline (2026)/Lifeline.mkv",
@@ -107,7 +107,7 @@
         "Music",
         "Romance"
       ],
-      "views": 5860,
+      "views": 5868,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/indianbangla/new/Rockstar (2026)/Rockstar (2026).mkv",
@@ -137,7 +137,7 @@
         "Mystery",
         "Thriller"
       ],
-      "views": 2538,
+      "views": 2552,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/indianbangla/new/Saptadingar Guptodhon (2026)/Saptadingar Guptodhon.mp4",
@@ -165,7 +165,7 @@
       "genre": [
         "Drama"
       ],
-      "views": 2458,
+      "views": 2468,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/indianbangla/new/Cha Gorom (2026)/Cha Gorom (2026).mp4",
@@ -194,7 +194,7 @@
         "Romance",
         "Drama"
       ],
-      "views": 3061,
+      "views": 3064,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/indianbangla/new/Tumi Ami Shudhu (2026)/Tumi Ami Shudhu (2026).mp4",
@@ -223,7 +223,7 @@
         "Comedy",
         "Drama"
       ],
-      "views": 786,
+      "views": 788,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/indianbangla/new/Bibi Payra (2026)/Bibi Payra.mp4",
@@ -253,7 +253,7 @@
         "Comedy",
         "Family"
       ],
-      "views": 27929,
+      "views": 28015,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/indianbangla/new/Bonolota Express (2026)/Bonolota Express.mkv",
@@ -282,7 +282,7 @@
         "Crime",
         "Action"
       ],
-      "views": 6935,
+      "views": 6947,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/indianbangla/new/Prince Once Upon a Time in Dhaka (2026)/Prince Once Upon a Time in Dhaka (2026).mp4",
@@ -312,7 +312,7 @@
         "Action",
         "Thriller"
       ],
-      "views": 5975,
+      "views": 5978,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/indianbangla/new/Domm (2026)/Domm (2026).mp4",
@@ -341,7 +341,7 @@
         "Action",
         "Romance"
       ],
-      "views": 10642,
+      "views": 10657,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/indianbangla/new/Rakkhosh (2026)/Rakkhosh (2026).mp4",
@@ -370,7 +370,7 @@
         "Action",
         "Thriller"
       ],
-      "views": 8262,
+      "views": 8265,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/indianbangla/new/Cactus/Cactuss01e01.mp4",
@@ -400,7 +400,7 @@
         "Romance",
         "Comedy"
       ],
-      "views": 2659,
+      "views": 2661,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/indianbangla/new/Ekshathe Alada (2026)/Ekshathe Alada.mp4",
@@ -426,7 +426,7 @@
       "backdrop": "https://fmftp.net/content-images/movies/backdrops/7Hm6VgNcxs4xNX2lz4aJigbjksq.jpg",
       "rating": 0.0,
       "genre": [],
-      "views": 3352,
+      "views": 3356,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/indianbangla/new/Jazz City (2026)/Jazz.City.2026.S01.COMPLETE.720p.HEVC.SonyLIV.WEB-DL.BanglaPlex.click.BEN-HIN.AAC2.0.ESub.mp4",
@@ -455,7 +455,7 @@
         "Drama",
         "Horror"
       ],
-      "views": 1886,
+      "views": 1890,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/indianbangla/new/Djinner Bachcha (2026)/Djinner Bachcha.mkv",
@@ -486,7 +486,7 @@
         "Family",
         "Drama"
       ],
-      "views": 3046,
+      "views": 3050,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/indianbangla/new/Aatka (2026)/Aatka.2026.S01.COMPLETE.1080p.CHORKI.WEB-DL.BanglaPlex.life.H.264.AAC2.0.ESub.mp4",
@@ -515,7 +515,7 @@
         "Family",
         "Comedy"
       ],
-      "views": 531,
+      "views": 550,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/indianbangla/new/Nari Choritro Bejay Jotil (2026)/Nari Choritro Bejay Jotil.mkv",
@@ -632,7 +632,7 @@
         "Romance",
         "Family"
       ],
-      "views": 3304,
+      "views": 3306,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/indianbangla/new/Noor (2025)/Noor.2025.1080p.BioscopePlus.WEB-DL.BanglaPlex.me.H.264.AAC2.0.mp4",
@@ -775,7 +775,7 @@
         "Crime",
         "Action"
       ],
-      "views": 1594,
+      "views": 1598,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/indianbangla/new/Raghu Dakat (2025)/Raghu Dakat.mp4",
@@ -804,7 +804,7 @@
         "Mystery",
         "Thriller"
       ],
-      "views": 396,
+      "views": 397,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/indianbangla/new/Saralakkha Holmes (2025)/Saralakkha Holmes.mkv",
@@ -834,7 +834,7 @@
         "Family",
         "Romance"
       ],
-      "views": 2040,
+      "views": 2042,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/indianbangla/new/Dhumketu (2025)/Dhumketu.mp4",
@@ -862,7 +862,7 @@
       "genre": [
         "Action"
       ],
-      "views": 567,
+      "views": 568,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/indianbangla/new/Mrigaya The Hunt (2025)/Mrigaya The Hunt.mp4",
@@ -892,7 +892,7 @@
         "Family",
         "Romance"
       ],
-      "views": 579,
+      "views": 581,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/indianbangla/new/Grihapravesh (2025)/Grihapravesh.mp4",
@@ -922,7 +922,7 @@
         "Thriller",
         "Action"
       ],
-      "views": 2465,
+      "views": 2488,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/indianbangla/new/Taandob (2025)/Taandob.mp4",
@@ -951,7 +951,7 @@
         "Comedy",
         "Drama"
       ],
-      "views": 2684,
+      "views": 2692,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/indianbangla/new/Utshob (2025)/Utshob.mp4",
@@ -980,7 +980,7 @@
         "Action",
         "Thriller"
       ],
-      "views": 1497,
+      "views": 1498,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/indianbangla/new/Insaaf - Tale of Legends (2025)/Insaaf - Tale of Legends.mp4",
@@ -1099,7 +1099,7 @@
         "Action",
         "Crime"
       ],
-      "views": 1200,
+      "views": 1216,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/indianbangla/new/Jongli (2025)/Jongli.mp4",
@@ -1156,7 +1156,7 @@
         "Action",
         "Romance"
       ],
-      "views": 1790,
+      "views": 1792,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/indianbangla/new/Borbaad (2025)/Borbaad.mp4",
@@ -1186,7 +1186,7 @@
         "Romance",
         "Action"
       ],
-      "views": 2065,
+      "views": 2069,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/indianbangla/new/Daagi (2025)/Daagi.mp4",
@@ -1215,7 +1215,7 @@
         "Romance",
         "Mystery"
       ],
-      "views": 502,
+      "views": 505,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/indianbangla/new/Ghumpori (2025)/Ghumpori.mp4",
@@ -1329,7 +1329,7 @@
       "backdrop": "https://fmftp.net/content-images/movies/backdrops/5Qlt99CuIRrzqY5g6A9Zd3DOqNl.jpg",
       "rating": 0.0,
       "genre": [],
-      "views": 569,
+      "views": 571,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/indianbangla/new/Antaratma (2025)/Antaratma.mp4",
@@ -1358,7 +1358,7 @@
         "Family",
         "Drama"
       ],
-      "views": 243,
+      "views": 244,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/indianbangla/new/Shontaan (2024)/Shontaan.mp4",
@@ -1388,7 +1388,7 @@
         "Action",
         "Crime"
       ],
-      "views": 2113,
+      "views": 2135,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/indianbangla/new/Khadaan (2024)/Khadan.mp4",
@@ -1473,7 +1473,7 @@
         "Action",
         "Drama"
       ],
-      "views": 343,
+      "views": 346,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/indianbangla/new/Bohurupi (2024)/Bohurupi.mp4",
@@ -1502,7 +1502,7 @@
         "Crime",
         "Action"
       ],
-      "views": 918,
+      "views": 922,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/indianbangla/new/Toofan (2024)/Toofan.mp4",
@@ -1531,7 +1531,7 @@
         "Romance",
         "Comedy"
       ],
-      "views": 648,
+      "views": 649,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/indianbangla/new/Last Defenders of Monogamy (2024)/Last Defenders of Monogamy.mp4",
@@ -1588,7 +1588,7 @@
         "Romance",
         "Drama"
       ],
-      "views": 894,
+      "views": 897,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/indianbangla/new/Kacher Manush Dure Thuiya (2024)/Kacher Manush Dure Thuiya.mp4",
@@ -1648,7 +1648,7 @@
         "Comedy",
         "Thriller"
       ],
-      "views": 1315,
+      "views": 1336,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/indianbangla/new/Hubba (2024)/Hubba (2024).mkv",
@@ -1939,7 +1939,7 @@
         "History",
         "Action"
       ],
-      "views": 268,
+      "views": 270,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/indianbangla/new/Shibpur (2023)/Shibpur.mp4",
@@ -1968,7 +1968,7 @@
         "Mystery",
         "Thriller"
       ],
-      "views": 1895,
+      "views": 1904,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/indianbangla/new/Surongo (2023)/Surongo.2023.Bengali.1080p.CRKI.WEB-DL.AAC2.0.H.264-TheBiscuitMan.mkv",
@@ -1998,7 +1998,7 @@
         "Drama",
         "History"
       ],
-      "views": 180,
+      "views": 182,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/indianbangla/new/Datta (2023)/Datta.2023.1080p.WEBRip.x264.AAC-[YTS.MX].mp4",
@@ -2287,7 +2287,7 @@
       "backdrop": "",
       "rating": 0.0,
       "genre": [],
-      "views": 88,
+      "views": 90,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/indianbangla/new/Byomkesh Hatyamancha (2022)/Byomkesh.Hotyamancha.(2022).mp4",
@@ -2344,7 +2344,7 @@
         "Family",
         "Drama"
       ],
-      "views": 202,
+      "views": 204,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/indianbangla/new/Ekannoborti (2021)/Ekannoborti (2021).mkv",
@@ -2486,7 +2486,7 @@
         "Mystery",
         "Thriller"
       ],
-      "views": 279,
+      "views": 283,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/indianbangla/new/Byomkesh Gotro (2018)/Byomkesh Gotro (2018) Bengali 720p HDRip x264 AAC -JM Team.mkv",
@@ -2544,7 +2544,7 @@
       "genre": [
         "Drama"
       ],
-      "views": 127,
+      "views": 134,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/indianbangla/1951_2017/Komola Rocket (2018)/Komola Rocket (2018) 720p HDRip.mp4",
@@ -2769,7 +2769,7 @@
       "genre": [
         "Drama"
       ],
-      "views": 67,
+      "views": 74,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/indianbangla/1951_2017/Baranda (2017)/Baranda 2017 [Bengali] 720p WEB-DL x264 AAC ESub - Hon3yHD.mkv",
@@ -2819,7 +2819,7 @@
       "stream_url": "https://fmftp.net/data/disk-1/movies/indianbangla/1951_2017/Samantaral (2017)/Samantaral (2017).mp4"
     },
     "Jio Pagla": {
-      "id": "18213",
+      "id": "18358",
       "year": "2017",
       "tvg_logo": "https://fmftp.net/content-images/movies/posters/4d6DXkv2Jyj88qOu8IjAp9VUunq.jpg",
       "backdrop": "",
@@ -2828,13 +2828,13 @@
         "Comedy",
         "Romance"
       ],
-      "views": 139,
+      "views": 156,
       "links": [
         {
-          "url": "https://fmftp.net/data/disk-1/movies/indianbangla/1951_2017/Jio Pagla (2017)/Jio Pagla (2017).mp4",
+          "url": "https://fmftp.net/data/disk-1/movies/indianbangla/1951_2017/00_Edited/Jio Pagla (2017)/Jio.Pagla.2017.Bengali.1080p_WEB-DL.x264-worldmkv.mkv",
           "language": "Indian Bangla",
-          "quality": "",
-          "watch_page": "https://fmftp.net/watch?type=MOVIE&id=18213",
+          "quality": "1080p",
+          "watch_page": "https://fmftp.net/watch?type=MOVIE&id=18358",
           "type": "stream"
         }
       ],
@@ -2844,8 +2844,8 @@
       "tmdb_id": "555476",
       "trailers": "LAYd62j3YPQ",
       "runtime": 0,
-      "watch_page": "https://fmftp.net/watch?type=MOVIE&id=18213",
-      "stream_url": "https://fmftp.net/data/disk-1/movies/indianbangla/1951_2017/Jio Pagla (2017)/Jio Pagla (2017).mp4"
+      "watch_page": "https://fmftp.net/watch?type=MOVIE&id=18358",
+      "stream_url": "https://fmftp.net/data/disk-1/movies/indianbangla/1951_2017/00_Edited/Jio Pagla (2017)/Jio.Pagla.2017.Bengali.1080p_WEB-DL.x264-worldmkv.mkv"
     },
     "Jio Pagla [18358]": {
       "id": "18358",
@@ -3086,7 +3086,7 @@
         "Mystery",
         "Thriller"
       ],
-      "views": 134,
+      "views": 137,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/indianbangla/new/Byomkesh Bakshi (2010)/Byomkesh Bakshi.mp4",
@@ -3114,7 +3114,7 @@
       "genre": [
         "Drama"
       ],
-      "views": 73,
+      "views": 80,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/indianbangla/1951_2017/Shukno Lanka (2010)/Shukno_Lanka.avi",
@@ -3285,7 +3285,7 @@
         "Comedy",
         "Drama"
       ],
-      "views": 124,
+      "views": 128,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/indianbangla/1951_2017/Bolo Na Tumi Amar (2010)/BLTMR 720p.mp4",
@@ -3425,7 +3425,7 @@
         "Thriller",
         "Romance"
       ],
-      "views": 33,
+      "views": 35,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/indianbangla/1951_2017/Target (2010)/Bangla Movie Target 2010.mp4",
@@ -4108,7 +4108,7 @@
       "genre": [
         "Music"
       ],
-      "views": 17,
+      "views": 19,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/indianbangla/1951_2017/Madly Bangali (2009)/Madly Bangalee (2009).avi",
@@ -4192,7 +4192,7 @@
       "genre": [
         "Drama"
       ],
-      "views": 130,
+      "views": 132,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/indianbangla/1951_2017/Bishh (2009)/Bishh - 1 CD Rip.avi",
@@ -4306,7 +4306,7 @@
         "Drama",
         "Romance"
       ],
-      "views": 27,
+      "views": 28,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/indianbangla/1951_2017/Dujone(2009)/Dujone(2009)-Original VCD Rip-CD1-[Doridro.coM@KaboosQuadery].avi",
@@ -4522,7 +4522,7 @@
       "genre": [
         "Romance"
       ],
-      "views": 95,
+      "views": 99,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/indianbangla/1951_2017/Trishna (2008)/Trishna.suki@doridro.com_CD01.mkv",
@@ -4972,7 +4972,7 @@
         "Drama",
         "Romance"
       ],
-      "views": 127,
+      "views": 131,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/indianbangla/new/Daruchini Dwip (2007)/Daruchini Dwip (2007) 1080p WEBHD.mp4",
@@ -5001,7 +5001,7 @@
         "Action",
         "Drama"
       ],
-      "views": 75,
+      "views": 77,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/indianbangla/1951_2017/Minister Fatakesto (2007)/Minister Fatakesto (2007).mp4",
@@ -5083,7 +5083,7 @@
       "genre": [
         "Drama"
       ],
-      "views": 12,
+      "views": 14,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/indianbangla/1951_2017/The Bong Connection (2006)/The Bong Connection 2006 Bengali 1080P WEBRiP x265 HEVC AAC [shadow].mp4",
@@ -5170,7 +5170,7 @@
       "genre": [
         "Action"
       ],
-      "views": 24,
+      "views": 25,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/indianbangla/1951_2017/SHIKAR (2006)/shikaar1.avi",
@@ -5283,7 +5283,7 @@
       "genre": [
         "Comedy"
       ],
-      "views": 21,
+      "views": 23,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/indianbangla/1951_2017/Hungama (2006)/Hangama.suki.mkv",
@@ -5417,7 +5417,7 @@
       "backdrop": "",
       "rating": 0.0,
       "genre": [],
-      "views": 51,
+      "views": 52,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/indianbangla/1951_2017/Teesta (2005)/1.mkv",
@@ -5501,7 +5501,7 @@
       "backdrop": "",
       "rating": 0.0,
       "genre": [],
-      "views": 16,
+      "views": 18,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/indianbangla/1951_2017/Nagordola (2005)/Nagordola (2005) DVDrip_01.mkv",
@@ -5902,7 +5902,7 @@
         "Drama",
         "Comedy"
       ],
-      "views": 174,
+      "views": 180,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/indianbangla/1951_2017/Paglu 2(2012)/Paglu 2 (2012).mp4",
@@ -5931,7 +5931,7 @@
         "Drama",
         "Crime"
       ],
-      "views": 21,
+      "views": 26,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/indianbangla/1951_2017/Muktodhara(2012)/Muktodhara (2012).mp4",
@@ -6015,7 +6015,7 @@
       "genre": [
         "Action"
       ],
-      "views": 91,
+      "views": 93,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/indianbangla/1951_2017/Bikram Singha The Lion Is Back(2012)/Bikram Singha The Lion Is Back (2012).mp4",
@@ -6043,7 +6043,7 @@
       "genre": [
         "Drama"
       ],
-      "views": 36,
+      "views": 37,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/indianbangla/1951_2017/Chitrangada(2012)/Chitrangada (2012).mp4",
@@ -6672,7 +6672,7 @@
       "genre": [
         "Romance"
       ],
-      "views": 34,
+      "views": 37,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/indianbangla/1951_2017/Charulata(2011)/Charulata (2011) DVDrip.mp4",
@@ -6701,7 +6701,7 @@
         "Comedy",
         "Romance"
       ],
-      "views": 10,
+      "views": 11,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/indianbangla/1951_2017/Papi(2011)/Papi (2011) .mp4",
@@ -7128,7 +7128,7 @@
         "Comedy",
         "Romance"
       ],
-      "views": 100,
+      "views": 102,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/indianbangla/1951_2017/Faande Poriya Boga Kaande Re (2011)/Faande Poriya Boga Kaande Re(2011)  Bangla FUll Movie HD 1080p WEB DL.mp4",
@@ -7489,7 +7489,7 @@
         "Drama",
         "Family"
       ],
-      "views": 29,
+      "views": 31,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/indianbangla/1951_2017/Icche (2011)/Icche (2011) DVDrip.mkv",
@@ -7629,7 +7629,7 @@
         "Romance",
         "Drama"
       ],
-      "views": 16,
+      "views": 18,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/indianbangla/1951_2017/Noukadubi (2011)/Noukadubi 2011 DVDSCR.avi",
@@ -7686,7 +7686,7 @@
       "genre": [
         "Drama"
       ],
-      "views": 23,
+      "views": 24,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/indianbangla/1951_2017/Memories In March (2011)/Memories in March.avi",
@@ -7768,7 +7768,7 @@
       "backdrop": "",
       "rating": 9.5,
       "genre": [],
-      "views": 30,
+      "views": 36,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/indianbangla/1951_2017/Jiyo Kaka (2011)/Jiyo Kaka (2011) 1CD DvDScr X264 MP3 (www.mastitorrents.com).mkv",
@@ -7877,7 +7877,7 @@
       "genre": [
         "History"
       ],
-      "views": 12,
+      "views": 13,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/indianbangla/1951_2017/Egaro(2011)/Egaro ��� The Eleven 2011.mp4",
@@ -8610,7 +8610,7 @@
       "backdrop": "",
       "rating": 0.0,
       "genre": [],
-      "views": 12,
+      "views": 14,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/indianbangla/1951_2017/Potadar Kirti (2016)/Potadar Kirti (2016) HDRip.avi",
@@ -8688,7 +8688,7 @@
       "backdrop": "",
       "rating": 0.0,
       "genre": [],
-      "views": 31,
+      "views": 33,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/indianbangla/1951_2017/Saheb Bibi Golaam (2016)/Shaheb Bibi Golaam (2016) - HD Bangla Movie 720p WEBRIP.mp4",
@@ -8914,7 +8914,7 @@
         "Drama",
         "History"
       ],
-      "views": 102,
+      "views": 103,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/indianbangla/1951_2017/Rajkahini (2015)/Rajkahini 2015 Bengali 1080P WEBRiP x265 HEVC AAC [shadow].mp4",
@@ -9002,7 +9002,7 @@
         "Horror",
         "Mystery"
       ],
-      "views": 45,
+      "views": 46,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/indianbangla/1951_2017/Kothanodi (2015)/Kothanodi aka The River of Fables (Assamese)(2015).mp4",
@@ -9106,7 +9106,7 @@
       "backdrop": "",
       "rating": 0.0,
       "genre": [],
-      "views": 21,
+      "views": 23,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/indianbangla/1951_2017/Aro Ekbar (2015)/Aro Ekbar 2015  Bangla Movie DVD 1080P X264 MP4.mp4",
@@ -9135,7 +9135,7 @@
         "Romance",
         "Drama"
       ],
-      "views": 141,
+      "views": 143,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/indianbangla/1951_2017/Parbona Ami Chartey Tokey (2015)/Parbona Ami Chartey Tokey (2015) 720p.mkv",
@@ -9195,7 +9195,7 @@
         "Music",
         "Romance"
       ],
-      "views": 52,
+      "views": 53,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/indianbangla/1951_2017/00_Edited/Jomer Raja Dilo Bor (2015)/Jomer Raja Dilo Bor 2015 Bangla Full Movie  720p DVDRip [Simco].mp4",
@@ -9329,21 +9329,21 @@
       "stream_url": "https://fmftp.net/data/disk-1/movies/indianbangla/1951_2017/Roga Howar Sohoj Upay (2015)/Roga Howar Sohoj Upay (2015) Bangla 480p HDRip [x264 AC3(2Ch)]_1.05GB.mkv"
     },
     "Asha Jaoar Majhe": {
-      "id": "18086",
-      "year": "2014",
+      "id": "18396",
+      "year": "2015",
       "tvg_logo": "https://fmftp.net/content-images/movies/posters/4CyVgbl4FCebAHfYMyyf7hk9aJ7.jpg",
       "backdrop": "https://fmftp.net/content-images/movies/backdrops/4VJv4v6sdATCxvu3UDdHOYcumhe.jpg",
       "rating": 6.8,
       "genre": [
         "Drama"
       ],
-      "views": 38,
+      "views": 43,
       "links": [
         {
-          "url": "https://fmftp.net/data/disk-1/movies/indianbangla/1951_2017/Asha Jaoar Majhe(2014)/Asha Jaoar Majhe (2014) 720.mp4",
+          "url": "https://fmftp.net/data/disk-1/movies/indianbangla/1951_2017/Asha Jaoar Majhe (2015)/Asha Jaoar Majhe (2015) HDRip.mkv",
           "language": "Indian Bangla",
           "quality": "",
-          "watch_page": "https://fmftp.net/watch?type=MOVIE&id=18086",
+          "watch_page": "https://fmftp.net/watch?type=MOVIE&id=18396",
           "type": "stream"
         }
       ],
@@ -9353,8 +9353,8 @@
       "tmdb_id": "292391",
       "trailers": "PFObwB9TAwc",
       "runtime": 0,
-      "watch_page": "https://fmftp.net/watch?type=MOVIE&id=18086",
-      "stream_url": "https://fmftp.net/data/disk-1/movies/indianbangla/1951_2017/Asha Jaoar Majhe(2014)/Asha Jaoar Majhe (2014) 720.mp4"
+      "watch_page": "https://fmftp.net/watch?type=MOVIE&id=18396",
+      "stream_url": "https://fmftp.net/data/disk-1/movies/indianbangla/1951_2017/Asha Jaoar Majhe (2015)/Asha Jaoar Majhe (2015) HDRip.mkv"
     },
     "Naxal": {
       "id": "18490",
@@ -9478,7 +9478,7 @@
         "Comedy",
         "Romance"
       ],
-      "views": 210,
+      "views": 213,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/indianbangla/1951_2017/Jamai 420 (2015)/Jamai.420(2015).mp4",
@@ -9508,7 +9508,7 @@
         "Mystery",
         "Thriller"
       ],
-      "views": 61,
+      "views": 63,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/indianbangla/1951_2017/Ekti Bangali Bhooter Goppo (2015)/Ekti Bangali Bhooter Goppo (2015) 1080p WEB-DL.mkv",
@@ -9537,7 +9537,7 @@
         "History",
         "Drama"
       ],
-      "views": 24,
+      "views": 25,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/indianbangla/1951_2017/Kadambari (2015)/Kadambari (2015) - 720p - HDRip - x264 - AC3 - SAP [DDR].mp4",
@@ -9595,7 +9595,7 @@
         "Family",
         "Drama"
       ],
-      "views": 59,
+      "views": 61,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/indianbangla/1951_2017/Belaseshe (2015)/Belaseshe (2015) Bengali Movie 720p DVDRip x264 AAC 5.1 E-Sub - DrC ExCLuSiVe.mkv",
@@ -9624,7 +9624,7 @@
         "Thriller",
         "Crime"
       ],
-      "views": 45,
+      "views": 47,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/indianbangla/1951_2017/89 (2015) /89 (2015)  720p.mkv",
@@ -9683,7 +9683,7 @@
         "Drama",
         "Thriller"
       ],
-      "views": 31,
+      "views": 33,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/indianbangla/1951_2017/Amanush 2 (2015)/Amanush 2 (2015) Kolkata Bangla Movie 720p HDRip.mkv",
@@ -9713,7 +9713,7 @@
         "Drama",
         "Thriller"
       ],
-      "views": 75,
+      "views": 76,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/indianbangla/1951_2017/00_Edited/Amanush 2 (2015)/Amanush 2 2015 [Bengali] Untouched 1080p WEB-DL x264 AAC- Hon3yHD.mkv",
@@ -9878,7 +9878,7 @@
         "Drama",
         "Romance"
       ],
-      "views": 461,
+      "views": 469,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/indianbangla/1951_2017/Cosmic Sex (2015)/Cosmic Sex (2015) 720p WEBHD x264 AAC ESub.mkv",
@@ -10510,7 +10510,7 @@
         "Adventure",
         "Family"
       ],
-      "views": 75,
+      "views": 77,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/indianbangla/1951_2017/Chaar (2014)/Chaar (2014).mkv",
@@ -10650,7 +10650,7 @@
       "backdrop": "",
       "rating": 7.2,
       "genre": [],
-      "views": 99,
+      "views": 101,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/indianbangla/new/Byomkesh Phire Elo (2014)/Byomkesh Phire Elo (2014) Bengali 720p DVDRip x264 AC3 ESub [DDR].mkv",
@@ -10766,7 +10766,7 @@
         "Drama",
         "Family"
       ],
-      "views": 19,
+      "views": 21,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/indianbangla/1951_2017/Parapaar(2014)/Parapaar (2014).mp4",
@@ -10824,7 +10824,7 @@
         "Action",
         "Drama"
       ],
-      "views": 161,
+      "views": 163,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/indianbangla/1951_2017/Yoddha(2014)/Yoddha 720.mp4",
@@ -10879,7 +10879,7 @@
       "backdrop": "",
       "rating": 0.0,
       "genre": [],
-      "views": 60,
+      "views": 65,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/indianbangla/1951_2017/Akkarshan(2014)/Akkarshan  (2014).mp4",
@@ -10909,7 +10909,7 @@
         "Drama",
         "Romance"
       ],
-      "views": 276,
+      "views": 278,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/indianbangla/1951_2017/Borbaad(2014)/Borbaad 720.mp4",
@@ -11229,7 +11229,7 @@
         "Romance",
         "Comedy"
       ],
-      "views": 8,
+      "views": 12,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/indianbangla/1951_2017/Ramdhanu(2014)/Ramdhanu(2014).mp4",
@@ -11255,7 +11255,7 @@
       "backdrop": "",
       "rating": 6.5,
       "genre": [],
-      "views": 40,
+      "views": 42,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/indianbangla/1951_2017/Taarkata (2014)/Taarkata (2014).mp4",
@@ -12033,7 +12033,7 @@
         "Comedy",
         "Drama"
       ],
-      "views": 248,
+      "views": 252,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/indianbangla/1951_2017/Bibaho Diaries (2017)/Bibaho Diaries (2017) 1080p WebRip.mp4",
@@ -12089,7 +12089,7 @@
       "genre": [
         "Drama"
       ],
-      "views": 32,
+      "views": 33,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/indianbangla/1951_2017/The Bongs Again (2017)/The Bongs Again [2017] Bengali Movie 1080p UNTOUCHED.mp4",
@@ -12223,7 +12223,7 @@
       "backdrop": "",
       "rating": 0.0,
       "genre": [],
-      "views": 172,
+      "views": 174,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/indianbangla/new/Dhimaner Dinkaal (2017)/Dhimaner Dinkaal (2017).mkv",
@@ -12496,7 +12496,7 @@
         "Thriller",
         "Mystery"
       ],
-      "views": 54,
+      "views": 55,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/indianbangla/new/Byomkesh Pawrbo (2016)/Byomkesh Pawrbo (2016) 720p WEBHD x264 - RDLinks.mp4",
@@ -12555,7 +12555,7 @@
         "Crime",
         "Thriller"
       ],
-      "views": 60,
+      "views": 62,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/indianbangla/1951_2017/Double Feluda (2016)/Double Feluda (2016) Bengali version - DvDScr Rip - 700 MB.mp4",
@@ -12779,7 +12779,7 @@
       "stream_url": "https://fmftp.net/data/disk-1/movies/indianbangla/1951_2017/00_Edited/Colkatay Columbus (2016)/Colkatay Columbus (2016) Bengali Movie - DTH Rip.mpg"
     },
     "Love Express": {
-      "id": "18241",
+      "id": "18240",
       "year": "2016",
       "tvg_logo": "https://fmftp.net/content-images/movies/posters/wKXLjd0BFP1a1Tg1GN1mnFKOa3q.jpg",
       "backdrop": "https://fmftp.net/content-images/movies/backdrops/8AS95XwloOVlpDLuqeSLdTxcfYb.jpg",
@@ -12789,13 +12789,13 @@
         "Comedy",
         "Drama"
       ],
-      "views": 61,
+      "views": 122,
       "links": [
         {
-          "url": "https://fmftp.net/data/disk-1/movies/indianbangla/1951_2017/Love Express(2016)/Love Express(2016).mp4",
+          "url": "https://fmftp.net/data/disk-1/movies/indianbangla/1951_2017/Love Express (2016)/Love Express (2016) 720p.mp4",
           "language": "Indian Bangla",
-          "quality": "",
-          "watch_page": "https://fmftp.net/watch?type=MOVIE&id=18241",
+          "quality": "720p",
+          "watch_page": "https://fmftp.net/watch?type=MOVIE&id=18240",
           "type": "stream"
         }
       ],
@@ -12805,8 +12805,8 @@
       "tmdb_id": "442433",
       "trailers": "",
       "runtime": 0,
-      "watch_page": "https://fmftp.net/watch?type=MOVIE&id=18241",
-      "stream_url": "https://fmftp.net/data/disk-1/movies/indianbangla/1951_2017/Love Express(2016)/Love Express(2016).mp4"
+      "watch_page": "https://fmftp.net/watch?type=MOVIE&id=18240",
+      "stream_url": "https://fmftp.net/data/disk-1/movies/indianbangla/1951_2017/Love Express (2016)/Love Express (2016) 720p.mp4"
     },
     "Love Express [18240]": {
       "id": "18240",
@@ -12839,7 +12839,7 @@
       "stream_url": "https://fmftp.net/data/disk-1/movies/indianbangla/1951_2017/Love Express (2016)/Love Express (2016) 720p.mp4"
     },
     "Byomkesh O Chiriakhana": {
-      "id": "18417",
+      "id": "18653",
       "year": "2016",
       "tvg_logo": "https://fmftp.net/content-images/movies/posters/gaWbh3epbDxOhNCcSDetUggMD6b.jpg",
       "backdrop": "https://fmftp.net/content-images/movies/backdrops/uBP5aRMsj9G5bPwAz41bYJQ0UBP.jpg",
@@ -12847,13 +12847,13 @@
       "genre": [
         "Thriller"
       ],
-      "views": 76,
+      "views": 71,
       "links": [
         {
-          "url": "https://fmftp.net/data/disk-1/movies/indianbangla/1951_2017/Byomkesh O Chiriakhana (2016)/Byomkesh O Chiriakhana (2016) 1080p.mkv",
+          "url": "https://fmftp.net/data/disk-1/movies/indianbangla/new/Byomkesh O Chiriakhana (2016)/Byomkesh.O.Chiriyakhana.(2016)-720p-x264.AAC-DDR.mkv",
           "language": "Indian Bangla",
-          "quality": "1080p",
-          "watch_page": "https://fmftp.net/watch?type=MOVIE&id=18417",
+          "quality": "720p",
+          "watch_page": "https://fmftp.net/watch?type=MOVIE&id=18653",
           "type": "stream"
         }
       ],
@@ -12863,11 +12863,11 @@
       "tmdb_id": "437743",
       "trailers": "",
       "runtime": 0,
-      "watch_page": "https://fmftp.net/watch?type=MOVIE&id=18417",
-      "stream_url": "https://fmftp.net/data/disk-1/movies/indianbangla/1951_2017/Byomkesh O Chiriakhana (2016)/Byomkesh O Chiriakhana (2016) 1080p.mkv"
+      "watch_page": "https://fmftp.net/watch?type=MOVIE&id=18653",
+      "stream_url": "https://fmftp.net/data/disk-1/movies/indianbangla/new/Byomkesh O Chiriakhana (2016)/Byomkesh.O.Chiriyakhana.(2016)-720p-x264.AAC-DDR.mkv"
     },
     "Zulfiqar": {
-      "id": "18373",
+      "id": "18543",
       "year": "2016",
       "tvg_logo": "https://fmftp.net/content-images/movies/posters/puP73iCASUETIOhGxBNXlz9Lyvg.jpg",
       "backdrop": "https://fmftp.net/content-images/movies/backdrops/5LXmK0zb7D55saKIomMtnFDLIYt.jpg",
@@ -12877,13 +12877,13 @@
         "Crime",
         "Drama"
       ],
-      "views": 58,
+      "views": 68,
       "links": [
         {
-          "url": "https://fmftp.net/data/disk-1/movies/indianbangla/1951_2017/00_Edited/Zulfiqar (2016)/Zulfiqar.2016.Bengali.1080p.WebHD.AVC.AAC.ESub-M2Tv.mkv",
+          "url": "https://fmftp.net/data/disk-1/movies/indianbangla/1951_2017/Zulfiqar (2016)/Zulfiqar 2016.mkv",
           "language": "Indian Bangla",
-          "quality": "1080p",
-          "watch_page": "https://fmftp.net/watch?type=MOVIE&id=18373",
+          "quality": "",
+          "watch_page": "https://fmftp.net/watch?type=MOVIE&id=18543",
           "type": "stream"
         }
       ],
@@ -12893,8 +12893,8 @@
       "tmdb_id": "418214",
       "trailers": "4OdOORa-7zI",
       "runtime": 0,
-      "watch_page": "https://fmftp.net/watch?type=MOVIE&id=18373",
-      "stream_url": "https://fmftp.net/data/disk-1/movies/indianbangla/1951_2017/00_Edited/Zulfiqar (2016)/Zulfiqar.2016.Bengali.1080p.WebHD.AVC.AAC.ESub-M2Tv.mkv"
+      "watch_page": "https://fmftp.net/watch?type=MOVIE&id=18543",
+      "stream_url": "https://fmftp.net/data/disk-1/movies/indianbangla/1951_2017/Zulfiqar (2016)/Zulfiqar 2016.mkv"
     },
     "Prem Ki Bujhini": {
       "id": "18285",
@@ -13023,7 +13023,7 @@
         "Mystery",
         "Thriller"
       ],
-      "views": 610,
+      "views": 614,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/indianbangla/1951_2017/Aynabaji (2016)/Aynabaji (2016) 720p WEBRip.mkv",
@@ -13078,7 +13078,7 @@
         "Thriller",
         "Crime"
       ],
-      "views": 143,
+      "views": 145,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/indianbangla/1951_2017/Dark Chocolate (2016)/Dark Chocolate 2016 Bengali 1080P NF WEBRiP x265 DD 5.1 HEVC MSUBS [shadow].mp4",
@@ -13134,7 +13134,7 @@
       "genre": [
         "Thriller"
       ],
-      "views": 139,
+      "views": 142,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/indianbangla/1951_2017/00_Edited/Eagoler Chokh (2016)/Eagoler Chokh (2016) 1080p.mp4",
@@ -13306,7 +13306,7 @@
         "Drama",
         "Romance"
       ],
-      "views": 197,
+      "views": 203,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/indianbangla/1951_2017/Shikari (2016)/Shikari (2016).mp4",
@@ -13421,7 +13421,7 @@
         "Drama",
         "Family"
       ],
-      "views": 125,
+      "views": 127,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/indianbangla/1951_2017/Praktan (2016)/Praktan 2016 Bengali 1080P Bengali 1080P WEBRiP x265 HEVC AAC ESUB [shadow].mp4",
@@ -13709,7 +13709,7 @@
       "genre": [
         "Thriller"
       ],
-      "views": 14,
+      "views": 16,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/indianbangla/1951_2017/00_Edited/Aguner Pakhi (2016)/Aguner Pakhi (2016) 720p.mkv",
@@ -13765,7 +13765,7 @@
       "genre": [
         "Drama"
       ],
-      "views": 44,
+      "views": 51,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/indianbangla/1951_2017/Rater Rajanigandha (2016)/Rater Rajanigandha (2016) Kolkata Hot Full Movie HDRip 695MB.mkv",
@@ -13793,7 +13793,7 @@
       "genre": [
         "Drama"
       ],
-      "views": 33,
+      "views": 40,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/indianbangla/1951_2017/00_Edited/Rater Rajanigandha (2016)/Rater Rajanigandha (2016) Kolkata Hot Full Movie HDRip 695MB.mkv",
@@ -13880,7 +13880,7 @@
         "Comedy",
         "Romance"
       ],
-      "views": 48,
+      "views": 50,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/indianbangla/1951_2017/Monchuri (2016)/Monchuri (2016) 720p.mp4",
@@ -13994,7 +13994,7 @@
       "genre": [
         "Drama"
       ],
-      "views": 15,
+      "views": 17,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/indianbangla/1951_2017/1+1=3 Ora Tinjon (2016)/1+1=3 Ora Tinjon (2016) 720p.mp4",
@@ -14022,7 +14022,7 @@
       "genre": [
         "Drama"
       ],
-      "views": 21,
+      "views": 25,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/indianbangla/1951_2017/Jijibisha (2016)/Jijibisha.(2016)-DVD.Upscale-720p-x264.AC3.ESubs-DDR.mkv",
@@ -14108,7 +14108,7 @@
         "History",
         "War"
       ],
-      "views": 59,
+      "views": 60,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/indianbangla/1951_2017/Children Of War (2014)/World4uFRee.com_childwar7pds.mkv",
@@ -14250,7 +14250,7 @@
         "Drama",
         "Romance"
       ],
-      "views": 40,
+      "views": 46,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/indianbangla/1951_2017/Jodi Love Dile Na Prane (2014)/Jodi Love Dile Na Prane (2014) - SDTV Rip - x264 - AAC - 1CD - 700MB.mkv",
@@ -14308,7 +14308,7 @@
         "Music",
         "Romance"
       ],
-      "views": 93,
+      "views": 94,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/indianbangla/1951_2017/Bangali Babu English Mem (2014)/Bangali Babu English Mem (2014).mkv",
@@ -14541,7 +14541,7 @@
       "genre": [
         "Animation"
       ],
-      "views": 30,
+      "views": 31,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/indianbangla/1951_2017/Game (2014)/GAME (2014) Bengali Movie - 1 GB - DvD Rip[x264 - AAC(5.1Ch)]-E.Sub - Chapters.mkv",
@@ -14811,7 +14811,7 @@
         "History",
         "Drama"
       ],
-      "views": 26,
+      "views": 30,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/indianbangla/1951_2017/Apur Panchali (2013)/Apur Panchali (2013) Bengali Movie 720p WEBRip {Err_Or}.mkv",
@@ -14926,7 +14926,7 @@
       "genre": [
         "Drama"
       ],
-      "views": 29,
+      "views": 31,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/indianbangla/1951_2017/Hanuman.Com(2013)/Hanuman.com.mp4",
@@ -15134,7 +15134,7 @@
         "Drama",
         "Romance"
       ],
-      "views": 157,
+      "views": 170,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/indianbangla/1951_2017/Rangbaaz (2013)/Rangbaaz  480p HDTV Rip [x264 AC3(5 1Ch)] 1.05 GB.mkv",
@@ -15808,7 +15808,7 @@
         "Drama",
         "Comedy"
       ],
-      "views": 85,
+      "views": 89,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/indianbangla/1951_2017/Goynar Baksho(2013)/Goynar Baksho 720.mp4",
@@ -15952,7 +15952,7 @@
         "Drama",
         "Romance"
       ],
-      "views": 58,
+      "views": 60,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/indianbangla/1951_2017/Loveria(2013)/Loveria 720p.mp4",
@@ -17290,7 +17290,7 @@
         "Family",
         "Fantasy"
       ],
-      "views": 27,
+      "views": 28,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/indianbangla/1951_2017/(1999) & Before/Goopy Bagha Phire Elo (1991) Bengali 720p/Goopy Bagha Phire Elo (1991) Bengali 720p DVDrip [First On Torrent] {By trueHD}.mp4",
@@ -17349,7 +17349,7 @@
       "genre": [
         "Comedy"
       ],
-      "views": 34,
+      "views": 36,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/indianbangla/1951_2017/Hirak Rajar deshe (1980)/hirok rajar deshe(1980).mp4",
@@ -17455,7 +17455,7 @@
       "genre": [
         "Mystery"
       ],
-      "views": 42,
+      "views": 44,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/indianbangla/1951_2017/(1999) & Before/Sonar Kella (1974) Bengali 576p/Sonar Kella(1974) Bengali 576p Original DVDrip x264 AAC Shadow(HDwebmovies).mkv",
@@ -17512,7 +17512,7 @@
         "Drama",
         "Romance"
       ],
-      "views": 53,
+      "views": 58,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/indianbangla/1951_2017/Charulata (1964)/Charulata.1964.1080p.Bluray.Flac.1.0.x265-ALiEN.mp4",
@@ -17626,7 +17626,7 @@
       "genre": [
         "Romance"
       ],
-      "views": 34,
+      "views": 40,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/indianbangla/1951_2017/Charulata [2011]/Charulata (2011) DVDrip.mkv",
@@ -18177,7 +18177,7 @@
       "backdrop": "",
       "rating": 0.0,
       "genre": [],
-      "views": 32,
+      "views": 34,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/indianbangla/1951_2017/Chaturanga [2008]/Chaturanga (2008) DVDrip.mkv",
@@ -18817,7 +18817,7 @@
         "Thriller",
         "Adventure"
       ],
-      "views": 123,
+      "views": 124,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/indianbangla/1951_2017/00_Edited/Yeti Obhijaan (2017)/Yeti.Obhijaan.2017.Bengali.1080p.WEB-DL.x264-worldmkv.mp4",
@@ -18962,7 +18962,7 @@
         "Thriller",
         "Mystery"
       ],
-      "views": 92,
+      "views": 94,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/indianbangla/1951_2017/Byomkesh Pawrbo (2016)/Byomkesh Pawrbo (2016) 1080p.mkv",
@@ -19388,7 +19388,7 @@
         "Comedy",
         "Romance"
       ],
-      "views": 132,
+      "views": 133,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/indianbangla/1951_2017/00_Edited/Besh Korechi Prem Korechi (2015)/Besh Korechi Prem Korechi (2015) 1080p.mkv",
@@ -19478,7 +19478,7 @@
         "Adventure",
         "Family"
       ],
-      "views": 32,
+      "views": 33,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/indianbangla/1951_2017/Chaar(2014)/Chaar (2014).mp4",
@@ -19537,7 +19537,7 @@
         "Crime",
         "Comedy"
       ],
-      "views": 1574,
+      "views": 1578,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/indianbangla/new/Nibba Nibbi (2026)/Nibba Nibbi.mp4",
@@ -19713,7 +19713,7 @@
         "Crime",
         "Drama"
       ],
-      "views": 56,
+      "views": 58,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/indianbangla/1951_2017/00_Edited/Zulfiqar (2016)/Zulfiqar.2016.Bengali.1080p.WebHD.AVC.AAC.ESub-M2Tv.mkv",
@@ -19799,7 +19799,7 @@
         "Drama",
         "Romance"
       ],
-      "views": 718,
+      "views": 733,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/indianbangla/new/Cafe Umbrella (2026)/Cafe Umbrella (2026).mkv",
@@ -19829,7 +19829,7 @@
         "Drama",
         "Romance"
       ],
-      "views": 2388,
+      "views": 2496,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/indianbangla/new/DeSu 7 (2026)/DeSu 7.mp4",
@@ -19859,7 +19859,7 @@
         "Comedy",
         "Drama"
       ],
-      "views": 669,
+      "views": 691,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/indianbangla/new/Happily Married (2026)/Happily Married.mp4",
@@ -19887,7 +19887,7 @@
       "genre": [
         "Drama"
       ],
-      "views": 93,
+      "views": 97,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/indianbangla/new/Winkle Twinkle (2026)/Winkle Twinkle (2026).mkv",
@@ -19917,7 +19917,7 @@
         "History",
         "Action"
       ],
-      "views": 250,
+      "views": 264,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/indianbangla/new/Keu Bole Biplobi, Keu Bole Dakat (2026)/Keu Bole Biplobi, Keu Bole Dakat.mp4",
@@ -20004,7 +20004,7 @@
         "Family",
         "Mystery"
       ],
-      "views": 118,
+      "views": 125,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/indianbangla/new/Phool Pishi O Edward (2026)/Phool Pishi O Edward.mp4",
@@ -20034,7 +20034,7 @@
         "Thriller",
         "Drama"
       ],
-      "views": 316,
+      "views": 323,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/indianbangla/new/Pressure Cooker (2026)/Pressure Cooker (2026).mp4",
@@ -20117,7 +20117,7 @@
       "backdrop": "",
       "rating": 0.0,
       "genre": [],
-      "views": 9,
+      "views": 11,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/indianbangla/new/Aarshikathan (2026)/Aarshikathan.mkv",
@@ -20175,7 +20175,7 @@
         "Drama",
         "Action"
       ],
-      "views": 70,
+      "views": 73,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/indianbangla/new/Bahurup (2025)/Bahurup (2025).mkv",
@@ -20262,7 +20262,7 @@
         "Science Fiction",
         "Drama"
       ],
-      "views": 26,
+      "views": 28,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/indianbangla/new/Dhrubor Aschorjo Jibon (2025)/Dhrubor Aschorjo Jibon.mkv",
@@ -20321,7 +20321,7 @@
         "Drama",
         "History"
       ],
-      "views": 48,
+      "views": 50,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/indianbangla/new/Padatik (2024)/Padatik (2024).mkv",
@@ -20517,7 +20517,7 @@
         "Drama",
         "Romance"
       ],
-      "views": 824,
+      "views": 830,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/indianbangla/1951_2017/00_Edited/Cosmic Sex (2015)/Cosmic Sex (2015) 720p WEBHD x264 AAC ESub.mkv",
@@ -20578,7 +20578,7 @@
         "Music",
         "Romance"
       ],
-      "views": 116,
+      "views": 117,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/indianbangla/1951_2017/Bangali Babu English Mem(2014)/Bangali Babu English Mem 720.mp4",
@@ -20608,7 +20608,7 @@
         "Action",
         "Thriller"
       ],
-      "views": 16,
+      "views": 17,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/indianbangla/1951_2017/Durbin(2014)/Durbin (2014).mp4",
@@ -20638,7 +20638,7 @@
         "History",
         "Drama"
       ],
-      "views": 21,
+      "views": 22,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/indianbangla/1951_2017/Apur Panchali(2013)/Apur Panchali 720.mp4",
@@ -20698,7 +20698,7 @@
         "Comedy",
         "Romance"
       ],
-      "views": 90,
+      "views": 91,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/indianbangla/1951_2017/Khiladi(2013)/Khiladi (2013).mp4",
@@ -20753,7 +20753,7 @@
       "backdrop": "",
       "rating": 0.0,
       "genre": [],
-      "views": 29,
+      "views": 31,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/indianbangla/1951_2017/Power (2016)/Power 2016 [Bengali Movie] 720p HDRip x264 AAC -Team Rainbow.mp4",
@@ -20812,7 +20812,7 @@
         "Drama",
         "History"
       ],
-      "views": 126,
+      "views": 127,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/indianbangla/1951_2017/00_Edited/Rajkahini (2015)/Rajkahini (2015) 720p WEBHD x264 - RDLinks.mp4",
@@ -21532,7 +21532,7 @@
         "Drama",
         "Family"
       ],
-      "views": 43,
+      "views": 50,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/indianbangla/1951_2017/Icche(2011)/Icche (2011).mp4",
@@ -21701,7 +21701,7 @@
       "genre": [
         "Drama"
       ],
-      "views": 32,
+      "views": 34,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/indianbangla/1951_2017/00_Edited/Shukno Lanka (2010)/Shukno_Lanka.avi",
@@ -22200,7 +22200,7 @@
         "Crime",
         "Thriller"
       ],
-      "views": 1104,
+      "views": 1263,
       "links": [
         {
           "url": "https://fmftp.net/data/disk-1/movies/indianbangla/new/Tandob (2026)/Tandob (2026).mp4",
@@ -22246,7 +22246,124 @@
       "runtime": 0,
       "watch_page": "https://fmftp.net/watch?type=MOVIE&id=18396",
       "stream_url": "https://fmftp.net/data/disk-1/movies/indianbangla/1951_2017/Asha Jaoar Majhe (2015)/Asha Jaoar Majhe (2015) HDRip.mkv"
+    },
+    "Selfie": {
+      "id": "23150",
+      "year": "2026",
+      "tvg_logo": "https://fmftp.net/content-images/movies/posters/6X92bRk6CUyttwH49evWP08847a.jpg",
+      "backdrop": "https://fmftp.net/content-images/movies/backdrops/c1N9WffOvTrhSA3WYctGULU3SAe.jpg",
+      "rating": 0.0,
+      "genre": [
+        "Drama",
+        "Horror",
+        "Romance"
+      ],
+      "views": 57,
+      "links": [
+        {
+          "url": "https://fmftp.net/data/disk-1/movies/indianbangla/new/Selfie (2026)/Selfie (2026).mkv",
+          "language": "Indian Bangla",
+          "quality": "",
+          "watch_page": "https://fmftp.net/watch?type=MOVIE&id=23150",
+          "type": "stream"
+        }
+      ],
+      "overview": "A lonely sound recordist captures a sarcastic ghost in a cemetery selfie. As they investigate the mystery of his death, the two develop a strange friendship that slowly turns into an unexpected love.",
+      "casts": "Khairul Basar, Sarika Sabah, Fazlur Rahman Babu, Tapas Kumar Mridha, Farukh Khalifa, Tapu, Swapna, Anita, Sabrina Momtaj Simi, Javed, Medha, Tirtha, Jibon, Rafi Monjur, Rahul Saha, Rubel Ahmed, Tonu, Jabed, Ushnota, Khuki, Salah Uddin, Mahij, Atik, Saif, Runa, Monika, Rakib, Shohan, Sumona, Srabon, Kona, Jahin, Tanim, Rafsan, Tanmoy, Saidi, Ayon",
+      "imdb_id": "",
+      "tmdb_id": "1838389",
+      "trailers": "po-U1AfV2K4",
+      "runtime": 0,
+      "watch_page": "https://fmftp.net/watch?type=MOVIE&id=23150",
+      "stream_url": "https://fmftp.net/data/disk-1/movies/indianbangla/new/Selfie (2026)/Selfie (2026).mkv"
+    },
+    "Agent Shaan Elite Pursuit": {
+      "id": "23148",
+      "year": "2025",
+      "tvg_logo": "https://fmftp.net/content-images/movies/posters/itBZMq05AMwK8LMboOcWcDvYIdP.jpg",
+      "backdrop": "",
+      "rating": 0.0,
+      "genre": [
+        "Action"
+      ],
+      "views": 4,
+      "links": [
+        {
+          "url": "https://fmftp.net/data/disk-1/movies/indianbangla/new/Agent Shaan Elite Pursuit (2025)/Agent Shaan Elite Pursuit.mkv",
+          "language": "Indian Bangla",
+          "quality": "",
+          "watch_page": "https://fmftp.net/watch?type=MOVIE&id=23148",
+          "type": "stream"
+        }
+      ],
+      "overview": "",
+      "casts": "Siam Ahmed, Puja Cherry Roy, Misha Sawdagor, Aruna Biswas",
+      "imdb_id": "tt36392221",
+      "tmdb_id": "1562965",
+      "trailers": "",
+      "runtime": 0,
+      "watch_page": "https://fmftp.net/watch?type=MOVIE&id=23148",
+      "stream_url": "https://fmftp.net/data/disk-1/movies/indianbangla/new/Agent Shaan Elite Pursuit (2025)/Agent Shaan Elite Pursuit.mkv"
+    },
+    "Icon Man": {
+      "id": "23149",
+      "year": "2022",
+      "tvg_logo": "https://fmftp.net/content-images/movies/posters/5YV1ngRjPebYtty9LUbFQLQ98gv.jpg",
+      "backdrop": "https://fmftp.net/content-images/movies/backdrops/mRluQXoQa5DbnET95VhOU1hVBnB.jpg",
+      "rating": 7.0,
+      "genre": [
+        "Drama",
+        "Action"
+      ],
+      "views": 2,
+      "links": [
+        {
+          "url": "https://fmftp.net/data/disk-1/movies/indianbangla/new/Icon Man (2022)/Icon Man (2022).mkv",
+          "language": "Indian Bangla",
+          "quality": "",
+          "watch_page": "https://fmftp.net/watch?type=MOVIE&id=23149",
+          "type": "stream"
+        }
+      ],
+      "overview": "While investigating her brother's disappearance Nova finds a link to Icon Man. Fahad Baig, popularly known as Icon Man, is a young entrepreneur, also a popular motivational speaker. Fahad built a powerful team by creating a new business strategy of finding loopholes in the system. Will Nova be able to unmask Fahad's secret circle?",
+      "casts": "Somu Chowdhury, Ziaul Faruq Apurba, Nusraat Faria Mazhar, Sabiha Zaman",
+      "imdb_id": "",
+      "tmdb_id": "1066958",
+      "trailers": "nudA7rI2JMg",
+      "runtime": 0,
+      "watch_page": "https://fmftp.net/watch?type=MOVIE&id=23149",
+      "stream_url": "https://fmftp.net/data/disk-1/movies/indianbangla/new/Icon Man (2022)/Icon Man (2022).mkv"
+    },
+    "Love Express [18241]": {
+      "id": "18241",
+      "year": "2016",
+      "tvg_logo": "https://fmftp.net/content-images/movies/posters/wKXLjd0BFP1a1Tg1GN1mnFKOa3q.jpg",
+      "backdrop": "https://fmftp.net/content-images/movies/backdrops/8AS95XwloOVlpDLuqeSLdTxcfYb.jpg",
+      "rating": 6.0,
+      "genre": [
+        "Romance",
+        "Comedy",
+        "Drama"
+      ],
+      "views": 61,
+      "links": [
+        {
+          "url": "https://fmftp.net/data/disk-1/movies/indianbangla/1951_2017/Love Express(2016)/Love Express(2016).mp4",
+          "language": "Indian Bangla",
+          "quality": "",
+          "watch_page": "https://fmftp.net/watch?type=MOVIE&id=18241",
+          "type": "stream"
+        }
+      ],
+      "overview": "In a family that's equal parts strict and strange, a young man is allowed to make up to a hundred mistakes. Once he reaches that magic number, he will be disowned. The story begins when he is on the verge of making his hundredth mistake.",
+      "casts": "Dev, Nusrat Jahan, Victor Banerjee, Kanchan Mullick, Rudranil Ghosh, Tulika Basu, Saheb Chatterjee, Supriyo Dutta, Kharaj Mukherjee, Shankar Chakraborty, Ashim Roy Chowdhury, Mantu Mallick, Kaushik Banerjee, Rohit Mukherjee, N.K. Salil",
+      "imdb_id": "tt6246362",
+      "tmdb_id": "442433",
+      "trailers": "",
+      "runtime": 0,
+      "watch_page": "https://fmftp.net/watch?type=MOVIE&id=18241",
+      "stream_url": "https://fmftp.net/data/disk-1/movies/indianbangla/1951_2017/Love Express(2016)/Love Express(2016).mp4"
     }
   },
-  "last_updated": "2026-12-17T05:33:44.951876Z"
+  "last_updated": "2026-12-19T04:52:58.471226Z"
 }
